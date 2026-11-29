@@ -337,7 +337,13 @@ def text_layer(scene, kind, show_tag=True):
     max_w = W - 140
     if kind == "hook":
         f = font("bold", 92)
-        lines = wrap(d, clean(scene["text"]), f, max_w)
+        raw = clean(scene["text"])
+        # 대본에 줄바꿈(\n)을 넣으면 그 지점에서 끊는다. 자동 wrap은 "Free refills. Zero / tips. Korea."
+        # 처럼 구(句) 중간을 끊어 읽는 리듬이 깨질 수 있어 훅은 편집자가 끊는 자리를 정한다.
+        if "\n" in raw:
+            lines = [ln for part in raw.split("\n") for ln in (wrap(d, part, f, max_w) or [""])]
+        else:
+            lines = wrap(d, raw, f, max_w)
         lh = 118
         y = (H - lh * len(lines)) // 2 - 80
         pad = 48

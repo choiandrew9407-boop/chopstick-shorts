@@ -1,0 +1,120 @@
+{
+  "id": "ep012",
+  "title_en": "Koreans get free side-dish refills. No tips. 🥢 #shorts",
+  "description_en": "In Korea, side dishes come with your meal — and they're free. They're called banchan: kimchi, bean sprouts, tiny pancakes. Finish one and most places refill it at no charge, and the price on the menu is what you pay because tax is already included. No tip, ever.\n\nStock footage: Pexels (free license)",
+  "hashtags": [
+    "#Korea",
+    "#LearnKorean",
+    "#KoreanCulture",
+    "#AsianCulture",
+    "#KoreanFood",
+    "#KoreanPhrases",
+    "#shorts"
+  ],
+  "hook_en": "Free refills.\nZero tips. Korea.",
+  "badge": "IN KOREA",
+  "hook_sub_en": "In Korea, side dishes are free, and you can ask for more. No tip, ever.",
+  "hook_vi": "Ở Hàn Quốc, món ăn kèm miễn phí, và bạn có thể xin thêm. Không bao giờ có tiền tip.",
+  "hook_id": "Di Korea, lauk pendamping gratis, dan kamu bisa minta tambah. Tidak ada tip, sama sekali.",
+  "hook_es": "En Corea, los acompañamientos son gratis y puedes pedir más. Nunca hay propina.",
+  "hook_pt": "Na Coreia, os acompanhamentos são grátis e você pode pedir mais. Nunca há gorjeta.",
+  "hook_ar": "في كوريا، الأطباق الجانبية مجانية، ويمكنك طلب المزيد. ولا بقشيش أبدًا.",
+  "hook_fil": "Sa Korea, libre ang side dish, at pwede kang humingi ng dagdag. Walang tip, kahit kailan.",
+  "hook_hi": "कोरिया में साइड डिश मुफ़्त होती हैं, और आप और माँग सकते हैं। टिप कभी नहीं।",
+  "hook_ja": "韓国ではおかずは無料で、おかわりも頼めます。チップは一切なし。",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "In Korea, side dishes are free, and you can ask for more. No tip, ever."
+    }
+  ],
+  "hook_bg": "bapsang",
+  "hook_video": "vid0.mp4",
+  "hook_dur": 4.5,
+  "scenes": [
+    {
+      "ko": "반찬",
+      "roman": "banchan",
+      "en": "Side dishes",
+      "sub_en": "They're called banchan. Kimchi, sprouts, tiny pancakes — they come with your meal.",
+      "sub_vi": "Người Hàn gọi là \"banchan\". Kimchi, giá đỗ, bánh nhỏ xíu — tất cả đi kèm bữa ăn.",
+      "sub_id": "Namanya \"banchan\". Kimchi, taoge, pancake mungil — semua ikut dengan makanmu.",
+      "sub_es": "Se llama «banchan»: kimchi, brotes de soja, tortitas diminutas. Vienen con tu comida.",
+      "sub_pt": "Chama-se \"banchan\": kimchi, brotos, panquequinhos. Vêm junto com a sua refeição.",
+      "sub_ar": "يسمّونه \"بانشان\": كيمتشي، براعم، وفطائر صغيرة — تأتي مع وجبتك.",
+      "sub_fil": "Tinatawag itong \"banchan\": kimchi, sprouts, maliliit na pancake — kasama sa pagkain mo.",
+      "sub_hi": "इसे \"बंचन\" कहते हैं: किमची, अंकुर, छोटे पैनकेक — खाने के साथ आते हैं।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "They're called banchan. Kimchi, sprouts, tiny pancakes — they come with your meal."
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 0.4,
+      "dur": 5.3
+    },
+    {
+      "en": "Finish one — free refill.",
+      "sub_en": "Finish one, and many places refill it for free.",
+      "sub_vi": "Ăn hết một đĩa, nhiều quán sẽ dọn thêm miễn phí.",
+      "sub_id": "Habiskan satu, banyak tempat mengisinya ulang gratis.",
+      "sub_es": "Terminas uno y en muchos sitios te lo rellenan gratis.",
+      "sub_pt": "Acaba um e muitos lugares repõem de graça.",
+      "sub_ar": "أنهِ طبقًا، وكثير من المطاعم يعيد ملأه مجانًا.",
+      "sub_fil": "Maubos mo ang isa, at maraming lugar ang nagdadagdag ng libre.",
+      "sub_hi": "एक खत्म करें, कई जगह मुफ़्त में दोबारा भर देते हैं।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Finish one, and many places refill it for free."
+        }
+      ],
+      "video": "vid2.mp4",
+      "dur": 2.9,
+      "video_ss": 1.6
+    },
+    {
+      "en": "The menu price is final.",
+      "sub_en": "And the price on the menu is what you pay. Tax is already in.",
+      "sub_vi": "Và giá trên thực đơn là giá bạn trả. Đã gồm thuế.",
+      "sub_id": "Harga di menu itu yang kamu bayar. Pajak sudah termasuk.",
+      "sub_es": "El precio del menú es lo que pagas. El impuesto ya va incluido.",
+      "sub_pt": "O preço do menu é o que você paga. O imposto já está incluso.",
+      "sub_ar": "وسعر القائمة هو ما تدفعه. الضريبة مشمولة.",
+      "sub_fil": "Ang presyo sa menu ang babayaran mo. Kasama na ang buwis.",
+      "sub_hi": "मेन्यू पर जो कीमत है, वही चुकाते हैं। टैक्स पहले से शामिल है।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "And the price on the menu is what you pay. Tax is already in."
+        }
+      ],
+      "video": "vid3.mp4",
+      "video_ss": 0.4,
+      "dur": 3.9
+    }
+  ],
+  "cta": {
+    "en": "In Korea — would this work where you live?",
+    "like": "Yes or no? 👇",
+    "sub_en": "Free refills and no tips — would that work where you live? Yes or no?",
+    "sub_vi": "Thêm món miễn phí và không tip — nơi bạn sống có làm được vậy không? Có hay không?",
+    "sub_id": "Isi ulang gratis dan tanpa tip — apakah itu bisa di tempatmu? Ya atau tidak?",
+    "sub_es": "Relleno gratis y sin propinas, ¿funcionaría donde vives? ¿Sí o no?",
+    "sub_pt": "Reposição grátis e sem gorjeta — funcionaria onde você mora? Sim ou não?",
+    "sub_ar": "تعبئة مجانية وبلا بقشيش — هل يصلح هذا حيث تعيش؟ نعم أم لا؟",
+    "sub_fil": "Libreng dagdag at walang tip — gagana kaya iyon sa lugar mo? Oo o hindi?",
+    "sub_hi": "मुफ़्त रीफ़िल और कोई टिप नहीं — क्या यह आपके यहाँ चलेगा? हाँ या नहीं?",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "Free refills and no tips — would that work where you live? Yes or no?"
+      }
+    ],
+    "video": "vid0.mp4",
+    "dur": 4.1
+  },
+  "particles": "none",
+  "voice_tempo": 1.12
+}

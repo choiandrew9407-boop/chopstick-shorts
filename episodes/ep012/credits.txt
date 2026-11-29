@@ -1,0 +1,48 @@
+ep012 — 반찬 리필·팁 0원 (한국 음식 재개 1편, 2026-11-30)
+수집: 2026-11-30 (Asia/Seoul) · 무료 실사 스톡만 사용 (Pexels License, AI 이미지 0장)
+
+## 구성 (v6 루프 · 20.70초)
+0.00~4.52  훅      카드 `Free refills. / Zero tips. Korea.`      vid0 0.0~ (반찬 상차림 전체)
+4.52~9.82  1장면   카드 `반찬 (banchan) · Side dishes`           vid1 0.4~ (김치·삼겹살 상)
+9.82~12.72 2장면   카드 `Finish one — free refill.`              vid2 1.6~ (작은 그릇을 내려놓는 손)
+12.72~16.62 3장면  카드 `The menu price is final.`               vid3 0.4~ (족발과 나물 반찬)
+16.62~20.70 엔딩   카드 `In Korea — would this work where you live?` / `Yes or no?`  vid0 0.0~ (훅과 같은 클립 → 루프)
+
+## vid0.mp4 — 반찬 상차림(탑뷰)
+  출처: Pexels / 바람개비 바람개비
+  원본: https://www.pexels.com/video/vibrant-korean-hansik-meal-spread-35196990/
+  제목: Vibrant Korean Hansik Meal Spread (1080x1920, 13.9초, 30fps)
+  사용: 0~7초 구간만 저장 → 훅과 엔딩(0초 시작) 두 곳에 사용
+  라이선스: Pexels License — 상업적 사용·편집 무료, 출처 표기 의무 없음(권장)
+
+## vid1.mp4 — 김치·삼겹살 상 (레스토랑 테이블)
+  출처: Pexels / leegusan 293
+  원본: https://www.pexels.com/video/korean-foods-on-the-table-4768006/
+  제목: Korean Foods on the Table (3840x2160, 22.5초, 30fps)
+  사용: 원본 4K에서 9:16 중앙 크롭(1215x2160 → 1080x1920) 후 0~7초만 저장, 0.4초부터 사용
+  라이선스: Pexels License
+
+## vid2.mp4 — 작은 그릇을 상에 내려놓는 손
+  출처: Pexels / RDNE Stock project
+  원본: https://www.pexels.com/video/person-serving-a-selection-of-asian-dishes-6645814/
+  제목: Person Serving a Selection of Asian Dishes (1080x1920, 8.7초, 30fps)
+  사용: 1.6초부터. 손이 두 번째 작은 그릇을 놓는 구간 → '리필' 비유
+  라이선스: Pexels License
+
+## vid3.mp4 — 족발 + 나물 반찬
+  출처: Pexels / 바람개비 바람개비
+  원본: https://www.pexels.com/video/delicious-korean-pig-trotters-with-side-dishes-34921939/
+  제목: Delicious Korean Pig Trotters with Side Dishes (1080x1920, 11.1초, 30fps)
+  사용: 0.4초부터, 7초까지 저장
+  라이선스: Pexels License
+
+## 비한국 요소 검수 (qa-clip-checklist.md)
+- vid0: 한식 반찬 그릇(김치·나물·조림·전)만. 일본/중국 간판·문자 0건.
+- vid1: 김치·상추·삼겹살·소주병. 소주 라벨은 한글 상표(한국 요소) — 외국어 간판 0건.
+- vid2: 흰 테이블·작은 그릇·손만, 문자 요소 0건.
+- vid3: 족발·나물 접시. 좌상단 주문 벨에 한글("주문") — 한국 요소, 외국어 0건.
+- 화면 전체에 얹은 한글은 핵심 표현 `반찬` 카드뿐이며, 나머지 카드·메타는 영어/번역문만.
+
+## 검수 시트·프레임
+- 프레임 스틸: `evidence/ep012-inspect/` (f_*, g_*, last.png)
+- 후보 비교: `downloads/chopstick-shorts/ep012-cand/` (sheet1~6.jpg)
