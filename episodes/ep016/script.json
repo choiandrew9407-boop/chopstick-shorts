@@ -1,0 +1,116 @@
+{
+  "id": "ep016",
+  "title_en": "Fish bread with no fish inside 🐟 #shorts",
+  "description_en": "Bungeoppang is Korea's cold-weather street snack: a fish-shaped bread filled with sweet red bean paste, sometimes custard. There is no fish in it — just the shape.\n\nStock footage: Pexels (free license)\n\n#Korea #KoreanFood #Bungeoppang #KoreanStreetFood #KoreanCulture #WinterFood #shorts",
+  "hashtags": [
+    "#Korea",
+    "#KoreanFood",
+    "#Bungeoppang",
+    "#KoreanStreetFood",
+    "#KoreanCulture",
+    "#WinterFood",
+    "#shorts"
+  ],
+  "hook_en": "Fish bread.\nNo fish inside.",
+  "badge": "IN KOREA",
+  "hook_sub_en": "It's shaped like a fish. But there's no fish in it.",
+  "hook_vi": "Nó có hình con cá. Nhưng bên trong không có cá.",
+  "hook_id": "Bentuknya seperti ikan. Tapi tidak ada ikan di dalamnya.",
+  "hook_es": "Tiene forma de pez. Pero no lleva pez dentro.",
+  "hook_pt": "Tem forma de peixe. Mas não tem peixe dentro.",
+  "hook_ar": "شكله مثل السمكة. لكن لا سمكة بداخله.",
+  "hook_fil": "Hugis isda ito. Pero walang isda sa loob.",
+  "hook_hi": "यह मछली जैसा दिखता है। पर इसमें कोई मछली नहीं है।",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "It's shaped like a fish. But there's no fish in it."
+    }
+  ],
+  "hook_img": "hook.png",
+  "hook_dur": 3.8,
+  "scenes": [
+    {
+      "en": "Smell it on cold streets.",
+      "sub_en": "You'll smell it on cold streets in winter.",
+      "sub_vi": "Bạn sẽ ngửi thấy mùi này trên phố lạnh mùa đông.",
+      "sub_id": "Kamu akan mencium baunya di jalan dingin saat musim dingin.",
+      "sub_es": "Lo olerás en las calles frías del invierno.",
+      "sub_pt": "Você sente o cheiro nas ruas frias do inverno.",
+      "sub_ar": "ستشم رائحته في الشوارع الباردة شتاءً.",
+      "sub_fil": "Maamoy mo ito sa malamig na kalsada tuwing taglamig.",
+      "sub_hi": "सर्दियों में ठंडी सड़कों पर इसकी खुशबू मिलेगी।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "You'll smell it on cold streets in winter."
+        }
+      ],
+      "video": "vid0.mp4",
+      "video_ss": 0.15,
+      "dur": 3.0
+    },
+    {
+      "en": "Fish-shaped iron. Sweet inside.",
+      "sub_en": "Batter goes into a fish-shaped iron, then something sweet goes in the middle…",
+      "sub_vi": "Bột đổ vào khuôn hình con cá, rồi một chút gì ngọt ở giữa…",
+      "sub_id": "Adonan dituang ke cetakan berbentuk ikan, lalu sesuatu yang manis di tengahnya…",
+      "sub_es": "La masa va a un molde con forma de pez y algo dulce en el centro…",
+      "sub_pt": "A massa vai para uma forma de peixe e algo doce entra no meio…",
+      "sub_ar": "يُسكب الخليط في قالب على شكل سمكة، ثم شيء حلو في الوسط…",
+      "sub_fil": "Ang batter ay nilalagay sa hulmang isda, tapos may matamis sa gitna…",
+      "sub_hi": "बैटर मछली के आकार के साँचे में जाता है, फिर बीच में कुछ मीठा…",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Batter goes into a fish-shaped iron, then something sweet goes in the middle…"
+        }
+      ],
+      "img": "iron.png",
+      "dur": 4.7
+    },
+    {
+      "ko": "붕어빵",
+      "roman": "bungeoppang",
+      "en": "Fish bread",
+      "sub_en": "It's bungeoppang — filled with sweet red bean, sometimes custard.",
+      "sub_vi": "Đó là bungeoppang — nhân đậu đỏ ngọt, có khi là kem sữa trứng.",
+      "sub_id": "Namanya bungeoppang — isi kacang merah manis, kadang kustar.",
+      "sub_es": "Es bungeoppang: relleno de pasta de judía dulce, a veces de crema.",
+      "sub_pt": "É bungeoppang — recheado com doce de feijão, às vezes creme.",
+      "sub_ar": "إنه بونغوبانغ — محشو بمعجون الفاصولياء الحلو، وأحيانًا بالكريمة.",
+      "sub_fil": "Ito ang bungeoppang — may matamis na red bean, minsan custard.",
+      "sub_hi": "यह बंगोपांग है — मीठी लाल बीन भरकर, कभी कस्टर्ड से।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "It's 붕어빵, bungeoppang — filled with sweet red bean, sometimes custard."
+        }
+      ],
+      "img": "shop.png",
+      "dur": 4.8
+    }
+  ],
+  "cta": {
+    "en": "In Korea — red bean or custard?",
+    "like": "Pick one. Like if you'd try it.",
+    "sub_en": "Red bean or custard? Pick one. …and still, no fish.",
+    "sub_vi": "Đậu đỏ hay kem trứng? Chọn một. …và vẫn không có cá.",
+    "sub_id": "Kacang merah atau kustar? Pilih satu. …dan tetap tanpa ikan.",
+    "sub_es": "¿Judía dulce o crema? Elige uno. …y aun así, sin pez.",
+    "sub_pt": "Doce de feijão ou creme? Escolha um. …e ainda assim, sem peixe.",
+    "sub_ar": "فاصولياء حلوة أم كريمة؟ اختر واحدًا. …ومع ذلك، لا سمكة.",
+    "sub_fil": "Red bean o custard? Pumili ng isa. …at wala pa ring isda.",
+    "sub_hi": "लाल बीन या कस्टर्ड? एक चुनें। …और फिर भी, कोई मछली नहीं।",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "Red bean or custard? Pick one. …and still, no fish."
+      }
+    ],
+    "img": "hook.png",
+    "dur": 4.2
+  },
+  "particles": "none",
+  "voice_tempo": 1.12
+}

@@ -1,0 +1,48 @@
+ep016 — 붕어빵 (겨울 시즌 한국 음식 2편, 2026-12-01)
+수집: 2026-12-01 (Asia/Seoul) · 무료 실사 스톡만 사용 (Pexels License, AI 이미지 0장, Google Flow 0회)
+
+## 구성 (v6 루프 · 20.57초)
+0.00~3.80   훅      카드 `Fish bread. / No fish inside.`        hook.png  (붕어빵 진열 클로즈업)
+3.80~6.80   1장면   카드 `Smell it on cold streets.`            vid0.mp4  (겨울 길거리 그리들에서 굽는 손)
+6.80~11.50  2장면   카드 `Fish-shaped iron. Sweet inside.`      iron.png  (물고기 모양 틀에 반죽·속 채우기)
+11.50~16.30 3장면   카드 `붕어빵 (bungeoppang) · Fish bread`    shop.png  (붕어빵 가게 진열창 + 한글 표찰)
+16.30~20.57 엔딩   카드 `In Korea — red bean or custard?` / `Pick one. Like if you'd try it.`  hook.png (훅과 같은 컷 → 루프)
+
+## hook.png / 엔딩 — 붕어빵 진열 클로즈업
+  출처: Pexels / 사진 37319798 "Vibrant street stall in Seoul, South Korea selling freshly made taiyaki pastries"
+  원본: https://www.pexels.com/photo/fresh-korean-taiyaki-with-nutella-and-cream-cheese-filling-37319798/
+  사용: 원본 3024x4032에서 9:16 크롭(x1315 y1209 1134x2016) → 1080x1920. 가격·메뉴 표찰(일본어/중국어 병기)이
+        프레임에 들어오지 않도록 아래쪽 붕어빵 줄만 잘라 씀.
+  라이선스: Pexels License — 상업적 사용·편집 무료
+
+## vid0.mp4 — 겨울 길거리 그리들에서 굽는 손 (움직이는 실사 클립)
+  출처: Pexels / 영상 20672041 (food-streetball 시리즈)
+  원본: https://www.pexels.com/video/20672041/
+  원본: 1440x2560 (9:16) 5.46초 59.94fps → 0.2초부터 3.6초, 1080x1920 30fps로 저장
+  내용: 장갑 낀 손이 뜨거운 철판 위 노릇하게 구워진 겨울 길거리 간식을 뒤집는 장면
+  라이선스: Pexels License
+
+## iron.png — 물고기 모양 틀에 반죽이 들어간 순간
+  출처: Pexels / 사진 30697959 "Making taiyaki Japanese street food snack"
+  원본: https://www.pexels.com/photo/making-taiyaki-japanese-street-food-snack-30697959/
+  사용: 원본 4000x6000에서 9:16 크롭. 간판·로고가 없는 손과 틀만 남김.
+  라이선스: Pexels License
+  메모: Pexels/Mixkit에는 '붕어빵'으로 태그된 한국 영상이 없고, 물고기 모양 철판 제작 과정 사진은
+        일본 타이야키 소재뿐이었다. 화면에 국가 표식(간판·문자)이 없는 공정 컷만 3초 씀.
+
+## shop.png — 붕어빵 가게 진열창 (한글 표찰 '아기 붕어빵')
+  출처: Pexels / 사진 19271567 "Street food restaurant"
+  원본: https://www.pexels.com/photo/street-food-restaurant-19271567/
+  사용: 원본 4533x3728에서 9:16 크롭(x1444 y0 2097x3728) → 1080x1920
+  라이선스: Pexels License
+
+## 비한국 요소 검수 (qa-clip-checklist.md)
+- hook/엔딩: 붕어빵 진열대와 매대 앞면(한국어 스티커)만. 일본어·중국어 메뉴판 크롭아웃.
+- vid0: 철판·장갑·간식만. 간판·문자 0건(철판 하단 각인은 자막 카드가 덮음).
+- iron: 손·철판·반죽만. 로고·문자 0건.
+- shop: 한국 가게 진열창, 한글 표찰 '따뜻한 아기 붕어빵'. 외국어 0건.
+- 화면에 얹은 한글은 핵심 표현 `붕어빵` 카드뿐.
+
+## 검수 시트·프레임
+- evidence/ep016-inspect/ (f_*.png, sheet.png)
+- 후보 비교: downloads/chopstick-shorts/ep016-cand/ (sheet_a/b, crops*.jpg)
