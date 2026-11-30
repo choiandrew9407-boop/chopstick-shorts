@@ -113,6 +113,13 @@ Stock footage: Pexels (free license)
 #Korea #KoreanFood #Bungeoppang #KoreanStreetFood #KoreanCulture #WinterFood #shorts
 ```
 
+## 발행 결과 (2026-12-01 08:38 KST)
+- 공개 URL: https://youtube.com/shorts/LYCInV1BouI
+- 상태: 공개 · 아동용 아님 · AI 변경·합성 콘텐츠 **아니요** · 저작권 문제 없음 · HD 처리 완료
+- 자막: en(기준·게시 완료) + vi·id·es·pt(브라질)·ar·fil·hi = 8개 게시, ja는 자막 없이 제목·설명만
+- 첫 댓글: `Red bean or custard — which bungeoppang are you picking? 🐟` (@ChopstickClub 명의, **상단 고정 완료**)
+- 증빙: `evidence/ep016-upload/public_preview.png` · `studio_languages.png` · `pinned_comment.png` · `ai_disclosure_off.png`
+
 ## 등록 순서 메모 (업로드용)
 1. 영어 기본 제목·설명 입력 후 `#shorts` 포함 확인.
 2. 자막 8개(`ep016.en/vi/id/es/pt/ar/fil/hi.srt`) 업로드 후 각 행의 '제목 및 설명' 열에 위 값 등록.
