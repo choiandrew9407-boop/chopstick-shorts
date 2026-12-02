@@ -24,7 +24,7 @@ ep018 — 떡볶이 (한국 음식 3편, 2026-12-02)
 - Pixabay에 실제 한국 떡볶이 클립 1건이 있어 이를 사용했다. AI 생성물 아님, 실사 촬영본.
 - 후보 폐기: Pexels 41258672 "traditional street food vendor making rice cakes at night"(한국 떡볶이 아님),
   Pexels 4551328(한국 바비큐·주걱), 1111421·34720066·34753874(삼겹살 굽기 — ep013용 후보였으나 주제 불일치).
-  모두 `downloads/chopstick-shorts/ep013-cand/`에 검수 시트와 함께 남겨 둠.
+  폐기 후보 검수 시트는 `downloads/chopstick-shorts/ep013-cand/`에, 채택본 원본은 `downloads/chopstick-shorts/ep018-cand/src_tteok_163382.mp4`로 남겨 둠.
 
 ## 비한국 요소 검수 (qa-clip-checklist.md)
 - 전 구간 떡볶이 냄비 클로즈업만. 간판·번호판·노선도·외화 표기·외국어 포장 0건.
