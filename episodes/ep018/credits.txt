@@ -1,0 +1,37 @@
+ep018 — 떡볶이 (한국 음식 3편, 2026-12-02)
+수집: 2026-12-02 (Asia/Seoul) · 무료 실사 스톡만 사용 (AI 이미지 0장, Google Flow 미사용)
+
+## 구성 (v6 루프 · 21.20초)
+0.00~3.75  훅      카드 `Red, chewy, / and everywhere. What?`   vid0 0.0~ (끓는 떡볶이 냄비·국자)
+3.75~6.35  1장면   카드 `Students grab it after school.`        vid1 3.0~ (좌측 크롭)
+6.35~8.75  2장면   카드 `Office workers after work.`             vid2 6.0~ (근접 크롭)
+8.75~12.75 3장면   카드 `It looks dangerous — sweet and spicy at the same time…`  vid3 1.0~ (우측 크롭)
+12.75~17.20 4장면  카드 `떡볶이 (tteokbokki) · Rice cakes in a spicy-sweet sauce`  vid0 6.2~
+17.20~21.20 엔딩   카드 `In Korea — could you handle the spice?` / `Yes or no? Like if your mouth is burning.`  vid0 0.0~ (훅과 같은 클립 → 루프)
+
+## vid0~vid3 — 떡볶이 냄비 (같은 원본의 다른 크롭·구간)
+  출처: Pixabay / livesmart (ID 163382)
+  원본: https://pixabay.com/videos/pot-bowl-spicy-hot-tteokbokki-163382/
+  제목: Pot, bowl, spicy — tteokbokki (2558x1440, 14.0초, 30fps)
+  사용: 9:16 크롭 4종으로 분리해 장면마다 다른 구도를 쓴다.
+        vid0 중앙 크롭 810x1440@x874 / vid1 좌측 810x1440@x380 /
+        vid2 근접 700x1244@(930,98) / vid3 우측 810x1440@x1340 → 1080x1920 30fps 저장
+  라이선스: Pixabay Content License — 상업적 사용·편집 무료, 출처 표기 의무 없음
+
+## Pexels를 쓰지 않은 이유
+- Pexels 영상 검색(tteokbokki / spicy rice cake / korean street food, 세로 필터 포함)에 실제 떡볶이 클립이 없었다
+  (결과는 김치·어묵·볶음밥·파스타 등 무관 소재, 2026-12-02 14:15 확인).
+- Pixabay에 실제 한국 떡볶이 클립 1건이 있어 이를 사용했다. AI 생성물 아님, 실사 촬영본.
+- 후보 폐기: Pexels 41258672 "traditional street food vendor making rice cakes at night"(한국 떡볶이 아님),
+  Pexels 4551328(한국 바비큐·주걱), 1111421·34720066·34753874(삼겹살 굽기 — ep013용 후보였으나 주제 불일치).
+  모두 `downloads/chopstick-shorts/ep013-cand/`에 검수 시트와 함께 남겨 둠.
+
+## 비한국 요소 검수 (qa-clip-checklist.md)
+- 전 구간 떡볶이 냄비 클로즈업만. 간판·번호판·노선도·외화 표기·외국어 포장 0건.
+- 냄비 손잡이·스테인리스·국자·떡·어묵·대파 외 판독 가능한 문자 0건. 사람 얼굴 0건.
+- 화면에 얹은 한글은 핵심 표현 `떡볶이` 카드와 그 로마자뿐, 나머지 카드·메타는 영어/번역문만.
+
+## 검수 결과
+- 길이 21.20초 · 1080x1920 30fps · 11.4MB · 통합 음량 -14.6 LUFS · 트루피크 -2.2 dBTP · 0 dB 샘플 0개
+- Gemini 재청취(`gemini-3.5-transcribe`) 전사 정확, `떡볶이` 발음 정상(tteokbokki/ddeokbokki로 인식)
+- 프레임 검수: `evidence/ep018_sheet.png`(1초 간격 21프레임), `evidence/ep018-inspect/`(0.2·5.0·9.5·13.5·19.5초 원본)

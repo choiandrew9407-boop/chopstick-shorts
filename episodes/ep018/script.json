@@ -1,0 +1,139 @@
+{
+  "id": "ep018",
+  "title_en": "Korea's red street food, explained 🌶️ #shorts",
+  "description_en": "Tteokbokki is Korea's red street snack: chewy rice cakes simmered in a sweet-and-spicy gochujang sauce, sold at street stalls and snack shops on almost every corner.\n\nStock footage: Pixabay (free license)\n\n#Korea #KoreanFood #Tteokbokki #KoreanStreetFood #KoreanCulture #SpicyFood #shorts",
+  "hashtags": [
+    "#Korea",
+    "#KoreanFood",
+    "#Tteokbokki",
+    "#KoreanStreetFood",
+    "#KoreanCulture",
+    "#SpicyFood",
+    "#shorts"
+  ],
+  "hook_en": "Red, chewy,\nand everywhere. What?",
+  "badge": "IN KOREA",
+  "hook_sub_en": "It's red, it's chewy, and it's on almost every street.",
+  "hook_vi": "Nó có màu đỏ, dai, và có mặt trên gần như mọi con phố.",
+  "hook_id": "Warnanya merah, kenyal, dan ada di hampir setiap jalan.",
+  "hook_es": "Es rojo, es chicloso y está en casi todas las calles.",
+  "hook_pt": "É vermelho, é mastigável e está em quase toda rua.",
+  "hook_ar": "إنه أحمر ومطاطي وموجود في كل شارع تقريبًا.",
+  "hook_fil": "Pula, maligat, at nasa halos lahat ng kalsada.",
+  "hook_hi": "यह लाल है, चबाने वाला है, और लगभग हर सड़क पर मिलता है।",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "It's red, it's chewy, and it's on almost every street."
+    }
+  ],
+  "hook_bg": "bapsang",
+  "hook_video": "vid0.mp4",
+  "hook_dur": 3.75,
+  "scenes": [
+    {
+      "en": "Students grab it after school.",
+      "sub_en": "Students grab it after school.",
+      "sub_vi": "Học sinh mua nó sau giờ học.",
+      "sub_id": "Pelajar membelinya sepulang sekolah.",
+      "sub_es": "Los estudiantes lo compran al salir de clase.",
+      "sub_pt": "Estudantes compram depois da aula.",
+      "sub_ar": "يشتريه الطلاب بعد المدرسة.",
+      "sub_fil": "Binibili ito ng mga estudyante pagkatapos ng klase.",
+      "sub_hi": "स्कूल के बाद छात्र इसे खरीदते हैं।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Students grab it after school."
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 3.0,
+      "dur": 2.6
+    },
+    {
+      "en": "Office workers after work.",
+      "sub_en": "Office workers after work.",
+      "sub_vi": "Nhân viên văn phòng mua sau giờ làm.",
+      "sub_id": "Karyawan membelinya setelah kerja.",
+      "sub_es": "Los oficinistas, al salir del trabajo.",
+      "sub_pt": "Funcionários compram depois do trabalho.",
+      "sub_ar": "ويشتريه الموظفون بعد العمل.",
+      "sub_fil": "Binibili ng mga empleyado pagkatapos ng trabaho.",
+      "sub_hi": "काम के बाद दफ़्तर जाने वाले लोग इसे खरीदते हैं।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Office workers after work."
+        }
+      ],
+      "video": "vid2.mp4",
+      "video_ss": 6.0,
+      "dur": 2.4
+    },
+    {
+      "en": "It looks dangerous — sweet and spicy at the same time…",
+      "sub_en": "It looks dangerous — sweet and spicy at the same time…",
+      "sub_vi": "Trông có vẻ nguy hiểm — vừa ngọt vừa cay cùng lúc…",
+      "sub_id": "Terlihat berbahaya — manis dan pedas sekaligus…",
+      "sub_es": "Parece peligroso: dulce y picante a la vez…",
+      "sub_pt": "Parece perigoso — doce e picante ao mesmo tempo…",
+      "sub_ar": "يبدو خطيرًا — حلو وحار في الوقت نفسه…",
+      "sub_fil": "Mukhang delikado — matamis at maanghang nang sabay…",
+      "sub_hi": "यह खतरनाक दिखता है — एक साथ मीठा और तीखा…",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "It looks dangerous — sweet and spicy at the same time…"
+        }
+      ],
+      "video": "vid3.mp4",
+      "video_ss": 1.0,
+      "dur": 4.0
+    },
+    {
+      "ko": "떡볶이",
+      "roman": "tteokbokki",
+      "en": "Rice cakes in a spicy-sweet sauce",
+      "sub_en": "It's tteokbokki — rice cakes in a spicy-sweet sauce.",
+      "sub_vi": "Đó là tteokbokki — bánh gạo trong sốt cay ngọt.",
+      "sub_id": "Itu tteokbokki — kue beras dalam saus pedas manis.",
+      "sub_es": "Es tteokbokki: pastelitos de arroz en salsa dulce y picante.",
+      "sub_pt": "É tteokbokki — bolinhos de arroz em molho doce e picante.",
+      "sub_ar": "إنه تيوكبوكي — كعك الأرز في صلصة حلوة وحارة.",
+      "sub_fil": "Ito ang tteokbokki — rice cake sa matamis-maanghang sarsa.",
+      "sub_hi": "यह है त्तेओकबोक्की — तीखी-मीठी सॉस में चावल के केक।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "It's 떡볶이, tteokbokki — rice cakes in a spicy-sweet sauce."
+        }
+      ],
+      "video": "vid0.mp4",
+      "video_ss": 6.2,
+      "dur": 4.0
+    }
+  ],
+  "cta": {
+    "en": "In Korea — could you handle the spice?",
+    "like": "Yes or no? Like if your mouth is burning.",
+    "sub_en": "Could you handle the spice? Yes or no? …and you'll see it everywhere.",
+    "sub_vi": "Bạn có chịu được vị cay không? Có hay không? …và bạn sẽ thấy nó ở khắp nơi.",
+    "sub_id": "Kamu sanggup pedasnya? Ya atau tidak? …dan kamu akan melihatnya di mana-mana.",
+    "sub_es": "¿Aguantarías el picante? ¿Sí o no? …y lo verás en todas partes.",
+    "sub_pt": "Você aguentaria o picante? Sim ou não? …e você vai vê-lo em todo lugar.",
+    "sub_ar": "هل تتحمل الحرارة؟ نعم أم لا؟ …وستراه في كل مكان.",
+    "sub_fil": "Kaya mo ba ang anghang? Oo o hindi? …at makikita mo ito kahit saan.",
+    "sub_hi": "क्या आप इसकी तीखाहट सह पाएंगे? हाँ या नहीं? …और यह आपको हर जगह दिखेगा।",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "Could you handle the spice? Yes or no? …and you'll see it everywhere."
+      }
+    ],
+    "video": "vid0.mp4",
+    "dur": 4.0
+  },
+  "particles": "none",
+  "voice_tempo": 1.12
+}
