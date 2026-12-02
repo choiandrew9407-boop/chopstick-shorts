@@ -121,3 +121,11 @@ Stock footage: Pixabay (free license)
 4. 발행 후 채널 명의 첫 댓글: `Could you handle the spice? Yes or no? 🌶️` (링크·해시태그 없음, Pin 시도).
 5. `ja`는 자막 파일 없이 `언어 추가 → 일본어 → 제목 및 설명`만 게시.
 6. 11.4MB / 21.20초 / 피크 -2.2 dBFS / 0 dB 샘플 0개 — 업로드 전 재압축 금지.
+
+## 발행 결과 (2026-12-02 14:31 KST)
+- 공개 URL: https://youtube.com/shorts/falzUuxzPGU
+- 상태: 공개 · 아동용 아님 · AI 사용 **아니요** · 유료 프로모션 아니요 · 검사 문제 없음
+- 자막: en(기본·게시) + vi·id·es·pt(브라질)·ar·fil·hi = 8개 게시, ja는 자막 없이 제목·설명만
+- 첫 댓글: `Could you handle the spice? Yes or no? 🌶️` (@ChopstickClub 명의, **상단 고정 완료**)
+- 증빙: `evidence/ep018-upload/public_preview.png` · `pinned_comment.png` · `translations_9langs.png` · `ai_disclosure_off.png` (축소본 .jpg 동봉)
+- 영상: 21.20초 · 1080x1920 30fps · 11.4MB · 피크 -2.2 dBFS(0 dB 샘플 0) · -14.6 LUFS · Charon 음성
