@@ -1,0 +1,160 @@
+{
+  "id": "ep019",
+  "title_en": "It's not sushi — it's gimbap 🍙 #shorts",
+  "description_en": "Gimbap looks like sushi, but it isn't: no raw fish, just rice seasoned with sesame oil, egg, pickled radish, carrot, spinach and other vegetables, rolled tight in seaweed and sliced. Koreans take it on picnics, road trips and school trips — cheap, filling, and easy to carry.\n\nStock footage: Pexels (free license)\n\n#Korea #KoreanFood #Gimbap #Kimbap #KoreanCulture #Lunch #shorts",
+  "hashtags": [
+    "#Korea",
+    "#KoreanFood",
+    "#Gimbap",
+    "#Kimbap",
+    "#KoreanCulture",
+    "#Lunch",
+    "#shorts"
+  ],
+  "hook_en": "Not sushi.\nKorea's favorite lunch.",
+  "badge": "IN KOREA",
+  "hook_sub_en": "It looks like sushi. Koreans will tell you it's not.",
+  "hook_vi": "Trông giống sushi. Nhưng người Hàn sẽ nói với bạn là không phải.",
+  "hook_id": "Terlihat seperti sushi. Orang Korea akan bilang itu bukan.",
+  "hook_es": "Parece sushi. Los coreanos te dirán que no lo es.",
+  "hook_pt": "Parece sushi. Os coreanos vão dizer que não é.",
+  "hook_ar": "يبدو مثل السوشي. لكن الكوريين سيقولون لك إنه ليس كذلك.",
+  "hook_fil": "Mukha itong sushi. Pero sasabihin ng Koreano na hindi.",
+  "hook_hi": "यह सुशी जैसा दिखता है। कोरियाई लोग कहेंगे कि यह नहीं है।",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "It looks like sushi. Koreans will tell you it's not."
+    }
+  ],
+  "hook_bg": "bapsang",
+  "hook_video": "vid0.mp4",
+  "hook_dur": 2.9,
+  "scenes": [
+    {
+      "en": "No raw fish.",
+      "sub_en": "No raw fish.",
+      "sub_vi": "Không có cá sống.",
+      "sub_id": "Tanpa ikan mentah.",
+      "sub_es": "Sin pescado crudo.",
+      "sub_pt": "Sem peixe cru.",
+      "sub_ar": "بدون سمك نيء.",
+      "sub_fil": "Walang hilaw na isda.",
+      "sub_hi": "कोई कच्ची मछली नहीं।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "No raw fish."
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 0.6,
+      "dur": 1.5
+    },
+    {
+      "en": "Rice, sesame oil, egg, pickled radish, vegetables.",
+      "sub_en": "Rice, sesame oil, egg, pickled radish, vegetables,",
+      "sub_vi": "Cơm trộn dầu mè, trứng, củ cải muối, rau củ,",
+      "sub_id": "Nasi dengan minyak wijen, telur, lobak acar, sayuran,",
+      "sub_es": "Arroz con aceite de sésamo, huevo, rábano encurtido y verduras,",
+      "sub_pt": "Arroz com óleo de gergelim, ovo, rabanete em conserva e legumes,",
+      "sub_ar": "أرز بزيت السمسم وبيض ومخلل الفجل وخضار،",
+      "sub_fil": "Kanin na may sesame oil, itlog, atsarang labanos, gulay,",
+      "sub_hi": "तिल के तेल वाला चावल, अंडा, अचार वाली मूली, सब्ज़ियाँ,",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Rice, sesame oil, egg, pickled radish, vegetables,"
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 3.6,
+      "dur": 4.9
+    },
+    {
+      "en": "Rolled tight in seaweed.",
+      "sub_en": "Rolled tight in seaweed.",
+      "sub_vi": "Cuộn chặt trong rong biển.",
+      "sub_id": "Digulung rapat dalam rumput laut.",
+      "sub_es": "Enrollado bien apretado en alga.",
+      "sub_pt": "Enrolado bem apertado na alga.",
+      "sub_ar": "ملفوف بإحكام في الأعشاب البحرية.",
+      "sub_fil": "Mahigpit na nirolyo sa seaweed.",
+      "sub_hi": "समुद्री शैवाल में कसकर लपेटा गया।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "rolled tight in seaweed."
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 9.4,
+      "dur": 1.9
+    },
+    {
+      "en": "Picnics, road trips, school trips…",
+      "sub_en": "Picnics, road trips, school trips…",
+      "sub_vi": "Dã ngoại, du lịch bằng xe, chuyến đi học…",
+      "sub_id": "Piknik, perjalanan darat, study tour…",
+      "sub_es": "Picnics, viajes en coche, excursiones escolares…",
+      "sub_pt": "Piqueniques, viagens de carro, excursões da escola…",
+      "sub_ar": "نزهات، رحلات برية، رحلات مدرسية…",
+      "sub_fil": "Picnic, road trip, school trip…",
+      "sub_hi": "पिकनिक, रोड ट्रिप, स्कूल ट्रिप…",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Picnics, road trips, school trips…"
+        }
+      ],
+      "video": "vid2.mp4",
+      "video_ss": 2.0,
+      "dur": 2.5
+    },
+    {
+      "ko": "김밥",
+      "roman": "gimbap",
+      "en": "Cheap, filling, easy to carry",
+      "sub_en": "It's gimbap — cheap, filling, and easy to carry.",
+      "sub_vi": "Đó là gimbap — rẻ, chắc bụng và dễ mang theo.",
+      "sub_id": "Itu gimbap — murah, mengenyangkan, dan mudah dibawa.",
+      "sub_es": "Es gimbap: barato, llena y fácil de llevar.",
+      "sub_pt": "É gimbap — barato, enche a barriga e é fácil de levar.",
+      "sub_ar": "إنه غيمباب — رخيص ومُشبع وسهل الحمل.",
+      "sub_fil": "Ito ang gimbap — mura, nakakabusog, at madaling dalhin.",
+      "sub_hi": "यह गिम्बाप है — सस्ता, पेट भरने वाला और ले जाने में आसान।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "It's 김밥, gimbap — cheap, filling, and easy to carry."
+        }
+      ],
+      "video": "vid2.mp4",
+      "video_ss": 8.0,
+      "dur": 4.3
+    }
+  ],
+  "cta": {
+    "en": "In Korea — Gimbap or sushi? Pick one.",
+    "like": "Like if you'd eat it.",
+    "sub_en": "Gimbap or sushi? Pick one. …so please don't call it sushi.",
+    "sub_vi": "Gimbap hay sushi? Chọn một đi. …nên đừng gọi nó là sushi nhé.",
+    "sub_id": "Gimbap atau sushi? Pilih satu. …jadi jangan sebut itu sushi.",
+    "sub_es": "¿Gimbap o sushi? Elige uno. …así que no lo llames sushi.",
+    "sub_pt": "Gimbap ou sushi? Escolha um. …então não chame de sushi.",
+    "sub_ar": "غيمباب أم سوشي؟ اختر واحدًا. …لذا لا تسمّه سوشي.",
+    "sub_fil": "Gimbap o sushi? Pumili ka. …kaya huwag mo itong tawaging sushi.",
+    "sub_hi": "गिम्बाप या सुशी? एक चुनो। …इसलिए इसे सुशी मत कहो।",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "Gimbap or sushi? Pick one. …so please don't call it sushi."
+      }
+    ],
+    "video": "vid0.mp4",
+    "video_ss": 0.0,
+    "dur": 3.8
+  },
+  "particles": "none",
+  "voice_tempo": 1.18
+}

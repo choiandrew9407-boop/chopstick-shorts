@@ -1,0 +1,46 @@
+ep019 — 김밥 (한국 음식 4편, 2026-12-04)
+수집: 2026-12-04 (Asia/Seoul) · 무료 실사 스톡만 사용 (AI 이미지 0장, Google Flow 미사용)
+
+## 구성 (v6 루프 · 21.83초)
+0.00~2.90   훅      카드 `Not sushi. / Korea's favorite lunch.`            vid0 0.0~ (완성 김밥 한 접시 + 귤)
+2.90~4.40   1장면   카드 `No raw fish.`                                      vid1 0.6~ (쌀·당근·우엉·시금치 올리기)
+4.40~9.30   2장면   카드 `Rice, sesame oil, egg, pickled radish, vegetables.` vid1 3.6~ (재료를 김 위에 놓는 손)
+9.30~11.20  3장면   카드 `Rolled tight in seaweed.`                          vid1 9.4~ (김발로 단단히 마는 구간)
+11.20~13.70 4장면   카드 `Picnics, road trips, school trips…`                vid2 2.0~ (김밥 접시 클로즈업)
+13.70~18.00 5장면   카드 `김밥 (gimbap) · Cheap, filling, easy to carry`      vid2 8.0~
+18.00~21.83 엔딩    카드 `In Korea — Gimbap or sushi? Pick one.` / `Like if you'd eat it.`  vid0 0.0~ (훅과 같은 클립 → 루프)
+
+## vid0·vid2 — 완성 김밥 한 접시 (Pexels)
+  출처: Pexels / 바람개비 (ID 35196951)
+  원본: https://www.pexels.com/video/delicious-korean-kimbap-and-fresh-tangerines-35196951/
+  제목/설명: Delicious Korean Kimbap and Fresh Tangerines · 1080x1920 · 17.4초 · 30fps
+  사용: vid0 = 원본 전체(정지 화면이라 1.00→1.10 느린 줌 추가) /
+        vid2 = 크롭 860x1528@(110,170) + 1.00→1.12 줌 (접시 클로즈업)
+  라이선스: Pexels License — 상업적 사용·편집 무료, 출처 표기 의무 없음
+
+## vid1 — 김밥 마는 과정 (Pexels)
+  출처: Pexels / Dyon Siregar (ID 11587910)
+  원본: https://www.pexels.com/video/close-up-of-a-chef-preparing-a-sushi-roll-11587910/
+  제목은 "Sushi Roll"이지만 사이트 설명이 "Step-by-step process of preparing Korean kimbap roll with
+  careful precision."이고, 프레임을 직접 확인한 결과 **당근 채·우엉/소고기 조림·달걀 지단·시금치·단무지**가
+  들어간 김밥이다(생선회 0건). 제목의 sushi 표기를 그대로 신뢰하지 않고 화면으로 판정했다.
+  1080x1920 · 18.2초 · 24fps → 30fps 변환. 장면마다 다른 구간(video_ss 0.6 / 3.6 / 9.4)을 쓴다.
+  라이선스: Pexels License
+
+## 후보 폐기 (스시 혼입 방지)
+- Pexels 3195649·3195726·3195729·3195730·3195811 (Pressmaster 마키 시리즈): 아보카도·장어·오이 등
+  스시 재료가 명확해 폐기.
+- Pexels 8901943·8901945·8901946·8908404 (스시 셰프 마키/스시 라이스 시리즈): 스시로 판정.
+- Pexels 9435412 "Person Getting Kimbap on the Container": 설명이 "sushi rolls from a platter"이고
+  썸네일이 밥을 밖으로 말아 참깨를 입힌 컷 → 김밥 아님, 폐기.
+- Pixabay 영상 검색 `kimbap`/`gimbab` = 0건(2026-12-04 12:5x 확인).
+
+## 비한국 요소 검수 (qa-clip-checklist.md)
+- 전 구간 음식·손·김발·접시·귤만. 간판·번호판·노선도·외화 표기·외국어 포장 0건.
+- 사람 얼굴 0건(비닐장갑 낀 손과 팔만). 판독 가능한 문자 0건.
+- 화면에 얹은 한글은 핵심 표현 `김밥` 카드와 그 로마자뿐, 나머지 카드·메타는 영어/번역문만.
+
+## 검수 결과 (로컬 빌드 2026-12-04 13:02)
+- 길이 21.83초 · 1080x1920 30fps · 13.5MB · 통합 음량 -14.6 LUFS · 트루피크 -2.3 dBTP · 0 dB 샘플 0개
+- Gemini 재전사(gemini-3.5-flash)로 대사 일치 확인, `김밥`은 "kim-bap"으로 인식(ep018 떡볶이와 동일 수준)
+- 프레임 검수: `evidence/ep019_sheet.png`(17프레임), `evidence/ep019-upload/first_frame_check.png`(0초)
