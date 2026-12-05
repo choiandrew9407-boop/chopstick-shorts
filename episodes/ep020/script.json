@@ -1,0 +1,160 @@
+{
+  "id": "ep020",
+  "title_en": "This is not a pancake — it's Korea's sugar bomb 🥞 #shorts",
+  "description_en": "It looks like a pancake, but hotteok is Korea's winter street snack: dough filled with brown sugar, cinnamon and chopped nuts, pressed flat on a sizzling griddle and fried in oil until the outside turns crisp. Bite it while it's hot and the syrup inside spills out like lava. Street carts and market stalls sell them all winter for about 2,000 won.\n\nStock footage: Pexels (free license)\n\n#Korea #KoreanFood #Hotteok #KoreanStreetFood #WinterSnack #KoreanCulture #shorts",
+  "hashtags": [
+    "#Korea",
+    "#KoreanFood",
+    "#Hotteok",
+    "#KoreanStreetFood",
+    "#WinterSnack",
+    "#KoreanCulture",
+    "#shorts"
+  ],
+  "hook_en": "Not a pancake.\nKorea's sugar bomb.",
+  "badge": "IN KOREA",
+  "hook_sub_en": "This is not a pancake. It's a sugar bomb.",
+  "hook_vi": "Đây không phải bánh pancake. Đây là bom đường.",
+  "hook_id": "Ini bukan pancake. Ini bom gula.",
+  "hook_es": "Esto no es un pancake. Es una bomba de azúcar.",
+  "hook_pt": "Isto não é uma panqueca. É uma bomba de açúcar.",
+  "hook_ar": "هذا ليس بان كيك. إنها قنبلة سكر.",
+  "hook_fil": "Hindi ito pancake. Bomba ng asukal ito.",
+  "hook_hi": "यह पैनकेक नहीं है। यह चीनी का बम है।",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "This is not a pancake. It's a sugar bomb."
+    }
+  ],
+  "hook_bg": "bapsang",
+  "hook_video": "vid2.mp4",
+  "hook_dur": 2.9,
+  "scenes": [
+    {
+      "en": "Dough balls filled with brown sugar, cinnamon, nuts.",
+      "sub_en": "Dough balls filled with brown sugar, cinnamon and nuts.",
+      "sub_vi": "Những viên bột nhồi đường nâu, quế và hạt.",
+      "sub_id": "Bola adonan berisi gula merah, kayu manis, dan kacang.",
+      "sub_es": "Bolas de masa rellenas de azúcar moreno, canela y frutos secos.",
+      "sub_pt": "Bolas de massa recheadas com açúcar mascavo, canela e nozes.",
+      "sub_ar": "كرات عجين محشوة بالسكر البني والقرفة والمكسرات.",
+      "sub_fil": "Mga bolang harina na may laman na brown sugar, cinnamon, at nuts.",
+      "sub_hi": "मैदे की गोलियाँ जिनमें ब्राउन शुगर, दालचीनी और मेवे भरे हैं।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Dough balls filled with brown sugar, cinnamon and nuts."
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 0.4,
+      "dur": 3.2
+    },
+    {
+      "en": "Pressed flat on a hot griddle.",
+      "sub_en": "Pressed flat on a hot griddle.",
+      "sub_vi": "Ấn dẹt trên chảo nóng.",
+      "sub_id": "Dipipihkan di atas wajan panas.",
+      "sub_es": "Aplanadas en una plancha caliente.",
+      "sub_pt": "Achatadas numa chapa quente.",
+      "sub_ar": "تُضغط مسطحة على صاج ساخن.",
+      "sub_fil": "Pinipipi sa mainit na griddle.",
+      "sub_hi": "गरम तवे पर चपटा दबाया जाता है।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Pressed flat on a hot griddle."
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 1.9,
+      "dur": 2.3
+    },
+    {
+      "en": "Fried in oil until golden and crisp.",
+      "sub_en": "Fried in oil until golden and crisp.",
+      "sub_vi": "Chiên trong dầu đến khi vàng giòn.",
+      "sub_id": "Digoreng dalam minyak sampai keemasan dan renyah.",
+      "sub_es": "Fritas en aceite hasta dorarse y quedar crujientes.",
+      "sub_pt": "Fritas no óleo até ficarem douradas e crocantes.",
+      "sub_ar": "تُقلى في الزيت حتى تصبح ذهبية ومقرمشة.",
+      "sub_fil": "Piniprito sa mantika hanggang maging golden at malutong.",
+      "sub_hi": "तेल में सुनहरा और कुरकुरा होने तक तला जाता है।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Fried in oil until golden and crisp."
+        }
+      ],
+      "video": "vid2.mp4",
+      "video_ss": 1.7,
+      "dur": 2.5
+    },
+    {
+      "en": "Bite carefully — the syrup inside is molten.",
+      "sub_en": "Bite carefully — the syrup inside is molten.",
+      "sub_vi": "Cắn cẩn thận — siro bên trong rất nóng.",
+      "sub_id": "Gigit hati-hati — sirup di dalamnya panas meleleh.",
+      "sub_es": "Muerde con cuidado: el sirope de dentro está fundido.",
+      "sub_pt": "Morda com cuidado — a calda dentro está derretida.",
+      "sub_ar": "اعضّ بحذر — الشراب في الداخل منصهر.",
+      "sub_fil": "Ngatngatin nang maingat — tunaw ang syrup sa loob.",
+      "sub_hi": "धीरे से काटें — अंदर की चाशनी पिघली हुई है।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Bite carefully — the syrup inside is molten."
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 4.0,
+      "dur": 2.5
+    },
+    {
+      "ko": "호떡",
+      "roman": "hotteok",
+      "en": "2,000 won on a winter street",
+      "sub_en": "It's hotteok — two thousand won on a winter street.",
+      "sub_vi": "Đó là hotteok — hai nghìn won trên phố mùa đông.",
+      "sub_id": "Itu hotteok — dua ribu won di jalan musim dingin.",
+      "sub_es": "Es hotteok: dos mil wones en una calle de invierno.",
+      "sub_pt": "É hotteok — dois mil wons numa rua de inverno.",
+      "sub_ar": "إنه هوتوك — ألفا وون في شارع شتوي.",
+      "sub_fil": "Ito ang hotteok — dalawang libong won sa kalye tuwing taglamig.",
+      "sub_hi": "यह हॉटॉक है — सर्दियों की सड़क पर दो हज़ार वॉन।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "It's 호떡, hotteok — two thousand won on a winter street."
+        }
+      ],
+      "video": "vid0.mp4",
+      "video_ss": 0.4,
+      "dur": 4.0
+    }
+  ],
+  "cta": {
+    "en": "In Korea — Hotteok or pancake? Pick one.",
+    "like": "Like if you'd eat it.",
+    "sub_en": "Hotteok or a pancake? Pick one. …and don't burn your mouth.",
+    "sub_vi": "Hotteok hay pancake? Chọn một đi. …và đừng bỏng miệng nhé.",
+    "sub_id": "Hotteok atau pancake? Pilih satu. …dan jangan sampai mulutmu melepuh.",
+    "sub_es": "¿Hotteok o pancake? Elige uno. …y no te quemes la boca.",
+    "sub_pt": "Hotteok ou panqueca? Escolha um. …e não queime a boca.",
+    "sub_ar": "هوتوك أم بان كيك؟ اختر واحدًا. …ولا تحرق فمك.",
+    "sub_fil": "Hotteok o pancake? Pumili ka. …at huwag mong mapaso ang bibig mo.",
+    "sub_hi": "हॉटॉक या पैनकेक? एक चुनो। …और अपना मुँह मत जलाओ।",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "Hotteok or a pancake? Pick one. …and don't burn your mouth."
+      }
+    ],
+    "video": "vid2.mp4",
+    "video_ss": 0.0,
+    "dur": 3.4
+  },
+  "particles": "none",
+  "voice_tempo": 1.18
+}

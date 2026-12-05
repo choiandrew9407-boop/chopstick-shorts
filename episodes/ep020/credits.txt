@@ -1,0 +1,58 @@
+ep020 — 호떡 (한국 음식 5편, 2026-12-05)
+수집: 2026-12-05 (Asia/Seoul) · 무료 실사 스톡만 사용 (AI 이미지 0장, Google Flow 미사용)
+
+## 구성 (v6 루프 · 21.80초)
+0.00~2.90   훅      카드 `Not a pancake. / Korea's sugar bomb.`        vid2 0.0~ (기름에 튀기는 호떡, 장갑 낀 손)
+2.90~6.34   1장면   카드 `Dough balls filled with brown sugar, cinnamon, nuts.` vid1 0.4~ (그리들 위 반죽·호떡 클로즈업)
+6.34~8.64   2장면   카드 `Pressed flat on a hot griddle.`               vid1 1.9~ (반죽을 눌러 굽는 판)
+8.64~11.57  3장면   카드 `Fried in oil until golden and crisp.`         vid2 1.7~ (기름에서 노릇하게 익는 호떡)
+11.57~14.29 4장면   카드 `Bite carefully — the syrup inside is molten.` vid1 4.0~ (뒤집는 손·노릇한 호떡)
+14.29~18.41 5장면   카드 `호떡 (hotteok) · 2,000 won on a winter street` vid0 0.4~ (완성 호떡이 수북이 쌓인 진열대)
+18.41~21.80 엔딩    카드 `In Korea — Hotteok or pancake? Pick one.` / `Like if you'd eat it.`  vid2 0.0~ (훅과 같은 클립 → 루프)
+
+## vid0 — 완성 호떡 더미 (Pexels)
+  출처: Pexels / Stas Knop (ID 31801688)
+  원본: https://www.pexels.com/video/street-food-vendor-preparing-delicious-pastries-31801688/
+  원본 스펙: 3840x2160 · 9.4초 · 23.98fps
+  사용: `crop=810:1440:2700:600` → 1080x1920 (완성 호떡이 쌓인 진열대 + 집게만 남김). 배경 손님 얼굴이
+        들어오지 않도록 2.4배 확대 크롭.
+  라이선스: Pexels License — 상업적 사용·편집 무료, 출처 표기 의무 없음
+
+## vid1 — 그리들에서 굽는 호떡 (Pexels)
+  출처: Pexels / Dominiquemel16 Ramos (ID 40820060)
+  원본: https://www.pexels.com/video/traditional-korean-pancake-street-food-preparation-40820060/
+  제목/설명: Traditional Korean Pancake Street Food Preparation · "Woman prepares savory Korean pancakes
+             on a hot griddle. Authentic street food scene." · 3840x2160 · 18.8초 · 29.97fps
+  사용: `crop=864:1536:1500:560` → 1080x1920 (그리들·반죽·장갑 낀 손만). 장면마다 다른 구간(video_ss 0.4 / 1.9 / 4.0).
+  한국 음식 판정 근거: 같은 클립 후반(원본 16초 부근) 벽면에 **`호떡 2,000원` 한글 가격표**가 찍혀 있고,
+        반죽을 둥글게 눌러 굽는 호떡 그리들 방식이 그대로 보인다. 사이트 영문 제목의 "savory pancake"만
+        믿지 않고 화면(가격표)으로 확인했다.
+  라이선스: Pexels License
+
+## vid2 — 기름에 튀기는 호떡 (Pexels)
+  출처: Pexels / (ID 20672041, 사이트 표기 제목 없음)
+  원본: https://www.pexels.com/video/20672041/
+  원본 스펙: 1440x2560 (9:16 세로 원본) · 5.5초 · 59.94fps
+  사용: `crop=1181:2100:130:280` → 1080x1920. 상단의 중국어 표기 병·간판이 잘리도록 크롭했고, 하단 검은
+        용기의 영문 각인("HARD…")은 자막 카드(y≥940) 뒤로 가린다.
+  라이선스: Pexels License
+
+## 후보 폐기 (호떡 아님·비한국 요소)
+- Pexels 6327752·6327761·6327766: 크림 쿠키·과자. 호떡 아님.
+- Pexels 34141287 (2160x3840 세로): 큰 전병을 자르는 장면. 호떡 아님.
+- Pexels 34141846 (Kaiserschmarrn), 38798879 (bannock), 27490753·27490762 (paratha), 11553217,
+  12013788 (큰 반죽을 펴는 거리 음식): 호떡 아님.
+- Pexels 31613021 (원형 팬에 기름 튀긴 팬케이크): 호떡으로 단정할 근거 부족 → 폐기.
+- 31801688·40820060의 넓은 구도: 배경 손님 얼굴이 들어와 2.4~2.8배 확대 크롭으로 대체.
+
+## 비한국 요소 검수 (qa-clip-checklist.md)
+- 최종 화면: 호떡 반죽·그리들·기름·장갑 낀 손·완성 호떡·집게만. 사람 얼굴 0건.
+- 중국어·영문 간판·용기 각인은 크롭/카드로 제거. 판독 가능한 외국어 문자 0건.
+- 화면에 얹은 한글은 핵심 표현 `호떡` 카드와 그 로마자뿐, 나머지 카드·메타는 영어/번역문만.
+
+## 검수 결과 (로컬 빌드 2026-12-05 17:38)
+- 길이 21.80초 · 1080x1920 30fps · 11.7MB · 통합 음량 -14.5 LUFS · 트루피크 -2.4 dBTP · 0 dB 샘플 0개
+- 음성: Google AI Studio `gemini-3.8-flash-tts` `Charon` 7회 호출(실패 0) · 속도 1.18배 · -1.5 dB 헤드룸
+- Gemini 3.5 재전사로 대사 일치 확인("This is not a pancake, it's a sugar bomb … It's hotteok. 2,000 won
+  on a winter street … and don't burn your mouth") — `호떡`은 "hotteok"으로 인식
+- 프레임 검수: `evidence/ep020_sheet.png`(22프레임), `evidence/ep020-upload/first_frame_check.png`(0초)
