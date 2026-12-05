@@ -1,0 +1,38 @@
+ep021 — 어묵 (한국 음식 6편, 2026-12-05)
+수집: 2026-12-05 (Asia/Seoul) · 무료 실사 스톡만 사용 (AI 이미지 0장, Google Flow 미사용)
+
+## 구성 (v6 루프 · 20.90초)
+0.00~3.37   훅      카드 `Not a hot dog. / Korea's fish cake.`            vid1 0.0~ (노점 어묵 트레이·김)
+3.37~6.82   1장면   카드 `Fish paste, pressed flat and wrapped around a stick.` vid0 0.0~ (국물에 잠긴 어묵 꼬치)
+6.82~9.43   2장면   카드 `Simmered in hot anchovy-kelp broth.`             vid1 2.2~ (김이 오르는 어묵 트레이)
+9.43~12.37  3장면   카드 `About one thousand won a skewer — broth is free.` vid0 4.0~ (어묵 꼬치 클로즈업)
+12.37~16.96 4장면   카드 `어묵 (eomuk) · Chewy, savory, made for cold days` vid0 7.5~ (냄비 속 어묵)
+16.96~20.92 엔딩    카드 `In Korea — one skewer or five? Pick one.` / `Like if you'd eat it.`  vid1 0.0~ (훅과 같은 클립 → 루프)
+
+## vid0 — 어묵 꼬치가 국물에 잠긴 냄비 (Pexels)
+  출처: Pexels / Dyon Siregar (ID 11556562)
+  원본: https://www.pexels.com/video/close-up-of-fish-cake-skewers-in-a-pot-11556562/
+  사이트 설명: "Close-up of Korean fish cake skewers simmering in a pot, a savory cultural delight."
+  태그: Korean Street Food · Myeongdong · Fish Cake
+  원본 스펙: 1080x1920 (9:16 세로 원본) · 11.97초 · 24fps
+  사용: 세로 원본 그대로 `scale=1080:1920` (크롭 없음). 화면에 사람·문자 없음.
+  라이선스: Pexels License — 상업적 사용·편집 무료, 출처 표기 의무 없음
+
+## vid1 — 노점 어묵 트레이 (Pexels)
+  출처: Pexels / fey wardhani (ID 41315628)
+  원본: https://www.pexels.com/video/street-vendor-cooking-skewers-in-bustling-market-41315628/
+  태그: Korean Street Food · Korean · Seoul Street
+  원본 스펙: 1440x2560 (9:16 세로 원본) · 6.15초 · 60fps
+  사용: `crop=810:1440:315:1120` → 1080x1920. 상단의 판매자 얼굴·배경 간판을 잘라내고
+        어묵 꼬치가 김이 오르는 트레이와 장갑 낀 손만 남겼다(얼굴 0건).
+  라이선스: Pexels License
+
+## 후보 폐기 (어묵 아님·비한국·얼굴 노출)
+  40352939 — 한국 시장에서 어묵을 먹는 여성 2명. 화면에 얼굴이 크게 잡혀 폐기.
+  36021178 — 인도네시아 노점(비한국).
+  5915846 — 건어물(쥐포·오징어) 꼬치, 어묵 아님.
+  4551330 — 떡볶이 컵, 어묵 아님.
+  35224621 — "homemade fish cakes" 프라이팬. 한국 어묵으로 단정할 근거 없음.
+  30776422/30776423/30776303/30776363/30776420/30776424 — 사이트가 'Japanese oden'으로 표기한
+        오뎅 세트. 화면은 어묵과 비슷하지만 한국 소재로 확인되지 않아 IN KOREA 배지와 충돌하므로 사용하지 않음.
+  6327752/6327761/6327766 — 쿠키(어묵 아님).

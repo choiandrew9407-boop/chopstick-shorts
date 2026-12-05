@@ -1,0 +1,140 @@
+{
+  "id": "ep021",
+  "title_en": "This is not a hot dog — it's Korea's fish cake 🍢 #shorts",
+  "description_en": "On every Korean winter street there is a steaming tray of eomuk: fish cake skewers made from minced pollack and starch, pressed flat, wrapped around sticks and simmered in hot anchovy-kelp broth. Chewy, savory and about 1,000 won a skewer — the broth is usually free. Locals stand at the cart and drink a cup while they eat.\n\nStock footage: Pexels (free license)\n\n#Korea #KoreanFood #Eomuk #FishCake #KoreanStreetFood #KoreanCulture #shorts",
+  "hashtags": [
+    "#Korea",
+    "#KoreanFood",
+    "#Eomuk",
+    "#FishCake",
+    "#KoreanStreetFood",
+    "#KoreanCulture",
+    "#shorts"
+  ],
+  "hook_en": "Not a hot dog.\nKorea's fish cake.",
+  "badge": "IN KOREA",
+  "hook_sub_en": "This is not a hot dog. It's Korean fish cake.",
+  "hook_vi": "Đây không phải xúc xích. Đây là chả cá Hàn Quốc.",
+  "hook_id": "Ini bukan sosis. Ini fish cake Korea.",
+  "hook_es": "Esto no es un perrito caliente. Es pastel de pescado coreano.",
+  "hook_pt": "Isto não é cachorro-quente. É bolinho de peixe coreano.",
+  "hook_ar": "هذا ليس هوت دوغ. إنه كعك السمك الكوري.",
+  "hook_fil": "Hindi ito hotdog. Fish cake ito ng Korea.",
+  "hook_hi": "यह हॉट डॉग नहीं है। यह कोरियाई फिश केक है।",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "This is not a hot dog. It's Korean fish cake."
+    }
+  ],
+  "hook_bg": "bapsang",
+  "hook_video": "vid1.mp4",
+  "hook_dur": 2.9,
+  "scenes": [
+    {
+      "en": "Fish paste, pressed flat and wrapped around a stick.",
+      "sub_en": "Fish paste, pressed flat and wrapped around a stick.",
+      "sub_vi": "Chả cá giã nhuyễn, ép dẹt rồi cuộn quanh que.",
+      "sub_id": "Pasta ikan digiling, dipipihkan, lalu dililitkan ke tusuk.",
+      "sub_es": "Pasta de pescado picada, aplanada y enrollada en un palo.",
+      "sub_pt": "Pasta de peixe moída, achatada e enrolada num espeto.",
+      "sub_ar": "عجينة سمك مطحونة تُفرد وتُلف حول عود.",
+      "sub_fil": "Minced fish paste na pinipi at binalot sa stick.",
+      "sub_hi": "मछली का पेस्ट दबाकर चपटा किया और छड़ी पर लपेटा जाता है।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Fish paste, pressed flat and wrapped around a stick."
+        }
+      ],
+      "video": "vid0.mp4",
+      "video_ss": 0.0,
+      "dur": 3.2
+    },
+    {
+      "en": "Simmered in hot anchovy-kelp broth.",
+      "sub_en": "Simmered in hot anchovy-kelp broth.",
+      "sub_vi": "Ninh trong nước dùng cá cơm và tảo bẹ nóng hổi.",
+      "sub_id": "Direbus dalam kuah anchovy dan rumput laut panas.",
+      "sub_es": "Cocida en caldo caliente de anchoa y alga kelp.",
+      "sub_pt": "Cozida em caldo quente de anchova e alga kelp.",
+      "sub_ar": "تُطهى في مرق ساخن بالأنشوجة والأعشاب البحرية.",
+      "sub_fil": "Pinapakulo sa mainit na sabaw ng dilis at kelp.",
+      "sub_hi": "गरम एंकोवी-केल्प शोरबे में उबाला जाता है।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Simmered in hot anchovy-kelp broth."
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 2.2,
+      "dur": 2.3
+    },
+    {
+      "en": "About one thousand won a skewer — broth is free.",
+      "sub_en": "About one thousand won a skewer — broth is free.",
+      "sub_vi": "Khoảng một nghìn won một que — nước dùng miễn phí.",
+      "sub_id": "Sekitar seribu won per tusuk — kuahnya gratis.",
+      "sub_es": "Unos mil wones por brocheta: el caldo es gratis.",
+      "sub_pt": "Cerca de mil wons por espeto — o caldo é grátis.",
+      "sub_ar": "حوالي ألف وون للعود — والمرق مجاني.",
+      "sub_fil": "Mga isang libong won bawat stick — libre ang sabaw.",
+      "sub_hi": "लगभग एक हज़ार वॉन प्रति स्टिक — शोरबा मुफ़्त।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "About one thousand won a skewer. The broth is free."
+        }
+      ],
+      "video": "vid0.mp4",
+      "video_ss": 4.0,
+      "dur": 2.5
+    },
+    {
+      "ko": "어묵",
+      "roman": "eomuk",
+      "en": "Chewy, savory, made for cold days",
+      "sub_en": "It's eomuk — chewy, savory and made for cold days.",
+      "sub_vi": "Đó là eomuk — dai, đậm vị, món ấm cho ngày lạnh.",
+      "sub_id": "Itu eomuk — kenyal, gurih, cocok untuk hari dingin.",
+      "sub_es": "Es eomuk: tierno, sabroso y hecho para los días fríos.",
+      "sub_pt": "É eomuk — macio, saboroso e feito para dias frios.",
+      "sub_ar": "إنه أوموك — مطاطي ولذيذ، صُنع للأيام الباردة.",
+      "sub_fil": "Ito ang eomuk — malambot, malasa, para sa malamig na araw.",
+      "sub_hi": "यह ओमुक है — चबाने लायक, स्वादिष्ट, ठंडे दिनों के लिए।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "It's eomuk — chewy, savory, and made for cold days."
+        }
+      ],
+      "video": "vid0.mp4",
+      "video_ss": 7.5,
+      "dur": 4.0
+    }
+  ],
+  "cta": {
+    "en": "In Korea — one skewer or five? Pick one.",
+    "like": "Like if you'd eat it.",
+    "sub_en": "Eomuk or a hot dog? Pick one. …and drink the broth.",
+    "sub_vi": "Chả cá hay xúc xích? Chọn một đi. …và nhớ uống nước dùng.",
+    "sub_id": "Fish cake atau sosis? Pilih satu. …dan minum kuahnya.",
+    "sub_es": "¿Pastel de pescado o perrito? Elige uno. …y tómate el caldo.",
+    "sub_pt": "Bolinho de peixe ou cachorro-quente? Escolha um. …e tome o caldo.",
+    "sub_ar": "كعك السمك أم هوت دوغ؟ اختر واحدًا. …واشرب المرق.",
+    "sub_fil": "Fish cake o hotdog? Pumili ka. …at inumin ang sabaw.",
+    "sub_hi": "फिश केक या हॉट डॉग? एक चुनो। …और शोरबा पी लो।",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "Eomuk or a hot dog? Pick one. …and drink the broth."
+      }
+    ],
+    "video": "vid1.mp4",
+    "video_ss": 0.0,
+    "dur": 3.4
+  },
+  "particles": "none",
+  "voice_tempo": 1.0
+}
