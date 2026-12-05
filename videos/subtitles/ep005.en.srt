@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:03,000
+Can fried chicken find you here?
+
+2
+00:00:03,000 --> 00:00:05,900
+치맥 (chimaek)
+Chicken plus beer. One word.
+
+3
+00:00:05,900 --> 00:00:10,700
+배달 왔습니다! (baedal watseumnida!)
+Your delivery is here. At a park.
+
+4
+00:00:10,700 --> 00:00:15,500
+배달존 (baedal-jon)
+Parks have official delivery zones.
+
+5
+00:00:15,500 --> 00:00:21,100
+맛있게 드세요 (masitge deuseyo)
+Is this normal in your country?
