@@ -103,3 +103,11 @@ Stock footage: Pexels (free license)
 
 ## 첫 댓글
 `Mix it first, or eat it neat? Pick one. 🥄` — 링크·해시태그 없음, 상단 고정 시도
+
+## 발행 결과 (2026-12-09 01:11 KST)
+- 공개 URL: **https://youtube.com/shorts/-uKFmqkQ_8c** (`Chopstick Club` · 게시일 2026. 12. 9.)
+- 공개 상태: **공개** / 아동용 아님 / 유료 프로모션 아니요 / **AI 사용 아니요(OFF)** · 동영상 언어 영어
+- 자막: 영어(기본·직접 업로드·게시) + 베트남어·스페인어·아랍어·인도네시아어·포르투갈어(브라질)·필리핀어·힌디어 각 **1개 게시** / 일본어 자막 없음(제목·설명만)
+- 제목 및 설명 번역: 8개 언어(vi·es·ar·id·ja·pt·fil·hi) 모두 **게시**
+- 첫 댓글: `Mix it first, or eat it neat? Pick one. 🥄` — @ChopstickClub, **상단 고정 완료**
+- 증빙: `ep022/screenshots/01_published_dialog.png` · `02_details_public_audience.png` · `03_paid_promo_ai_off.png` · `04_translations_8langs.png` · `05_public_shorts_playing.png` · `06_pinned_comment.png` · `07_qa_frame_sheet.png`
