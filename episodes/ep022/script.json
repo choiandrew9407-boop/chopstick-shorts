@@ -1,0 +1,161 @@
+{
+  "id": "ep022",
+  "status": "RENDERED 2026-12-09 — hook A (대표 확정 2026-12-08), Charon/gemini-3.8-flash-tts, voice_tempo 1.35",
+  "title_en": "Don't eat bibimbap yet — mix it first 🥄 #shorts",
+  "description_en": "Bibimbap means \"mixed rice\": rice in a bowl with vegetables, meat and a fried egg on top. In the hot stone-bowl version (dolsot bibimbap), the bowl keeps cooking at the table and the rice at the bottom turns crispy. Add the sauce, then mix everything before the first bite.\n\nStock footage: Pexels (free license)\n\n#Korea #KoreanFood #Bibimbap #DolsotBibimbap #KoreanCulture #LearnKorean #shorts",
+  "hashtags": [
+    "#Korea",
+    "#KoreanFood",
+    "#Bibimbap",
+    "#DolsotBibimbap",
+    "#KoreanCulture",
+    "#LearnKorean",
+    "#shorts"
+  ],
+  "hook_en": "Don't eat it yet.\nMix it first.",
+  "badge": "IN KOREA",
+  "hook_sub_en": "Don't eat it yet. Mix it first.",
+  "hook_vi": "Đừng ăn vội. Trộn đều trước đã.",
+  "hook_id": "Jangan dimakan dulu. Aduk dulu.",
+  "hook_es": "No lo comas todavía. Primero mézclalo.",
+  "hook_pt": "Não coma ainda. Misture primeiro.",
+  "hook_ar": "لا تأكله بعد. اخلطه أولًا.",
+  "hook_fil": "Huwag mo munang kainin. Haluin mo muna.",
+  "hook_hi": "अभी मत खाओ। पहले मिलाओ।",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "Don't eat it yet. Mix it first."
+    }
+  ],
+  "hook_bg": "bapsang",
+  "hook_video": "vid0.mp4",
+  "hook_dur": 2.3,
+  "scenes": [
+    {
+      "en": "A stone bowl, still on the flame.",
+      "sub_en": "A stone bowl, still on the flame.",
+      "sub_vi": "Một bát đá, vẫn còn trên lửa.",
+      "sub_id": "Mangkuk batu, masih di atas api.",
+      "sub_es": "Un cuenco de piedra, todavía al fuego.",
+      "sub_pt": "Uma tigela de pedra, ainda no fogo.",
+      "sub_ar": "وعاء حجري، لا يزال على النار.",
+      "sub_fil": "Isang mangkok na bato, nasa apoy pa.",
+      "sub_hi": "पत्थर का कटोरा, अभी भी आग पर।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "A stone bowl, still on the flame."
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 2.0,
+      "dur": 2.4
+    },
+    {
+      "en": "Rice in the middle, toppings around, egg on top.",
+      "sub_en": "Rice in the middle, toppings around it, an egg on top.",
+      "sub_vi": "Cơm ở giữa, các món ăn kèm xung quanh, trứng ở trên.",
+      "sub_id": "Nasi di tengah, topping di sekelilingnya, telur di atas.",
+      "sub_es": "Arroz en el centro, ingredientes alrededor y un huevo encima.",
+      "sub_pt": "Arroz no meio, acompanhamentos em volta e um ovo por cima.",
+      "sub_ar": "الأرز في الوسط، والمكونات حوله، وبيضة في الأعلى.",
+      "sub_fil": "Kanin sa gitna, toppings sa paligid, itlog sa ibabaw.",
+      "sub_hi": "बीच में चावल, चारों ओर टॉपिंग, ऊपर अंडा।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Rice in the middle, toppings around it, an egg on top."
+        }
+      ],
+      "video": "vid2.mp4",
+      "video_ss": 1.0,
+      "dur": 3.2
+    },
+    {
+      "en": "The hot bowl turns the bottom rice crispy.",
+      "sub_en": "The hot bowl turns the bottom rice crispy.",
+      "sub_vi": "Bát nóng làm lớp cơm dưới đáy giòn lên.",
+      "sub_id": "Mangkuk panas membuat nasi di dasar jadi renyah.",
+      "sub_es": "El cuenco caliente dora el arroz del fondo.",
+      "sub_pt": "A tigela quente deixa o arroz do fundo crocante.",
+      "sub_ar": "الوعاء الساخن يجعل الأرز في القاع مقرمشًا.",
+      "sub_fil": "Ang mainit na mangkok ang nagpapalutong sa kanin sa ilalim.",
+      "sub_hi": "गरम कटोरा नीचे के चावल को कुरकुरा बना देता है।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "The hot bowl turns the bottom rice crispy."
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 9.0,
+      "dur": 2.6
+    },
+    {
+      "en": "Add the sauce. Then mix everything.",
+      "sub_en": "Add the sauce. Then mix everything.",
+      "sub_vi": "Cho nước sốt vào. Rồi trộn đều tất cả.",
+      "sub_id": "Tambahkan saus. Lalu aduk semuanya.",
+      "sub_es": "Añade la salsa. Luego mézclalo todo.",
+      "sub_pt": "Coloque o molho. Depois misture tudo.",
+      "sub_ar": "أضف الصلصة. ثم اخلط كل شيء.",
+      "sub_fil": "Lagyan ng sarsa. Tapos haluin lahat.",
+      "sub_hi": "सॉस डालो। फिर सब कुछ मिला दो।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Add the sauce. Then mix everything."
+        }
+      ],
+      "video": "vid0.mp4",
+      "video_ss": 4.0,
+      "dur": 2.6
+    },
+    {
+      "ko": "비빔밥",
+      "roman": "bibimbap",
+      "en": "literally \"mixed rice\"",
+      "sub_en": "It's bibimbap — it literally means \"mixed rice.\"",
+      "sub_vi": "Đó là bibimbap — nghĩa đen là \"cơm trộn\".",
+      "sub_id": "Itu bibimbap — artinya \"nasi campur\".",
+      "sub_es": "Es bibimbap: literalmente, \"arroz mezclado\".",
+      "sub_pt": "É bibimbap — literalmente, \"arroz misturado\".",
+      "sub_ar": "إنه بيبمباب — ومعناه حرفيًا \"أرز مخلوط\".",
+      "sub_fil": "Ito ang bibimbap — ang ibig sabihin ay \"hinalong kanin.\"",
+      "sub_hi": "यह बिबिमबाप है — इसका मतलब है \"मिला हुआ चावल\"।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "It's 비빔밥, bibimbap — it literally means mixed rice."
+        }
+      ],
+      "video": "vid0.mp4",
+      "video_ss": 15.0,
+      "dur": 3.8
+    }
+  ],
+  "cta": {
+    "en": "In Korea — Mix it or eat it neat? Pick one.",
+    "like": "Like if you'd mix it.",
+    "sub_en": "Mix it, or eat it neat? Pick one. …just don't eat it yet.",
+    "sub_vi": "Trộn lên, hay ăn nguyên vậy? Chọn một đi. …chỉ là đừng ăn vội.",
+    "sub_id": "Diaduk, atau dimakan apa adanya? Pilih satu. …tapi jangan dimakan dulu.",
+    "sub_es": "¿Mezclarlo o comerlo tal cual? Elige uno. …pero no lo comas todavía.",
+    "sub_pt": "Misturar ou comer assim mesmo? Escolha um. …só não coma ainda.",
+    "sub_ar": "تخلطه أم تأكله كما هو؟ اختر واحدًا. …لكن لا تأكله بعد.",
+    "sub_fil": "Haluin, o kainin nang ganyan? Pumili ka. …pero huwag mo munang kainin.",
+    "sub_hi": "मिलाओगे या ऐसे ही खाओगे? एक चुनो। …बस अभी मत खाना।",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "Mix it, or eat it neat? Pick one. …just don't eat it yet."
+      }
+    ],
+    "video": "vid0.mp4",
+    "video_ss": 0.0,
+    "dur": 4.3
+  },
+  "particles": "none",
+  "voice_tempo": 1.35
+}

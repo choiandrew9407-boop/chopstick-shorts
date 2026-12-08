@@ -1,0 +1,75 @@
+ep022 — 비빔밥 (돌솥비빔밥) (한국 음식 편, 2026-12-08 초안)
+수집: 2026-12-08 (Asia/Seoul) · 무료 실사 스톡만 사용 (AI 이미지 0장, Google Flow 미사용)
+상태: 초안. 렌더 안 함, TTS 안 만듦, 번역 원어민 확인 전, 훅은 대표 선택 전(기본값 A)
+
+## 구성 (계획 · 합계 21.3초, 렌더 후 실측 필요)
+0.00~2.90   훅      카드 `Don't eat it yet. / Mix it first.`                        vid0 0.5~ (계란 얹은 돌솥, 소스 붓기 직전)
+2.90~5.50   1장면   카드 `A stone bowl, still on the flame.`                      vid1 2.0~ (가스불 위 돌솥, 파란 불꽃)
+5.50~8.70   2장면   카드 `Rice in the middle, toppings around, egg on top.`       vid2 1.0~ (밥 가운데·나물 둘레 → 계란 얹기)
+8.70~11.30  3장면   카드 `The hot bowl turns the bottom rice crispy.`             vid1 9.0~ (불 위 돌솥)
+11.30~14.10 4장면   카드 `Add the sauce. Then mix everything.`                    vid0 4.0~ (소스 붓고 숟가락으로 비비기 시작)
+14.10~17.90 5장면   카드 `비빔밥 (bibimbap) · literally "mixed rice"`             vid0 15.0~ (숟가락으로 비비는 중)
+17.90~21.30 엔딩    카드 `In Korea — Mix it or eat it neat? Pick one.` / `Like if you'd mix it.`  vid0 0.5~ (훅과 같은 클립 → 루프)
+
+## vid0 — 돌솥비빔밥에 소스를 붓고 비비는 장면 (Pexels)
+  출처: Pexels / ROMAN ODINTSOV (ID 5337027)
+  원본: https://www.pexels.com/video/person-mixing-the-food-5337027/
+  페이지 설명: "Close-up video of pouring sauce on bibimbap in a stone bowl."
+  받은 파일: https://videos.pexels.com/video-files/5337027/5337027-uhd_2732_1440_30fps.mp4
+  파일 스펙(ffmpeg 확인): 2732x1440 · 52.79초 · 29.97fps · 72.6MB
+  사용(계획): `crop=810:1440:1336:0` → scale 1080x1920. 미리보기 프레임 0.5/4/15/40초 확인 — 돌솥·계란·소스·숟가락과
+        손 일부만(초반 소스 붓는 손이 프레임 상단에 잠깐 보임). 사람 얼굴 0, 판독 가능한 글자 0.
+  주의: 소스 색이 갈색에 가깝다. 고추장이라고 단정하지 않으려고 대사는 "the sauce"로 썼다.
+  라이선스: Pexels License — 상업적 사용·편집 무료, 출처 표기 의무 없음
+
+## vid1 — 가스불 위 돌솥비빔밥 (Pexels)
+  출처: Pexels / Roman Odintsov (ID 5337025)
+  원본: https://www.pexels.com/video/close-up-view-of-a-bowl-on-gas-stove-5337025/
+  페이지 설명: "Delicious Korean bibimbap cooking on stovetop, close-up view."
+  받은 파일: https://videos.pexels.com/video-files/5337025/5337025-uhd_2732_1440_30fps.mp4
+  파일 스펙: 2732x1440 · 17.02초 · 29.97fps · 12.5MB
+  사용(계획): `crop=810:1440:1217:0` → 1080x1920. 미리보기 2.0초 확인 — 돌솥·나물·밥·불꽃만.
+  라이선스: Pexels License
+
+## vid2 — 밥 위에 계란 얹기 (Pexels)
+  출처: Pexels / ROMAN ODINTSOV (ID 5337024)
+  원본: https://www.pexels.com/video/sunny-side-up-fried-egg-on-top-of-rice-and-vegetable-bowl-5337024/
+  페이지 설명: "Close-up of delicious Korean bibimbap with sunny-side-up egg."
+  받은 파일: https://videos.pexels.com/video-files/5337024/5337024-uhd_2732_1440_30fps.mp4
+  파일 스펙: 2732x1440 · 10.18초 · 29.97fps · 8.4MB
+  사용(계획): `crop=810:1440:1075:0` → 1080x1920. 미리보기 1.0초 확인 — 돌솥·밥·나물(뒤집개는 2초 이후 등장).
+  라이선스: Pexels License
+
+※ 세 클립 모두 같은 작가의 같은 촬영분(같은 돌솥)이라 화면이 한 그릇으로 이어진다.
+※ 크롭은 make_clips.sh로 미리 해 둠(build.py는 가운데 크롭만 하므로). 결과 vid0 25.00초·vid1 17.00초·vid2 10.13초, 모두 1080x1920,
+  6장면 프레임 확인 완료(2026-12-08). 원본은 clips/src_*.mp4.
+※ 페이지 표기 해상도는 4096x2160이지만 받은 파일은 2732x1440이다. 크롭 좌표는 받은 파일 기준.
+
+## 후보 — 쓰지 않음 (이유)
+- Pexels 35196990 "Vibrant Korean hansik meal spread" (바람개비 바람개비, 1080x1920 세로, 13초)
+  https://www.pexels.com/video/vibrant-korean-hansik-meal-spread-35196990/
+  → 여러 음식이 한 상에 나와 '영상 1개 = 음식 1개' 규칙(lessons 12/1)에 어긋남. 예비용.
+- Pexels 39340779 "Flavorful Korean bibimbap in Nanning" → 촬영지가 중국 난닝으로 표기돼 있음. 비한국 요소 위험으로 제외.
+- Pexels 32094870 "Hands mixing colorful Asian bowl with chopsticks" → 비빔밥으로 단정할 근거 없음(제목상 'Asian bowl'). 영상 미확인.
+- Pexels 4828263 (poke bowl), 7656209·7656173·7656165 (샐러드·라이스볼), 6327117 (샐러드) → 비빔밥 아님.
+
+## 비한국 요소 검수 (렌더 후 다시 할 것)
+- 미리보기 6프레임(크롭 적용) 기준: 사람 얼굴 0, 외국어·브랜드 글자 0.
+- 렌더 후 전 구간 프레임 시트로 다시 확인해야 함(아직 안 함).
+
+## 사실 확인 메모
+- "bibimbap = mixed rice": 비빔(비비다) + 밥. 사전적 의미.
+- "The hot bowl turns the bottom rice crispy": 돌솥비빔밥의 누룽지. 화면에 누룽지가 직접 보이지는 않는다 → 대표·피클이 문제 삼으면 3장면 대사를 "The bowl stays hot to the last bite."로 바꾼다.
+- 가격은 화면 근거가 없어 넣지 않았다.
+
+## 렌더 결과 (2026-12-09 00:52 KST)
+- 파일: `out/ep022/ep022.mp4` · 21.20초 · 1080x1920 · 30fps · 13.4MB · H.264 4.9Mbps + AAC 44.1kHz 스테레오 147kbps
+- 음량: loudnorm 측정 **-14.98 LUFS** · 피크 **-2.3 dBFS** · 0 dB 샘플 0 (2패스 loudnorm I=-14/TP=-2.5/LRA=7 + alimiter -2.5 dBFS)
+- 음성: `gemini-3.8-flash-tts` · `Charon` · v0~v6 7개 (hook 1.90s / s1 2.39s / s2 3.63s / s3 2.80s / s4 2.41s / s5 4.67s / cta 5.40s 원본)
+- 템포: `voice_tempo` **1.35** (1.18에서는 총 23.8초로 22초를 넘어 조정) · 구간 길이 2.3 / 2.4 / 3.2 / 2.6 / 2.6 / 3.8 / 4.3 = 21.2초
+- 크롭 결과: vid0 52.80초(25초 이상 요건 충족) · vid1 17.03초 · vid2 10.17초, 모두 1080x1920 30fps
+- 검수: 1fps·2fps 전 구간 프레임 시트(`ep022/qa/sheet_1fps.png`, `sheet_2fps.png`) 직접 확인 — 사람 얼굴 0(손만 일부) ·
+  비한국어 글자·브랜드·워터마크 0 · 자막 카드 잘림 0 · `IN KOREA` 배지 첫 프레임부터 y=330 고정·카드 겹침 0 · 마지막 프레임→훅 루프 연결 확인
+- 3장면 문구: **원안 유지** `The hot bowl turns the bottom rice crispy.` — 화면에 누룽지가 직접 보이지는 않지만
+  (불 위 돌솥 클로즈업) 그 장면이 누룽지가 생기는 과정 자체이고, 영어 설명에도 같은 사실이 적혀 있어 유지했다.
+  대체안 `The bowl stays hot to the last bite.`는 1장면(`A stone bowl, still on the flame.`)과 뜻이 겹쳐 적용하지 않았다.
