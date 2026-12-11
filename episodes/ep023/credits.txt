@@ -1,0 +1,55 @@
+ep023 — 파전 (해물파전) (한국 음식 편, 2026-12-11)
+수집·빌드: 2026-12-11 (Asia/Seoul) · 무료 실사 스톡만 사용 (AI 이미지 0장, Google Flow 미사용)
+대본: 클로드 영상팀 초안(노션 팀별 일일보고 2026-12-11) → 은석님 "파전 대본 OK · 바로 제작·업로드 ㄱㄱ"
+
+## 구성 (실측 20.60초)
+0.00~2.80   훅      카드 `This is NOT a pizza` / 음성 `This is not a pizza.`            vid1 0.0~ (접시에 담긴 노릇한 해물파전 = 피자처럼 보이는 컷)
+2.80~7.40   1장면   카드 `It's pajeon. A green onion pancake.`                          vid0 0.0~ (팬 위 파·고추·새우, 반죽)
+7.40~10.10  2장면   카드 `Add seafood = haemul pajeon` / 음성 `Add seafood, and it's called haemul pajeon.`  vid0 6.2~ (새우가 드러난 구간)
+10.10~12.70 3장면   카드 `Crispy edges. Soft middle.` / 음성 `Crispy edges, soft in the middle.`           vid1 3.0~ (노릇한 겉면 클로즈업)
+12.70~17.30 4장면   카드 `비 오는 날엔 파전 / bi oneun nal-en pajeon / Rainy day? Pajeon.`
+                    음성 (영) `On rainy days, Koreans crave it:` + (한) `비 오는 날엔 파전`           vid0 3.6~ (파·고추·새우)
+17.30~20.60 엔딩    카드 `In Korea — pizza or pajeon?` / `Pick A or B. Like if you'd eat it in the rain`
+                    음성 `So… pizza, or pajeon?`                                          vid1 0.0~ (훅과 같은 컷 → 루프)
+
+## vid0 — 해물파전 부치는 팬 클로즈업 (Pexels)
+  출처: Pexels / AMANDA LIM (ID 8366803)
+  원본 페이지: https://www.pexels.com/video/8366803/  (제목 'Close Up Shot of Haemul Pajeon')
+  받은 파일: https://videos.pexels.com/video-files/8366803/8366803-hd_1080_1920_30fps.mp4
+  파일 스펙(ffprobe): 1080x1920 · 10.88초 · 29.97fps · 6.8MB · 세로 원본(크롭 불필요)
+  사용: 0.0~4.6(1장면), 3.6~8.2(4장면), 6.2~8.9(2장면) — fps만 30 고정
+  프레임 확인(0.5/2/3/5/7.5/9.5초): 팬 위 파(쪽파)·홍고추·손질한 새우·반죽. 실제 해물파전 조리 장면 맞음.
+  사람 얼굴 0 · 상호·가격표·비한국어 글자 0 · 워터마크 0.
+  주의: 8초 이후는 새우만 화면을 가득 채워(9.5초 프레임 = 회색 새우 클로즈업) 식욕이 떨어져 2장면·4장면 모두 8.9초 이전 구간만 사용.
+  라이선스: Pexels License — 상업적 사용·편집 무료, 출처 표기 의무 없음
+
+## vid1 — 접시에 담긴 해물파전 (Pexels)
+  출처: Pexels / AMANDA LIM (ID 8366800)
+  원본 페이지: https://www.pexels.com/video/8366800/  (제목 'A Chive Pancake on a Plate')
+  받은 파일: https://videos.pexels.com/video-files/8366800/8366800-hd_1080_1920_30fps.mp4
+  파일 스펙: 1080x1920 · 6.80초 · 29.97fps · 4.3MB · 세로 원본
+  사용: 0.0~2.8(훅), 3.0~5.6(3장면), 0.0~3.3(엔딩=루프)
+  프레임 확인: 노릇하게 부쳐진 해물파전(새우·파·고추)이 흰 접시에 담긴 컷. 피자처럼 보여 훅 'This is NOT a pizza'와 맞물린다.
+  사람 얼굴 0 · 글자·브랜드 0.
+  라이선스: Pexels License
+  ※ 두 클립 모두 같은 작가(AMANDA LIM)의 같은 촬영분이라 한 접시로 이어진다.
+
+## 후보 — 쓰지 않음 (이유)
+- Pexels 40820060 'Traditional Korean Pancake Street Food Preparation' (Dominiquemel16 Ramos, 3840x2160 16:9, 18초)
+  → 노션 초안 후보 3. 앞선 작업에서 '호떡 노점'으로 확인된 클립이고, 이번에 파일 URL 패턴(-uhd_3840_2160_30fps 등)이 모두 404라 원본을 받아 프레임을 직접 확인할 수 없었다. 검증 불가 → 사용하지 않음.
+- Pixabay 71264 'Street Food, Seafood Pancake' (POND_Online2easy, 1920x1080)
+  → 태국 방콕 노점 촬영(작성자 설명 'Thailand is Amazing')으로 비한국 요소 위험. 제외.
+- 같은 작가 인접 ID(8366798·8366799·8366801·8366802·8366804~8366807) → 파일 없음(404). 추가 클립 확보 불가.
+
+## 검수 (렌더 후 직접 확인, 2026-12-11)
+- 전 구간 2fps·1fps 프레임 시트: out/ep023/qa/sheet_2fps.png · sheet_1fps.png · first_last.png
+- `IN KOREA` 배지 첫 프레임(0.0s)부터 마지막 프레임까지 상단 y=330 고정, 카드 겹침 0
+- 카드 잘림 0 · 자막 카드 하단 여백 340px 이상 · 이모지 두부(□) 0
+- 사람 얼굴 0 · 비한국어 글자·브랜드·워터마크 0
+- 루프: 마지막 프레임이 훅과 같은 접시 컷(vid1 0.0)이라 이어 붙일 때 끊김 없음
+- 음량: -14.1 LUFS · 피크 -2.4 dBFS · 0 dB 샘플 0 (2패스 loudnorm I=-14/TP=-2.5/LRA=7 + alimiter -2.5 dBFS)
+- 음성: `gemini-3.8-flash-tts` `Charon` 6구간(v0~v5), `voice_tempo` 1.0(원속도). 대본 계획 21.3초보다 음성이 짧아(합 16.8초) 장면 길이를 2.8/4.6/2.7/2.6/4.6/3.3로 잡아 20.60초 — 카드당 0.3~1.1초 호흡.
+
+## 사실 확인 메모
+- 파전(pajeon) = 파(쪽파)를 넣어 부친 전. 해물을 넣으면 해물파전(haemul pajeon). 비 오는 날 파전 + 막걸리는 한국의 대표적인 '비 오는 날' 음식 문화로, 대사 `On rainy days, Koreans crave it`은 이 관습을 가리킨다.
+- 클립의 팬은 기름이 많은 넓은 팬이고 반죽이 얇게 퍼져 '피자' 비유가 성립한다.

@@ -1,0 +1,144 @@
+{
+  "id": "ep023",
+  "status": "BUILD 2026-12-11 — 파전 (pajeon) / 대본·스톡 = 클로드 영상팀 초안(2026-12-11), 빌드·업로드 = 피클",
+  "title_en": "This is not a pizza — it's Korea's rainy-day pancake 🥞 #shorts",
+  "description_en": "In Korea, this is pajeon: a pancake packed with green onions. Add seafood and it becomes haemul pajeon. On rainy days, Koreans crave crispy jeon like this. Pizza or pajeon? Comment A or B 👇\n\nStock footage: Pexels (free license)\n\n#koreanfood #pajeon #korea #koreanpancake #shorts",
+  "hashtags": [
+    "#koreanfood",
+    "#pajeon",
+    "#korea",
+    "#koreanpancake",
+    "#shorts"
+  ],
+  "hook_en": "This is NOT a pizza 🍕",
+  "hook_sub_en": "This is not a pizza.",
+  "badge": "IN KOREA",
+  "hook_vi": "Đây không phải bánh pizza.",
+  "hook_id": "Ini bukan pizza.",
+  "hook_es": "Esto no es una pizza.",
+  "hook_pt": "Isto não é uma pizza.",
+  "hook_ar": "هذه ليست بيتزا.",
+  "hook_fil": "Hindi ito pizza.",
+  "hook_hi": "यह पिज़्ज़ा नहीं है।",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "This is not a pizza."
+    }
+  ],
+  "hook_bg": "bapsang",
+  "hook_video": "vid1.mp4",
+  "hook_video_ss": 0.0,
+  "hook_dur": 2.8,
+  "scenes": [
+    {
+      "en": "It's pajeon. A green onion pancake.",
+      "sub_en": "It's pajeon, a Korean pancake packed with green onions.",
+      "sub_vi": "Đó là pajeon — bánh kếp Hàn Quốc với thật nhiều hành lá.",
+      "sub_id": "Itu pajeon — pancake Korea yang penuh daun bawang.",
+      "sub_es": "Es pajeon: una tortita coreana cargada de cebolleta.",
+      "sub_pt": "É pajeon — uma panqueca coreana cheia de cebolinha.",
+      "sub_ar": "إنه باجيون — فطيرة كورية محشوة بالبصل الأخضر.",
+      "sub_fil": "Ito ang pajeon — Korean pancake na puno ng green onion.",
+      "sub_hi": "यह पेजॉन है — हरी प्याज़ से भरी कोरियाई पैनकेक।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "It's pajeon, a Korean pancake packed with green onions."
+        }
+      ],
+      "video": "vid0.mp4",
+      "video_ss": 0.0,
+      "dur": 4.6
+    },
+    {
+      "en": "Add seafood = haemul pajeon 🦑",
+      "sub_en": "Add seafood, and it's called haemul pajeon.",
+      "sub_vi": "Thêm hải sản, nó được gọi là haemul pajeon.",
+      "sub_id": "Tambahkan seafood, namanya haemul pajeon.",
+      "sub_es": "Añade marisco y se llama haemul pajeon.",
+      "sub_pt": "Adicione frutos do mar e vira haemul pajeon.",
+      "sub_ar": "أضف المأكولات البحرية، فيصبح اسمه هيمول باجيون.",
+      "sub_fil": "Dagdagan ng seafood, haemul pajeon na ang tawag.",
+      "sub_hi": "सीफ़ूड डालिए, इसे हेमुल पेजॉन कहते हैं।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Add seafood, and it's called haemul pajeon."
+        }
+      ],
+      "video": "vid0.mp4",
+      "video_ss": 6.2,
+      "dur": 2.7
+    },
+    {
+      "en": "Crispy edges. Soft middle.",
+      "sub_en": "Crispy edges, soft in the middle.",
+      "sub_vi": "Rìa giòn, phần giữa mềm.",
+      "sub_id": "Tepi renyah, bagian tengah lembut.",
+      "sub_es": "Bordes crujientes, centro tierno.",
+      "sub_pt": "Bordas crocantes, meio macio.",
+      "sub_ar": "أطراف مقرمشة ووسط طري.",
+      "sub_fil": "Malutong ang gilid, malambot ang loob.",
+      "sub_hi": "किनारे कुरकुरे, बीच से मुलायम।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Crispy edges, soft in the middle."
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 3.0,
+      "dur": 2.6
+    },
+    {
+      "ko": "비 오는 날엔 파전",
+      "roman": "bi oneun nal-en pajeon",
+      "en": "Rainy day? Pajeon.",
+      "sub_en": "On rainy days, Koreans crave it:",
+      "sub_vi": "Vào ngày mưa, người Hàn thèm món này:",
+      "sub_id": "Saat hujan, orang Korea ngidam ini:",
+      "sub_es": "En los días de lluvia, los coreanos lo ansían:",
+      "sub_pt": "Em dias de chuva, os coreanos têm desejo disso:",
+      "sub_ar": "في الأيام الممطرة، يتوق الكوريون إليه:",
+      "sub_fil": "Kapag maulan, hinahanap ito ng mga Korean:",
+      "sub_hi": "बारिश के दिनों में कोरियाई लोग इसे तरसते हैं:",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "On rainy days, Koreans crave it:"
+        },
+        {
+          "lang": "ko",
+          "text": "비 오는 날엔 파전"
+        }
+      ],
+      "video": "vid0.mp4",
+      "video_ss": 3.6,
+      "dur": 4.6
+    }
+  ],
+  "cta": {
+    "en": "In Korea — pizza or pajeon?",
+    "like": "Pick A or B. Like if you'd eat it in the rain ☔",
+    "sub_en": "So… pizza, or pajeon? Pick A or B.",
+    "sub_vi": "Vậy… pizza hay pajeon? Chọn A hoặc B.",
+    "sub_id": "Jadi… pizza atau pajeon? Pilih A atau B.",
+    "sub_es": "Entonces… ¿pizza o pajeon? Elige A o B.",
+    "sub_pt": "Então… pizza ou pajeon? Escolha A ou B.",
+    "sub_ar": "إذن… بيتزا أم باجيون؟ اختر A أو B.",
+    "sub_fil": "So… pizza o pajeon? Pumili ng A o B.",
+    "sub_hi": "तो… पिज़्ज़ा या पेजॉन? A या B चुनो।",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "So… pizza, or pajeon?"
+      }
+    ],
+    "video": "vid1.mp4",
+    "video_ss": 0.0,
+    "dur": 3.3
+  },
+  "particles": "none",
+  "voice_tempo": 1.0
+}
