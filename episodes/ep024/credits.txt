@@ -1,0 +1,67 @@
+ep024 — 한국식 치킨 & 치맥 (Korean fried chicken & chimaek) (한국 음식 편, 2026-12-14)
+수집·빌드: 2026-12-14 (Asia/Seoul) · 무료 실사 스톡만 사용 (AI 이미지 0장, Google Flow 미사용)
+대본: 피클 (C형 훅 = 질문·반전형, 12-13 대표 결정 "다음 편에 C형 훅 적용") → 상시 업로드 승인 건으로 빌드·업로드
+
+## 구성 (실측 21.97초)
+0.00~3.00   훅      카드 `Why is Korean fried chicken so crispy?` / 음성 같은 문장      vid0 0.0~ (마늘치킨 클로즈업 = 첫 1~2초 정지 유도)
+3.00~6.80   1장면   카드 `두 번 튀겨요 / du beon twigyeoyo / Fried twice. That's the trick.`
+                    음성 (영) `It's fried twice. That's the trick.` + (한) `두 번 튀겨요`      vid1 0.4~ (집게로 치킨을 집는 쟁반)
+6.80~11.00  2장면   카드 `겉바속촉 / geot-ba-sok-chok / Crispy outside, juicy inside.`
+                    음성 (영) `Crispy outside, juicy inside.` + (한) `겉바속촉`              vid0 1.5~ (튀김옷 결이 보이는 클로즈업)
+11.00~15.15 3장면   카드 `양념치킨 / yangnyeom chikin / Sweet, spicy sauce: yangnyeom.`
+                    음성 (영) `Sweet, spicy sauce: yangnyeom.` + (한) `양념치킨`           vid3 0.6~ (양념 옷을 입은 치킨·양파 링)
+15.15~18.75 4장면   카드 `치맥 / chimaek / And ice-cold beer. Chimaek.`
+                    음성 (영) `And ice-cold beer. That's chimaek.` + (한) `치맥`           vid2 7.0~ (거품 올라오는 생맥주 따르기)
+18.75~21.97 엔딩    카드 `In Korea — chicken and beer.` / `Yangnyeom or original? Pick A or B.`
+                    음성 `So — yangnyeom, or original?`                                  vid0 0.0~ (훅과 같은 컷 → 루프)
+
+## vid0 — 마늘치킨 접시 (Pexels)
+  출처: Pexels / RANA POST (ID 37303070)
+  원본 페이지: https://www.pexels.com/video/37303070/  (제목 'Crispy Fried Chicken with Garlic on Leaf Plate')
+  받은 파일: https://videos.pexels.com/video-files/37303070/15801683_1080_1920_60fps.mp4
+  파일 스펙(ffprobe): 1080x1920 · 5.94초 · 59.94fps · 2.7MB · 세로 원본 → scale+fps30
+  사용: 0.0~3.0(훅), 1.5~5.7(2장면), 0.0~3.2(엔딩=루프)
+  프레임 확인(0/1.2/2/3/4.5/5.5초): 바나나잎 위에 담긴 노릇한 닭다리 튀김, 통마늘·실고추 고명.
+  사람 얼굴 0 · 상호·가격표·비한국어 글자 0 · 워터마크 0.
+  주의: 조명이 어두운 편이라 카드 아래 식감이 살짝 묻히지만, 튀김옷 결이 확실히 보여 훅 첫 프레임으로 채택.
+
+## vid1 — 쟁반에 담긴 치킨·집게 (Pexels)
+  출처: Pexels / Max Griss (ID 36712863)
+  원본 페이지: https://www.pexels.com/video/36712863/  (제목 'Delicious Fried Chicken Platter with Dip')
+  받은 파일: https://videos.pexels.com/video-files/36712863/15561014_2160_3840_25fps.mp4
+  파일 스펙: 2160x3840 · 11.00초 · 25fps · 16.8MB · 세로 원본 → scale 1080x1920 + fps30
+  사용: 0.4~4.2(1장면), 6.0~9.2(엔딩 후보였으나 루프를 위해 vid0로 교체)
+  프레임 확인: 스테인리스 쟁반에 담긴 튀김옷 촉촉한 치킨을 집게(젓가락형)로 들어 올리는 장면. 흰 딥·라임이 함께 보인다.
+  사람 얼굴 0 · 글자·브랜드 0 · 워터마크 0.
+  라이선스: Pexels License — 상업적 사용·편집 무료, 출처 표기 의무 없음
+
+## vid2 — 생맥주 따르기 (Pexels)
+  출처: Pexels / 宇航 钱 (ID 13799057)
+  원본 페이지: https://www.pexels.com/video/13799057/  (제목 'Pouring Beer to Glass')
+  받은 파일: https://videos.pexels.com/video-files/13799057/13799057-uhd_2160_3840_25fps.mp4
+  파일 스펙: 2160x3840 · 14.49초 · 25fps · 16.1MB · 세로 원본
+  사용: 7.0~10.6(4장면) — 거품이 차오르는 구간. 3.0초 구간은 잔이 비어 어두워서 쓰지 않음.
+  프레임 확인: 검은 배경에서 병맥주가 잔에 따르며 거품이 올라오는 클로즈업. 브랜드 라벨·글자 0.
+  사람 얼굴 0 · 손 일부(병을 든 손등)만 보임 · 워터마크 0.
+  라이선스: Pexels License
+
+## vid3 — 양념 치킨·양파 링 (Pexels)
+  출처: Pexels / Evgenij Mikhailov (ID 34174960)
+  원본 페이지: https://www.pexels.com/video/34174960/  (제목 'Crispy Fried Chicken with Red Onion Garnish')
+  받은 파일: https://videos.pexels.com/video-files/34174960/14487792_2160_3840_60fps.mp4
+  파일 스펙: 2160x3840 · 5.64초 · 59.94fps · 13.3MB · 세로 원본
+  사용: 0.6~4.6(3장면)
+  프레임 확인: 붉은 양념 옷을 입은 치킨 조각 위에 얇은 양파 링 고명. 한국식 양념치킨에 가장 가까운 컷.
+  사람 얼굴 0 · 글자·브랜드 0 · 워터마크 0.
+  라이선스: Pexels License
+
+## 후보 — 쓰지 않음 (이유)
+- Pexels 31707126 'Pouring Sauce on Delicious BBQ Wings' (Bon appétit, 1080x1920 39초) — 치킨+맥주가 한 컷에 있어 1순위였지만,
+  30초 프레임에서 트레이 포장지에 `BURGER` 영문이 반복 인쇄되어 있고 맥주잔에 `HEINEKEN`(일부 글자) 로고가 보여 **비한국어 글자 0** 기준에 걸려 제외.
+- Pexels 31707113 'Close up of sauce being poured on fried chicken' (같은 작가, 1080x1920 12초) — 붉은 양념 소스가 치킨에 부어지는 좋은 컷이지만
+  배경 오른쪽 병에 영문 라벨(`ADIE…`)이 흐릿하게 잡혀 제외.
+- Pexels 10432047 'A person pouring a glass of beer next to a seafood dish' (1080x1920 17.3초) — 맥주+음식 한 컷이라 확인했으나
+  실제 음식은 홍합(봉골레) 요리여서 치맥으로 오인될 수 있어 제외.
+- Pexels 37779004 'Street Vendor Prepares Fresh Fried Chicken' (1080x1920 16초) — 태국·동남아 노점 통닭이라 한국 치킨과 다르고 점주 얼굴이 화면에 크게 잡혀 제외.
+- Pexels 31801688 — 이전 편에서 은진 송떡볶이집 부침개로 확인된 클립이라 사용 금지(브리프 지정).
+- Pixabay — 이번 편은 Pexels에서 4클립을 확보해 추가 검색 불필요.

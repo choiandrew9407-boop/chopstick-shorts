@@ -1,0 +1,162 @@
+{
+  "id": "ep024",
+  "status": "BUILD 2026-12-14 — 한국식 치킨 & 치맥 (Korean fried chicken & chimaek) / 대본·스톡·빌드·업로드 = 피클 (C형 훅, 12-13 대표 결정)",
+  "title_en": "Why is Korean fried chicken so crispy? 🍗 #shorts",
+  "description_en": "In Korea, fried chicken is fried twice and served with ice-cold beer. That combo has a name: chimaek. Yangnyeom is the sweet-spicy sauce version. Yangnyeom or original? Comment A or B 👇\n\nStock footage: Pexels (free license)\n\n#koreanfood #friedchicken #chimaek #korea #shorts",
+  "hashtags": [
+    "#koreanfood",
+    "#friedchicken",
+    "#chimaek",
+    "#korea",
+    "#shorts"
+  ],
+  "hook_en": "Why is Korean fried chicken so crispy?",
+  "hook_sub_en": "Why is Korean fried chicken so crispy?",
+  "badge": "IN KOREA",
+  "hook_vi": "Vì sao gà rán Hàn Quốc lại giòn đến thế?",
+  "hook_id": "Kenapa ayam goreng Korea bisa begitu renyah?",
+  "hook_es": "¿Por qué el pollo frito coreano es tan crujiente?",
+  "hook_pt": "Por que o frango frito coreano é tão crocante?",
+  "hook_ar": "لماذا الدجاج المقلي الكوري مقرمش إلى هذا الحد؟",
+  "hook_fil": "Bakit napakalutong ng Korean fried chicken?",
+  "hook_hi": "कोरियाई फ़्राइड चिकन इतना कुरकुरा क्यों होता है?",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "Why is Korean fried chicken so crispy?"
+    }
+  ],
+  "hook_bg": "bapsang",
+  "hook_video": "vid0.mp4",
+  "hook_video_ss": 0.0,
+  "hook_dur": 3.0,
+  "scenes": [
+    {
+      "ko": "두 번 튀겨요",
+      "roman": "du beon twigyeoyo",
+      "en": "Fried twice. That's the trick.",
+      "sub_en": "It's fried twice. That's the trick.",
+      "sub_vi": "Gà được chiên hai lần — đó là bí quyết.",
+      "sub_id": "Digoreng dua kali. Itu rahasianya.",
+      "sub_es": "Se fríe dos veces. Ese es el truco.",
+      "sub_pt": "É frito duas vezes. Esse é o segredo.",
+      "sub_ar": "يُقلى مرتين. هذا هو السر.",
+      "sub_fil": "Prinito ito nang dalawang beses. Iyon ang sikreto.",
+      "sub_hi": "इसे दो बार तला जाता है। यही राज़ है।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "It's fried twice. That's the trick."
+        },
+        {
+          "lang": "ko",
+          "text": "두 번 튀겨요"
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 0.4,
+      "dur": 3.8
+    },
+    {
+      "ko": "겉바속촉",
+      "roman": "geot-ba-sok-chok",
+      "en": "Crispy outside, juicy inside.",
+      "sub_en": "Crispy outside, juicy inside.",
+      "sub_vi": "Ngoài giòn, trong mọng nước.",
+      "sub_id": "Renyah di luar, juicy di dalam.",
+      "sub_es": "Crujiente por fuera, jugoso por dentro.",
+      "sub_pt": "Crocante por fora, suculento por dentro.",
+      "sub_ar": "مقرمش من الخارج وطري من الداخل.",
+      "sub_fil": "Malutong sa labas, juicy sa loob.",
+      "sub_hi": "बाहर से कुरकुरा, अंदर से रसीला।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Crispy outside, juicy inside."
+        },
+        {
+          "lang": "ko",
+          "text": "겉바속촉"
+        }
+      ],
+      "video": "vid0.mp4",
+      "video_ss": 1.5,
+      "dur": 4.2
+    },
+    {
+      "ko": "양념치킨",
+      "roman": "yangnyeom chikin",
+      "en": "Sweet, spicy sauce: yangnyeom.",
+      "sub_en": "Sweet, spicy sauce: yangnyeom.",
+      "sub_vi": "Rồi đến yangnyeom — nước sốt cay ngọt.",
+      "sub_id": "Lalu yangnyeom — saus manis pedas.",
+      "sub_es": "Luego el yangnyeom: salsa dulce y picante.",
+      "sub_pt": "Depois vem o yangnyeom: molho doce e picante.",
+      "sub_ar": "ثم اليانغنيوم: صلصة حلوة وحارة.",
+      "sub_fil": "Tapos yangnyeom — matamis at maanghang na sauce.",
+      "sub_hi": "फिर यांगन्योम — मीठी और तीखी सॉस।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Sweet, spicy sauce: yangnyeom."
+        },
+        {
+          "lang": "ko",
+          "text": "양념치킨"
+        }
+      ],
+      "video": "vid3.mp4",
+      "video_ss": 0.6,
+      "dur": 4.0
+    },
+    {
+      "ko": "치맥",
+      "roman": "chimaek",
+      "en": "And ice-cold beer. Chimaek.",
+      "sub_en": "And ice-cold beer. That's chimaek.",
+      "sub_vi": "Và bia lạnh. Đó là chimaek.",
+      "sub_id": "Dan bir dingin. Itu chimaek.",
+      "sub_es": "Y cerveza bien fría. Eso es chimaek.",
+      "sub_pt": "E cerveja gelada. Isso é chimaek.",
+      "sub_ar": "وبيرة مثلجة. هذا هو التشيميك.",
+      "sub_fil": "At ice-cold beer. Iyon ang chimaek.",
+      "sub_hi": "और बर्फ़-ठंडी बियर। यही चिमैक है।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "And ice-cold beer. That's chimaek."
+        },
+        {
+          "lang": "ko",
+          "text": "치맥"
+        }
+      ],
+      "video": "vid2.mp4",
+      "video_ss": 7.0,
+      "dur": 3.6
+    }
+  ],
+  "cta": {
+    "en": "In Korea — chicken and beer.",
+    "like": "Yangnyeom or original? Pick A or B.",
+    "sub_en": "So — yangnyeom, or original?",
+    "sub_vi": "Vậy — yangnyeom hay gà rán thường?",
+    "sub_id": "Jadi — yangnyeom atau original?",
+    "sub_es": "Entonces, ¿yangnyeom u original?",
+    "sub_pt": "Então: yangnyeom ou original?",
+    "sub_ar": "إذن — يانغنيوم أم عادي؟",
+    "sub_fil": "Kaya — yangnyeom o original?",
+    "sub_hi": "तो — यांगन्योम या ओरिजिनल?",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "So — yangnyeom, or original?"
+      }
+    ],
+    "video": "vid0.mp4",
+    "video_ss": 0.0,
+    "dur": 3.2
+  },
+  "particles": "none",
+  "voice_tempo": 1.0
+}
