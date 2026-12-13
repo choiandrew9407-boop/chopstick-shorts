@@ -91,18 +91,26 @@ Stock footage: Pexels (free license)
 ## 자막 8개 언어
 | 언어 | 파일 | 상태 |
 |---|---|---|
-| 영어 en | ep024.en.srt (자동 자막 대신 직접 업로드) | 대기 |
-| 베트남어 vi | ep024.vi.srt | 대기 |
-| 인도네시아어 id | ep024.id.srt | 대기 |
-| 스페인어 es | ep024.es.srt | 대기 |
-| 포르투갈어(브라질) pt | ep024.pt.srt | 대기 |
-| 아랍어 ar | ep024.ar.srt | 대기 |
-| 필리핀어 fil | ep024.fil.srt | 대기 |
-| 힌디어 hi | ep024.hi.srt | 대기 |
+| 영어 en | ep024.en.srt (자동 자막 대신 직접 업로드) | 게시 |
+| 베트남어 vi | ep024.vi.srt | 게시 |
+| 인도네시아어 id | ep024.id.srt | 게시 |
+| 스페인어 es | ep024.es.srt | 게시 |
+| 포르투갈어(브라질) pt | ep024.pt.srt | 게시 |
+| 아랍어 ar | ep024.ar.srt | 게시 |
+| 필리핀어 fil | ep024.fil.srt | 게시 |
+| 힌디어 hi | ep024.hi.srt | 게시 |
 | 일본어 ja | – | 자막 없음(제목·설명만 게시) |
 
 ## 첫 댓글
-`Yangnyeom or original? Comment A or B 👇` — 링크·해시태그 없음, 상단 고정 예정
+`Yangnyeom or original? Comment A or B 👇` — 링크·해시태그 없음, **상단 고정 완료**(2026-12-14 01:07 KST)
 
-## 발행 결과
-(업로드 후 기록)
+## 발행 결과 (2026-12-14 00:55 KST)
+- 공개 URL: **https://youtube.com/shorts/nlJcWKQhJQ0** (동영상 ID `nlJcWKQhJQ0`, `Chopstick Club`, 게시일 2026. 12. 14.)
+- 공개 상태: **공개** / 아동용 아님 / 유료 프로모션 아니요 / **AI 사용 아니요(OFF)** · 동영상 언어 영어 · 카테고리 인물/블로그
+- 영상: 21.97초(플레이어 표기 0:22) · 1080x1920 30fps · 12.2MB · -14.2 LUFS · 피크 -2.3 dBFS · 표준/고화질 처리 완료 · 알림 없음
+- 자막: 영어(기본·직접 업로드·게시) + 베트남어·스페인어·아랍어·인도네시아어·포르투갈어(브라질)·필리핀어·힌디어 각 **1개 게시** / 일본어 자막 없음(제목·설명만)
+- 제목 및 설명 번역: 8개 언어(vi·es·ar·id·ja·pt·fil·hi) 모두 **게시**
+- 첫 댓글: `Yangnyeom or original? Comment A or B 👇` — @ChopstickClub, **상단 고정 완료**(@ChopstickClub님이 고정함)
+- 공개 재생 확인: 영어 자막(CC) 2줄 노출(겉바속촉 / Crispy outside, juicy inside.), `IN KOREA` 배지 첫 프레임~엔딩, 카드 잘림 0
+- 증빙: `ep024/screenshots/01_published_dialog.png` · `02_details_public_audience.png` · `03_paid_promo_ai_off.png` · `04_translations_8langs.png` · `05_public_shorts_playing.png` · `06_pinned_comment.png` · `out/ep024/qa/sheet_2fps.png`
+- 24시간 실측 기준 시각: **2026-12-15 00:55 KST 이후**
