@@ -1,0 +1,81 @@
+ep025 — 삼겹살 (Samgyeopsal, Korean pork belly BBQ) (한국 음식 편, 2026-12-15)
+수집·빌드: 2026-12-15 (Asia/Seoul) · 무료 실사 스톡만 사용 (AI 이미지 0장, Google Flow 미사용)
+대본: 피클 (C형 훅 = 호기심 질문형, 12-09 대표 결정 상시 승인) → 빌드·검수·업로드
+
+## 구성 (실측 21.23초)
+0.00~3.00   훅      카드 `Why do Koreans grill dinner at the table?` / 음성 같은 문장   vid0 0.0~ (삼겹살 통구이 상차림 탑뷰)
+3.00~6.92   1장면   카드 `삼겹살 / samgyeopsal / Samgyeopsal: three layers of pork belly.`
+                    음성 (영) `Samgyeopsal: three layers of pork belly.` + (한) `삼겹살`      vid1 0.6~ (두툼한 삼겹살·집게)
+6.92~10.85  2장면   카드 `직원이 구워 줘요 / jikwoni guwo jwoyo / At many places, the staff grill it for you.`
+                    음성 (영) `At many places, the staff grill it for you.` + (한) `직원이 구워 줘요`  vid2 0.3~
+10.85~14.35 3장면   카드 `지글지글 / jigeul-jigeul / Sizzling right in front of you.`
+                    음성 (영) `Sizzling right in front of you.` + (한) `지글지글`             vid3 1.0~ (김 오르는 불판 클로즈업)
+14.35~17.93 4장면   카드 `삼소 / samso / And a shot of soju: that's sam-so.`
+                    음성 (영) `And a shot of soju. That's sam-so.` + (한) `삼소`            vid0 11.0~ (소주병·잔이 함께 잡히는 상차림)
+17.93~21.23 엔딩    카드 `In Korea — samgyeopsal.` / `Soju or beer? Comment A or B 👇`
+                    음성 `So, soju or beer?`                                             vid3 0.2~ (김 오르는 불판 → 루프)
+
+## vid0 — 삼겹살 통구이 상차림 (Pexels, 1080x1920 세로 원본)
+  출처: Pexels / 바람개비 바람개비 (ID 34753874)
+  원본 페이지: https://www.pexels.com/video/korean-bbq-samgyeopsal-on-grill-34753874/
+  받은 파일: https://videos.pexels.com/video-files/34753874/14732845_1080_1920_30fps.mp4
+  파일 스펙(ffprobe): 1080x1920 · 21.20초 · 30fps · 16.3MB · 세로 원본 → scale + fps30
+  사용: 0.0~3.0(훅), 11.0~14.6(4장면)
+  프레임 확인(1/6/10/16초): 검은 대리석 테이블 위 둥근 연기 흡입형 불판에 삼겹살 4점. 좌상단에 상추·깻잎 쌈,
+    좌하단에 초록 소주병과 소주잔, 우하단에 쌈장·마늘, 상단에 김치·콩나물·오이무침, 좌측에 테이블 가위.
+  사람 얼굴 0 · 상호·가격표·비한국어 글자 0 · 워터마크 0.
+  비고: 카메라 고정 컷이라 훅 3초를 그대로 쓰고, 4장면은 소주병이 크게 잡히는 11초 지점부터 다시 사용.
+  라이선스: Pexels License — 상업적 사용·편집 무료, 출처 표기 의무 없음
+
+## vid1 — 두툼한 삼겹살 + 집게 (Pexels, 2160x3840 세로 원본)
+  출처: Pexels / Messiedo Xadinho (ID 37905785)
+  원본 페이지: https://www.pexels.com/video/delicious-korean-bbq-meat-grilled-on-table-37905785/
+  받은 파일: https://videos.pexels.com/video-files/37905785/16083284_2160_3840_30fps.mp4
+  파일 스펙: 2160x3840 · 7.60초 · 30fps · 27.4MB · 세로 원본 → scale 1080x1920 + fps30
+  사용: 0.6~4.3(1장면)
+  프레임 확인(0.4/2.3/4.2/6.1초): 철망 불판 위 두툼한 삼겹살 2점을 집게로 뒤집는 손. 불판 테두리·기름받이 홈이 보여
+    한국 식당의 둥근 불판으로 명확히 읽힌다. 위쪽에 김이 오르는 뚝배기·반찬.
+  사람 얼굴 0(손·팔만) · 워터마크 0 · 영문 글자 0. (배경 티셔츠에 작은 영문 인쇄가 있으나 상반신만 잡혀 하단 크롭에 들어오지 않음)
+  라이선스: Pexels License
+
+## vid2 — 직원이 불판에서 굽는 삼겹살 (Pexels, 2160x3840 세로 원본)
+  출처: Pexels / Sherine (ID 39286800)
+  원본 페이지: https://www.pexels.com/video/grill-master-slicing-korean-bbq-on-flat-grill-39286800/
+  받은 파일: https://videos.pexels.com/video-files/39286800/16716888_2160_3840_60fps.mp4
+  파일 스펙: 2160x3840 · 6.08초 · 60fps · 28.3MB · 세로 원본 → scale + fps30
+  사용: 0.3~4.2(2장면)
+  프레임 확인(0.2/1.7/3.0/4.6초): 검은 위생장갑을 낀 직원이 넓은 철판 불판에서 삼겹살 수십 점을 집게로 굽는다.
+    김이 활발히 오르고, 유니폼에 한글 상호(`하남돼지집`)가 보여 한국 식당 현장임이 분명하다.
+  사람 얼굴 0(상반신·장갑 손만) · 비한국어 글자 0 · 워터마크 0.
+  비고: 화면 하단에 카드가 걸려 불판 윗부분이 가려지지만, 집게·김·철판 모서리가 카드 위아래로 남아 '직원이 구워 준다'는
+    행위가 읽힌다. 얼굴이 나오는 다른 후보(41127519·41127523)는 아래 사유로 제외해 이 컷을 택했다.
+  라이선스: Pexels License
+
+## vid3 — 김 오르는 불판 클로즈업 (Pexels, 2160x3840 세로 원본)
+  출처: Pexels / Sapol Churanon (ID 29267692)
+  원본 페이지: https://www.pexels.com/video/steaming-korean-bbq-grill-in-sunlit-restaurant-29267692/
+  받은 파일: https://videos.pexels.com/video-files/29267692/12625266_2160_3840_60fps.mp4
+  파일 스펙: 2160x3840 · 10.02초 · 60fps · 62.7MB · 세로 원본 → scale + fps30
+  사용: 1.0~4.5(3장면), 0.2~3.5(엔딩=루프)
+  프레임 확인(0.5/3/5.5/8초): 창가 자연광 아래 둥근 불판에서 고기가 지글거리며 김이 크게 오른다.
+    뒤쪽에 붉은 고기 점시. 클로즈업이라 '지글지글' 소리·김 느낌을 그대로 전달한다.
+  사람 얼굴 0 · 글자·브랜드 0 · 워터마크 0.
+  라이선스: Pexels License
+
+## 후보 — 쓰지 않음 (이유)
+- Pexels 41127519 'Enjoying Korean BBQ with Friends Indoors' / 41127523 'Enjoying Grilled Korean BBQ Indoors' (Misbaa eri, 2160x3840)
+  — 제목은 Korean BBQ지만 프레임 확인 결과 **일본식 야키니쿠** 매장(흰 원형 초롱·에다마메·간장 접시)이어서 비한국 요소로 판단, 제외.
+- Pexels 29896995 'Korean BBQ Grilling Pork Slices' (2160x3840 37.5초) — 512MB에서 다운로드가 잘려 h264 NAL 오류로
+  디코딩 불가(프레임 검수 불가) → 제외.
+- Pexels 37253004 'Tasty Korean BBQ Pork Belly Grill Closeup' (1920x1080 가로) — 숯불에 노릇하게 익은 삼겹살이 좋았으나
+  가로 원본을 9:16으로 자르면 607px 폭을 1080으로 1.8배 확대해야 해 화질 저하 → 제외.
+- Pexels 4768006 'Korean Foods on the Table' (3840x2160 가로) — 소주병·상추·김치가 한 컷에 있어 4장면 후보였으나
+  세로 크롭에서 소주병이 화면 밖으로 잘려 나가 vid0으로 대체.
+- Pexels 34753874의 이웃 컷 37905787 'Sizzling Korean BBQ Grilling Experience' — 소갈비( beef )라 삼겹살 주제와 불일치, 제외.
+- 한국 음식과 무관한 스톡(봄롤 만들기 2873604x 계열, 야키니쿠 33338733 등)은 사용하지 않음.
+- Pexels 31801688 — 이전 편에서 은진 송떡볶이집 부침개로 확인된 클립이라 사용 금지(브리프 지정).
+
+## 음성
+- Google AI Studio `gemini-3.8-flash-tts` `Charon` · `voice_tempo` 1.15 (원속도 1.0으로는 22.6초 → 21.2초로 맞춤)
+- 사전 생성본 `episodes/ep025/voice/v0~v5.wav` (v3는 대본 수정 후 1회 재생성)
+- 최종: -14.1 LUFS · 피크 -2.4 dBFS · 0 dB 샘플 0 · AAC 192k

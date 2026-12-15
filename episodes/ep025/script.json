@@ -1,0 +1,162 @@
+{
+  "id": "ep025",
+  "status": "BUILD 2026-12-15 — 삼겹살 (Samgyeopsal, Korean pork belly BBQ) / 대본·스톡·빌드·업로드 = 피클 (C형 훅, 12-09 대표 결정 상시 승인)",
+  "title_en": "Why do Koreans grill dinner at the table? 🥩 #shorts",
+  "description_en": "In Korea, pork belly is grilled right at the table. It's called samgyeopsal — three layers of pork. Sam-so is samgyeopsal with a shot of soju. Soju or beer? Comment A or B 👇\n\nStock footage: Pexels (free license)\n\n#koreanfood #samgyeopsal #koreanbbq #korea #shorts",
+  "hashtags": [
+    "#koreanfood",
+    "#samgyeopsal",
+    "#koreanbbq",
+    "#korea",
+    "#shorts"
+  ],
+  "hook_en": "Why do Koreans grill dinner at the table?",
+  "hook_sub_en": "Why do Koreans grill dinner at the table?",
+  "badge": "IN KOREA",
+  "hook_vi": "Vì sao người Hàn nướng bữa tối ngay tại bàn?",
+  "hook_id": "Kenapa orang Korea memanggang makan malam di meja?",
+  "hook_es": "¿Por qué los coreanos asan la cena en la misma mesa?",
+  "hook_pt": "Por que os coreanos grelham o jantar na própria mesa?",
+  "hook_ar": "لماذا يشوي الكوريون عشاءهم على الطاولة نفسها؟",
+  "hook_fil": "Bakit nag-iihaw ang mga Koreano ng hapunan sa mesa mismo?",
+  "hook_hi": "कोरियाई लोग खाना मेज़ पर ही क्यों ग्रिल करते हैं?",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "Why do Koreans grill dinner at the table?"
+    }
+  ],
+  "hook_bg": "bapsang",
+  "hook_video": "vid0.mp4",
+  "hook_video_ss": 0.0,
+  "hook_dur": 3.0,
+  "scenes": [
+    {
+      "ko": "삼겹살",
+      "roman": "samgyeopsal",
+      "en": "Samgyeopsal: three layers of pork belly.",
+      "sub_en": "Samgyeopsal: three layers of pork belly.",
+      "sub_vi": "Samgyeopsal: ba lớp thịt ba chỉ.",
+      "sub_id": "Samgyeopsal: tiga lapis perut babi.",
+      "sub_es": "Samgyeopsal: tres capas de panceta de cerdo.",
+      "sub_pt": "Samgyeopsal: três camadas de barriga de porco.",
+      "sub_ar": "سامغيوبسال: ثلاث طبقات من لحم بطن الخنزير.",
+      "sub_fil": "Samgyeopsal: tatlong layer ng pork belly.",
+      "sub_hi": "सैमग्योपसल: पोर्क बेली की तीन परतें।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Samgyeopsal: three layers of pork belly."
+        },
+        {
+          "lang": "ko",
+          "text": "삼겹살"
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 0.6,
+      "dur": 3.7
+    },
+    {
+      "ko": "직원이 구워 줘요",
+      "roman": "jikwoni guwo jwoyo",
+      "en": "At many places, the staff grill it for you.",
+      "sub_en": "At many places, the staff grill it for you.",
+      "sub_vi": "Ở nhiều quán, nhân viên nướng giúp bạn.",
+      "sub_id": "Di banyak tempat, staf memanggangkannya untukmu.",
+      "sub_es": "En muchos sitios, el personal lo asa por ti.",
+      "sub_pt": "Em muitos lugares, a equipe grelha para você.",
+      "sub_ar": "في كثير من المطاعم، الموظفون يشوونه لك.",
+      "sub_fil": "Sa maraming lugar, staff ang nag-iihaw para sa iyo.",
+      "sub_hi": "कई जगहों पर स्टाफ आपके लिए ग्रिल करता है।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "At many places, the staff grill it for you."
+        },
+        {
+          "lang": "ko",
+          "text": "직원이 구워 줘요"
+        }
+      ],
+      "video": "vid2.mp4",
+      "video_ss": 0.3,
+      "dur": 3.9
+    },
+    {
+      "ko": "지글지글",
+      "roman": "jigeul-jigeul",
+      "en": "Sizzling right in front of you.",
+      "sub_en": "Sizzling right in front of you.",
+      "sub_vi": "Xèo xèo ngay trước mặt bạn.",
+      "sub_id": "Mendesis tepat di depanmu.",
+      "sub_es": "Chisporroteando justo delante de ti.",
+      "sub_pt": "Chiando bem na sua frente.",
+      "sub_ar": "الأزيز مباشرة أمامك.",
+      "sub_fil": "Sizzling mismo sa harap mo.",
+      "sub_hi": "आपके सामने ही चटचटाता हुआ।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Sizzling right in front of you."
+        },
+        {
+          "lang": "ko",
+          "text": "지글지글"
+        }
+      ],
+      "video": "vid3.mp4",
+      "video_ss": 1.0,
+      "dur": 3.5
+    },
+    {
+      "ko": "삼소",
+      "roman": "samso",
+      "en": "And a shot of soju: sam-so.",
+      "sub_en": "And a shot of soju: that's sam-so.",
+      "sub_vi": "Và một ly soju: đó là sam-so.",
+      "sub_id": "Dan satu shot soju: itu sam-so.",
+      "sub_es": "Y un chupito de soju: eso es sam-so.",
+      "sub_pt": "E uma dose de soju: isso é sam-so.",
+      "sub_ar": "وكأس سوجو: هذا هو سام-سو.",
+      "sub_fil": "At isang shot ng soju: iyon ang sam-so.",
+      "sub_hi": "और एक शॉट सोजू: यही सैम-सो है।",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "And a shot of soju. That's sam-so."
+        },
+        {
+          "lang": "ko",
+          "text": "삼소"
+        }
+      ],
+      "video": "vid0.mp4",
+      "video_ss": 11.0,
+      "dur": 3.5
+    }
+  ],
+  "cta": {
+    "en": "In Korea — samgyeopsal.",
+    "like": "Soju or beer? Comment A or B 👇",
+    "sub_en": "So, soju or beer?",
+    "sub_vi": "Vậy — soju hay bia?",
+    "sub_id": "Jadi, soju atau bir?",
+    "sub_es": "Entonces, ¿soju o cerveza?",
+    "sub_pt": "Então: soju ou cerveja?",
+    "sub_ar": "إذن — سوجو أم بيرة؟",
+    "sub_fil": "Kaya, soju o beer?",
+    "sub_hi": "तो, सोजू या बियर?",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "So, soju or beer?"
+      }
+    ],
+    "video": "vid3.mp4",
+    "video_ss": 0.2,
+    "dur": 3.3
+  },
+  "particles": "none",
+  "voice_tempo": 1.15
+}
