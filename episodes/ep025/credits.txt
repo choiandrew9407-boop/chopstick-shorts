@@ -79,3 +79,10 @@ ep025 — 삼겹살 (Samgyeopsal, Korean pork belly BBQ) (한국 음식 편, 202
 - Google AI Studio `gemini-3.8-flash-tts` `Charon` · `voice_tempo` 1.15 (원속도 1.0으로는 22.6초 → 21.2초로 맞춤)
 - 사전 생성본 `episodes/ep025/voice/v0~v5.wav` (v3는 대본 수정 후 1회 재생성)
 - 최종: -14.1 LUFS · 피크 -2.4 dBFS · 0 dB 샘플 0 · AAC 192k
+
+## 발행 (2026-12-15 15:36 KST)
+- 공개 URL: https://youtube.com/shorts/JozVqnjuU58 (동영상 ID `JozVqnjuU58`)
+- 공개 · 아동용 아님 · 유료 프로모션 아니요 · AI 사용 아니요(OFF)
+- 8개 언어 자막 게시(en·vi·es·ar·id·pt·fil·hi) + 9개 언어 제목·설명 게시(ja는 자막 없음)
+- 첫 댓글 `Soju or beer? Comment A or B 👇` 상단 고정 완료(15:51 KST)
+- 증빙: ep025/screenshots/01~07

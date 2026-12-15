@@ -113,4 +113,15 @@ Stock footage: Pexels (free license)
 | 17.93~21.23 엔딩 | `In Korea — samgyeopsal.` / `Soju or beer? Comment A or B 👇` | So, soju or beer? |
 
 ## 첫 댓글
-`Soju or beer? Comment A or B 👇` — 링크·해시태그 없음.
+`Soju or beer? Comment A or B 👇` — 링크·해시태그 없음, **상단 고정 완료**(2026-12-15 15:51 KST)
+
+## 발행 결과 (2026-12-15 15:36 KST)
+- 공개 URL: **https://youtube.com/shorts/JozVqnjuU58** (동영상 ID `JozVqnjuU58`, `Chopstick Club`, 게시일 2026. 12. 15.)
+- 공개 상태: **공개** / 아동용 아님 / 유료 프로모션 아니요 / **AI 사용 아니요(OFF)** · 동영상 언어 영어
+- 영상: 21.23초(플레이어 표기 0:22) · 1080x1920 30fps · 18.2MB · -14.1 LUFS · 피크 -2.4 dBFS · HD 처리 완료
+- 자막: 영어(기본·직접 업로드·게시) + 베트남어·스페인어·아랍어·인도네시아어·포르투갈어(브라질)·필리핀어·힌디어 각 **1개 게시** / 일본어 자막 없음(제목·설명만)
+- 제목 및 설명 번역: 8개 언어(vi·es·ar·id·ja·pt·fil·hi) 모두 **게시**
+- 첫 댓글: `Soju or beer? Comment A or B 👇` — @ChopstickClub, **상단 고정 완료**
+- 공개 재생 확인: 영어 자막(CC) 노출(`직원이 구워 줘요 / At many places, the staff grill it for you.`), `IN KOREA` 배지 정상, 카드 잘림 0
+- 증빙: `ep025/screenshots/01_published_dialog.png` · `02_details_public_audience.png` · `03_paid_promo_ai_off.png` · `04_translations_8langs.png` · `05_public_shorts_playing.png` · `06_pinned_comment.png` · `07_qa_frame_sheet.png`
+- 24시간 실측 기준 시각: **2026-12-16 15:36 KST 이후**
