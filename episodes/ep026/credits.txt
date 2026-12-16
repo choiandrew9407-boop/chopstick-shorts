@@ -1,0 +1,80 @@
+ep026 — 김치찌개 (Kimchi-jjigae, Korean kimchi stew) (한국 음식 편, 2026-12-16)
+수집·빌드: 2026-12-16 (Asia/Seoul) · 무료 실사 스톡만 사용 (AI 이미지 0장, Google Flow 미사용)
+대본: 피클 (C형 훅 = 호기심 질문형, 12-09 대표 결정 상시 승인) → 빌드·검수·업로드
+
+## 구성 (실측 21.65초)
+0.00~3.00   훅      카드 `Why does Korean stew arrive still boiling?` / 음성 같은 문장   vid0 0.0~ (김치찌개 보글보글)
+3.00~7.05   1장면   카드 `김치찌개 / kimchi-jjigae / Kimchi-jjigae: kimchi simmered with pork.`
+                    음성 (영) 같은 문장 + (한) `김치찌개`                              vid1 0.4~ (김치찌개·두부·국수)
+7.05~10.75  2장면   카드 `묵은지 / mugeunji / It starts with sour, well-aged kimchi.`
+                    음성 (영) + (한) `묵은지`                                          vid2 0.2~ (김치를 젓는 손)
+10.75~14.65 3장면   카드 `보글보글 / bogeul-bogeul / It has to be bubbling at the table.`
+                    음성 (영) + (한) `보글보글`                                        vid0 3.6~
+14.65~18.35 4장면   카드 `밥 / bap / One bowl of rice, and spoon it over.`
+                    음성 (영) + (한) `밥`                                              vid3 1.0~ (한상차림 탑뷰)
+18.35~21.65 엔딩    카드 `In Korea — kimchi-jjigae.` / `Rice or noodles? A or B 👇`
+                    음성 `So, rice or noodles?`                                       vid3 5.0~
+
+## vid0 — 김치찌개 (Pexels, 3840x2160 가로 원본 → 9:16 가운데 크롭)
+  출처: Pexels / IslandHopper X (ID 30729530) — 'Steamy Korean Kimchi Stew in Black Pot'
+  원본 페이지: https://www.pexels.com/video/steamy-korean-kimchi-stew-in-black-pot-30729530/
+  파일 스펙(ffprobe): 3840x2160 · 10.01초 · 23.98fps · 20.7MB → scale 증가 + crop 1080x1920 + fps30
+  사용: 0.0~3.0(훅), 3.6~7.5(3장면)
+  프레임 확인(0.1/2/5/9초): 검은 냄비에 김치·돼지고기·떡·팽이버섯이 보글보글 끓고 김이 오른다.
+    가스레인지 불꽃이 보이고, 김치 국물이 붉게 끓는 장면이 클로즈업으로 잡힌다.
+  사람 얼굴 0 · 상호·가격표·비한국어 글자 0 · 워터마크 0.
+  비고: 4K 가로 원본이라 9:16 크롭 후에도 1215x2160 → 1080x1920으로 축소만 해 화질 손실 없음.
+  라이선스: Pexels License — 상업적 사용·편집 무료, 출처 표기 의무 없음
+
+## vid1 — 김치찌개·두부 (Pexels, 3840x2160 가로 원본 → 9:16 가운데 크롭)
+  출처: Pexels / IslandHopper X (ID 35510473) — 'Steaming Hot Korean Kimchi Stew Cooking'
+  원본 페이지: https://www.pexels.com/video/steaming-hot-korean-kimchi-stew-cooking-35510473/
+  파일 스펙: 3840x2160 · 30.00초 · 24fps · 82.7MB → scale 증가 + crop + fps30
+  사용: 0.4~4.3(1장면)
+  프레임 확인(1/6/10/20초): 스테인리스 냄비에 김치·두부·국수가 붉은 국물에 끓고, 국자가 크게 잡힌다.
+    김이 활발하고 국물 색이 진한 김치찌개다.
+  사람 얼굴 0(국자 든 손 일부) · 글자·브랜드 0 · 워터마크 0.
+  라이선스: Pexels License
+
+## vid2 — 김치를 젓는 손 (Pexels, 1080x1920 세로 원본)
+  출처: Pexels / Dyon Siregar (ID 11588425) — 'A Person Stirring Kimchi in a Cooking Pot'
+  원본 페이지: https://www.pexels.com/video/a-person-stirring-kimchi-in-a-cooking-pot-11588425/
+  파일 스펙: 1080x1920 · 9.83초 · 24fps · 7.2MB → scale 1080x1920 + fps30
+  사용: 0.2~3.9(2장면)
+  프레임 확인(1/5/7초): 고무장갑 낀 손이 나무 주걱으로 냄비의 붉은 김치를 젓는다. 김치 속이
+    큰 덩어리로 보여 '잘 익은 김치' 장면으로 읽힌다. 위생 냄비·가스레인지의 한국 주방 구성.
+  사람 얼굴 0(장갑 낀 손·팔만) · 글자·브랜드 0 · 워터마크 0.
+  라이선스: Pexels License
+
+## vid3 — 한상차림 탑뷰 (Pexels, 1080x1920 세로 원본)
+  출처: Pexels / 바람개비 바람개비 (ID 35196990) — 'Vibrant Korean Hansik Meal Spread'
+  원본 페이지: https://www.pexels.com/video/vibrant-korean-hansik-meal-spread-35196990/
+  파일 스펙: 1080x1920 · 13.93초 · 30fps · 19MB → scale 1080x1920 + fps30
+  사용: 1.0~4.7(4장면), 5.0~8.3(엔딩)
+  프레임 확인(1/4/7초): 흰 상 위에 반찬 20여 종과 가운데 검은 뚝배기(국자 걸린 찌개), 왼쪽에 밥그릇,
+    김치·나물·장아찌가 담긴 칸 접시가 한 화면에 잡힌다. 사람 얼굴 0, 손 0.
+  글자·브랜드 0 · 워터마크 0 · 비한국 음식 요소 0(된장국·계란말이·나물 등 한식만).
+  라이선스: Pexels License
+
+## 후보 — 쓰지 않음 (이유)
+- Pexels 10200309 'A Person Cooking Tofu Stew' (2160x3840 세로) — 뚝배기 뚜껑을 드는 손이 좋았으나
+  업로더가 중국 훠궈·탕 클립을 함께 올린 계정(宇航 钱)이고 메타데이터에 한국 표기가 없어
+  비한국 요소 위험으로 제외.
+- Pexels 4768006 'Korean Foods on the Table' (3840x2160 가로) — 9:16 크롭에서 소주병이 화면 밖으로
+  잘려 vid3으로 대체.
+- Pexels 36475627 'Delicious Korean Hot Pot'(1920x1080 가로) — 사브사브형 전골이라 김치찌개 주제와 불일치.
+- Pexels 6155936 'Close Up Video of a Soup' — 2336x1080 초광각 가로라 9:16 크롭 시 1.8배 확대 필요 → 제외.
+- 일본/중국 스톡(30776303 오뎅·30776307 나베모노·5337028 미소시루 등)은 비한국으로 판단해 사용하지 않음.
+- Pexels 31801688 — 이전 편에서 확인된 부침개 클립이라 사용 금지(브리프 지정).
+
+## 음성
+- Google AI Studio `gemini-3.8-flash-tts` `Charon` · `voice_tempo` 1.15
+- 사전 생성본 `episodes/ep026/voice/v0~v5.wav`
+- 최종: -14.3 LUFS · 피크 -2.4 dBFS · 0 dB 샘플 0 · AAC 192k
+
+## 발행 (2026-12-16 22:31 KST)
+- 공개 URL: https://youtube.com/shorts/dEt_idBZQH4 (동영상 ID `dEt_idBZQH4`)
+- 공개 · 아동용 아님 · 유료 프로모션 아니요 · AI 사용 아니요(OFF)
+- 8개 언어 자막 게시(en·vi·es·ar·id·pt·fil·hi) + 9개 언어 제목·설명 게시(ja는 자막 없음)
+- 첫 댓글 `Rice or noodles? A or B 👇` 상단 고정 완료(22:33 KST)
+- 증빙: ep026/screenshots/02·04·05·06·07

@@ -1,0 +1,168 @@
+{
+  "id": "ep026",
+  "status": "BUILD 2026-12-16 — 김치찌개 (Kimchi-jjigae, Korean kimchi stew) / 대본·스톡·빌드·업로드 = 피클 (C형 훅, 12-09 대표 결정 상시 승인)",
+  "title_en": "Why does Korean stew arrive still boiling? 🍲 #shorts",
+  "description_en": "In Korea, kimchi stew comes to the table still bubbling. It's called kimchi-jjigae. Old, sour kimchi makes it deeper — and one bowl of rice makes it a meal. Rice or noodles? A or B 👇\n\nStock footage: Pexels (free license)\n\n#koreanfood #kimchijjigae #kimchi #korea #shorts",
+  "hashtags": [
+    "#koreanfood",
+    "#kimchijjigae",
+    "#kimchi",
+    "#korea",
+    "#shorts"
+  ],
+  "hook_en": "Why does Korean stew arrive still boiling?",
+  "hook_sub_en": "Why does Korean stew arrive still boiling?",
+  "badge": "IN KOREA",
+  "hook_vi": "Vì sao món canh Hàn Quốc dọn ra vẫn còn sôi?",
+  "hook_id": "Kenapa sup Korea disajikan masih mendidih?",
+  "hook_es": "¿Por qué el guiso coreano llega aún hirviendo?",
+  "hook_pt": "Por que o ensopado coreano chega ainda fervendo?",
+  "hook_ar": "لماذا يصل الطبق الكوري إلى الطاولة وهو لا يزال يغلي؟",
+  "hook_fil": "Bakit umuusok pa rin ang sabaw ng Korea pagdating sa mesa?",
+  "hook_hi": "कोरियाई स्ट्यू थाली पर आते समय भी क्यों उबलता रहता है?",
+  "hook_ja": "韓国のチゲはなぜ運ばれてきても沸騰しているの？",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "Why does Korean stew arrive still boiling?"
+    }
+  ],
+  "hook_bg": "bapsang",
+  "hook_video": "vid0.mp4",
+  "hook_video_ss": 0.0,
+  "hook_dur": 3.0,
+  "scenes": [
+    {
+      "ko": "김치찌개",
+      "roman": "kimchi-jjigae",
+      "en": "Kimchi-jjigae: kimchi simmered with pork.",
+      "sub_en": "Kimchi-jjigae: kimchi simmered with pork.",
+      "sub_vi": "Kimchi-jjigae: kimchi om với thịt heo.",
+      "sub_id": "Kimchi-jjigae: kimchi direbus dengan daging babi.",
+      "sub_es": "Kimchi-jjigae: kimchi cocido con carne de cerdo.",
+      "sub_pt": "Kimchi-jjigae: kimchi cozido com carne de porco.",
+      "sub_ar": "كيمتشي-جيغي: كيمتشي مطهو مع لحم الخنزير.",
+      "sub_fil": "Kimchi-jjigae: kimchi na nilaga kasama ang baboy.",
+      "sub_hi": "किमची-जिगे: पोर्क के साथ पकी किमची।",
+      "sub_ja": "キムチチゲ：キムチと豚肉の煮込み。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Kimchi-jjigae: kimchi simmered with pork."
+        },
+        {
+          "lang": "ko",
+          "text": "김치찌개"
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 0.4,
+      "dur": 3.9
+    },
+    {
+      "ko": "묵은지",
+      "roman": "mugeunji",
+      "en": "It starts with sour, well-aged kimchi.",
+      "sub_en": "It starts with sour, well-aged kimchi.",
+      "sub_vi": "Món này bắt đầu từ kimchi chua để lâu.",
+      "sub_id": "Semuanya dimulai dari kimchi asam yang lama difermentasi.",
+      "sub_es": "Todo empieza con kimchi ácido y bien fermentado.",
+      "sub_pt": "Tudo começa com kimchi azedo e bem fermentado.",
+      "sub_ar": "يبدأ الطبق بكيمتشي حامض ومخمّر جيدًا.",
+      "sub_fil": "Nagsisimula ito sa maasim at matagal nang kimchi.",
+      "sub_hi": "शुरुआत होती है खट्टी, पुरानी किमची से।",
+      "sub_ja": "酸っぱく熟成したキムチから始まります。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "It starts with sour, well-aged kimchi."
+        },
+        {
+          "lang": "ko",
+          "text": "묵은지"
+        }
+      ],
+      "video": "vid2.mp4",
+      "video_ss": 0.2,
+      "dur": 3.7
+    },
+    {
+      "ko": "보글보글",
+      "roman": "bogeul-bogeul",
+      "en": "It has to be bubbling at the table.",
+      "sub_en": "It has to be bubbling at the table.",
+      "sub_vi": "Món phải sôi sùng sục ngay trên bàn.",
+      "sub_id": "Harus tetap mendidih di meja.",
+      "sub_es": "Tiene que burbujear en la mesa.",
+      "sub_pt": "Tem que borbulhar na mesa.",
+      "sub_ar": "يجب أن يظل يغلي على الطاولة.",
+      "sub_fil": "Kailangang kumukulo pa rin sa mesa.",
+      "sub_hi": "मेज़ पर भी उबलता रहना चाहिए।",
+      "sub_ja": "テーブルでもまだ沸いているのが基本。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "It has to be bubbling at the table."
+        },
+        {
+          "lang": "ko",
+          "text": "보글보글"
+        }
+      ],
+      "video": "vid0.mp4",
+      "video_ss": 3.6,
+      "dur": 3.9
+    },
+    {
+      "ko": "밥",
+      "roman": "bap",
+      "en": "One bowl of rice, and spoon it over.",
+      "sub_en": "One bowl of rice, and spoon it over.",
+      "sub_vi": "Một bát cơm, rồi chan canh lên.",
+      "sub_id": "Satu mangkuk nasi, lalu siram kuahnya.",
+      "sub_es": "Un bol de arroz, y viertes el guiso encima.",
+      "sub_pt": "Uma tigela de arroz, e despeje o ensopado por cima.",
+      "sub_ar": "طبق أرز واحد، ثم اسكب المرق فوقه.",
+      "sub_fil": "Isang mangkok ng kanin, at ibuhos ang sabaw.",
+      "sub_hi": "एक कटोरी चावल, और ऊपर से स्ट्यू डालें।",
+      "sub_ja": "ご飯一杯に、チゲをかけて。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "One bowl of rice, and spoon it over."
+        },
+        {
+          "lang": "ko",
+          "text": "밥"
+        }
+      ],
+      "video": "vid3.mp4",
+      "video_ss": 1.0,
+      "dur": 3.7
+    }
+  ],
+  "cta": {
+    "en": "In Korea — kimchi-jjigae.",
+    "like": "Rice or noodles? A or B 👇",
+    "sub_en": "So: rice or noodles?",
+    "sub_vi": "Vậy: cơm hay mì?",
+    "sub_id": "Jadi: nasi atau mie?",
+    "sub_es": "Entonces, ¿arroz o fideos?",
+    "sub_pt": "Então: arroz ou macarrão?",
+    "sub_ar": "إذن — أرز أم نودلز؟",
+    "sub_fil": "Kaya, kanin o noodles?",
+    "sub_hi": "तो, चावल या नूडल्स?",
+    "sub_ja": "ご飯か麺か、どっち？",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "So, rice or noodles?"
+      }
+    ],
+    "video": "vid3.mp4",
+    "video_ss": 5.0,
+    "dur": 3.3
+  },
+  "particles": "none",
+  "voice_tempo": 1.15
+}
