@@ -1,0 +1,81 @@
+ep027 — 불고기 (Bulgogi, Korean marinated beef BBQ) (한국 음식 편, 2026-12-17)
+수집·빌드: 2026-12-17 (Asia/Seoul) · 무료 실사 스톡만 사용 (AI 이미지 0장, Google Flow 미사용)
+대본: 피클 (C형 훅 = 호기심 질문형, 12-09 대표 결정 상시 승인) → 빌드·검수·업로드
+
+## 구성 (실측 21.57초)
+0.00~2.80   훅      카드 `Why is Korean beef sliced paper thin?` / 음성 같은 문장      vid0 0.0~ (양념 고기 올리는 손·불판)
+2.80~7.52   1장면   카드 `불고기 / bulgogi / Bulgogi means fire meat: beef, soy, sugar, sesame.`
+                    음성 (영) 같은 문장 + (한) `불고기`                              vid1 1.0~ (불판 위 고기·버섯·호박·양념쌈장)
+7.52~12.02  2장면   카드 `양념 / yangnyeom / Thin slices soak up the sweet soy marinade.`
+                    음성 (영) + (한) `양념`                                          vid2 50.0~ (양념·소스 종지)
+12.02~15.42 3장면   카드 `불판 / bulpan / It cooks in seconds on the grill at your table.`
+                    음성 (영) + (한) `불판`                                          vid0 2.2~
+15.42~18.92 4장면   카드 `함께 / hamkke / In Korea, it's a meal you grill and share.`
+                    음성 (영) + (한) `함께`                                          vid3 0.3~ (둘이 마주 앉아 굽는 상)
+18.92~21.57 엔딩    카드 `In Korea — bulgogi.` / `Lettuce wrap or over rice? A or B 👇`
+                    음성 `So, lettuce wrap or over rice?`                            vid3 6.0~
+
+## vid0 — 양념 고기를 불판에 올리는 손 (Pexels, 2160x3840 세로 원본)
+  출처: Pexels / Misbaa eri (ID 41127518) — 'Grilling Marinated Beef on Indoor Grill'
+  원본 페이지: https://www.pexels.com/video/grilling-marinated-beef-on-indoor-grill-41127518/
+  파일 스펙(ffprobe): 2160x3840 · 5.75초 · 60fps · 27MB → scale 증가 + crop 1080x1920 + fps30
+  사용: 0.0~2.8(훅), 2.2~5.8(3장면)
+  프레임 확인(0/1/2/3/4/5초): 집게로 얇게 저민 양념 소고기를 불판에 올리고 뒤집는다.
+    고기 표면에 깨가 뿌려져 있고, 검은 사각 불판·금속 집게·테이블 상차림이 함께 잡힌다.
+  사람 얼굴 0(손·집게만) · 상호·가격표 0 · 워터마크 0.
+  라이선스: Pexels License — 상업적 사용·편집 무료, 출처 표기 의무 없음
+
+## vid1 — 불판 위 고기·버섯·호박 (Pexels, 1080x1920 세로 원본)
+  출처: Pexels / Marcelo Benzuca (ID 37296888) — 'Vibrant Veggies on Tabletop Grill'
+  원본 페이지: https://www.pexels.com/video/vibrant-veggies-on-tabletop-grill-37296888/
+  파일 스펙: 1080x1920 · 12.97초 · 30fps · 12.8MB → scale 1080x1920 + fps30 (확대 없음)
+  사용: 1.0~5.95(1장면)
+  프레임 확인(1/3/6/9초): 테이블 불판 위에 소고기·새송이버섯·호박·양파가 구워지고,
+    식탁에는 찬합·쌈장·소스 종지·깻잎이 함께 놓여 한국 고깃집 상차림으로 읽힌다.
+  사람 얼굴 0(집게 든 손 일부) · 글자·브랜드 0 · 워터마크 0.
+  라이선스: Pexels License
+
+## vid2 — 소스·양념 종지 (Pexels, 2160x4096 세로 원본)
+  출처: Pexels / cottonbro studio (ID 5899679) — 'Hand Arranging Dipping Sauces'
+  원본 페이지: https://www.pexels.com/video/hand-arranging-dipping-sauces-5899679/
+  파일 스펙: 2160x4096 · 74.24초 · 25fps · 139MB → scale 증가 + crop 1080x1920 + fps30
+  사용: 50.0~54.5(2장면)
+  프레임 확인(50~54초): 흰 대리석 위 도자기 종지에 붉은 양념·간장·마늘 다진 것·흰 소스가
+    담겨 있다. 고깃집 소스 줄과 같은 구성이며, 손이 들어오지 않는 50~59초 구간을 사용했다.
+  사람 얼굴 0 · 글자·브랜드 0 · 워터마크 0.
+  라이선스: Pexels License
+
+## vid3 — 둘이 마주 앉아 굽는 상 (Pexels, 2160x3840 세로 원본)
+  출처: Pexels / Misbaa eri (ID 41127519) — 'Enjoying Korean BBQ with Friends Indoors'
+  원본 페이지: https://www.pexels.com/video/enjoying-korean-bbq-with-friends-indoors-41127519/
+  파일 스펙: 2160x3840 · 10.52초 · 60fps · 33MB → scale 증가 + crop 1080x1920 + fps30
+  사용: 0.3~3.8(4장면), 6.0~9.0(엔딩)
+  프레임 확인(0.5/2/4/6/8초): 두 사람이 테이블 불판을 사이에 두고 앉아 양념 고기를 굽고,
+    검은 고기 트레이·상추 접시·파절임이 함께 잡힌다. '함께 굽는 식사' 장면으로 사용.
+  사람 얼굴 있음(2명, 웃는 모습) · 상호·가격표 0 · 워터마크 0.
+  라이선스: Pexels License
+
+## 후보 — 쓰지 않음 (이유)
+- Pexels 41127523 'Enjoying Grilled Korean BBQ Indoors' — 불꽃이 좋았으나 얼굴 클로즈업이 화면을
+  가려 41127519로 대체.
+- Pexels 29896995 'Korean BBQ Grilling Pork Slices' — 두툼한 삼겹살이라 불고기(얇은 소고기)와 불일치.
+- Pexels 37905787 'Sizzling Korean BBQ Grilling Experience' — 화면 우측 상단에 'Kodachrome' 워터마크.
+- Pexels 34753874·37905785·39286800·29267692 — ep025(삼겹살)에서 이미 사용한 클립.
+- Pexels 35196990 'Vibrant Korean Hansik Meal Spread' — ep026(김치찌개)에서 사용한 클립.
+- Pexels 20672041/20672042 — 호떡 노점(ep020 주제)이라 제외. Pexels 31801688 — 브리프 지정 금지.
+- Pexels 39137534·37678996·7361600 등 만두 후보 — 업로더·메타데이터가 중국·네팔 딤섬/모모라
+  한국 만두로 볼 근거가 없어 사용하지 않았다(만두는 이번 편 메뉴에서 제외).
+- Pexels 3298480 'Sprinkle of Sesame Seeds on Beef Bowl' — 노출이 어두워 9:16 화질이 떨어짐.
+
+## 음성
+- Google AI Studio `gemini-3.8-flash-tts` `Charon` · `voice_tempo` 1.21
+- 사전 생성본 `episodes/ep027/voice/v0~v5.wav` (v4는 1장면 '함께' 문장으로 재생성)
+- 최종: -14.1 LUFS · 피크 -2.3 dBFS · 0 dB 샘플 0 · AAC 192k
+
+## 발행 (2026-12-17 22:29 KST)
+- 공개 URL: https://youtube.com/shorts/nunaj87uDLc (동영상 ID `nunaj87uDLc`)
+- 공개 · 아동용 아님 · 유료 프로모션 아니요 · AI 사용 아니요(OFF)
+- 8개 언어 자막 게시(en·vi·es·ar·id·pt·fil·hi) + 8개 언어 제목·설명 게시(ja는 자막 없이 제목·설명만)
+- 첫 댓글 `Lettuce wrap or over rice? A or B 👇` 상단 고정 완료(22:37 KST)
+- 증빙: ep027/screenshots/02·04·05·06·07
+- 24시간 실측 기준: 2026-12-18 22:29 KST 이후

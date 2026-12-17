@@ -1,0 +1,168 @@
+{
+  "id": "ep027",
+  "status": "BUILD 2026-12-17 — 불고기 (Bulgogi, Korean marinated beef BBQ) / 대본·스톡·빌드·업로드 = 피클 (C형 훅, 12-09 대표 결정 상시 승인)",
+  "title_en": "Why is Korean beef sliced paper thin? 🥩 #shorts",
+  "description_en": "In Korea, beef for bulgogi is sliced paper thin, then marinated in soy sauce, sugar and sesame. It cooks in seconds on the grill at your table, and it's a meal you grill and share. Some wrap it in lettuce with garlic and ssamjang, some spoon it over rice. Lettuce wrap or over rice? A or B 👇\n\nStock footage: Pexels (free license)\n\n#koreanfood #bulgogi #koreanbbq #korea #shorts",
+  "hashtags": [
+    "#koreanfood",
+    "#bulgogi",
+    "#koreanbbq",
+    "#korea",
+    "#shorts"
+  ],
+  "hook_en": "Why is Korean beef sliced paper thin?",
+  "hook_sub_en": "Why is Korean beef sliced paper thin?",
+  "badge": "IN KOREA",
+  "hook_vi": "Vì sao thịt bò Hàn Quốc được thái mỏng như giấy?",
+  "hook_id": "Kenapa daging sapi Korea diiris setipis kertas?",
+  "hook_es": "¿Por qué la carne coreana se corta tan fina?",
+  "hook_pt": "Por que a carne coreana é cortada tão fina?",
+  "hook_ar": "لماذا يُقطّع اللحم الكوري رقيقًا جدًا؟",
+  "hook_fil": "Bakit manipis na manipis ang hiwa ng karne ng Korea?",
+  "hook_hi": "कोरियाई बीफ़ इतना पतला क्यों काटा जाता है?",
+  "hook_ja": "韓国の牛肉はなぜ紙のように薄く切るの？",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "Why is Korean beef sliced paper thin?"
+    }
+  ],
+  "hook_bg": "bapsang",
+  "hook_video": "vid0.mp4",
+  "hook_video_ss": 0.0,
+  "hook_dur": 2.8,
+  "scenes": [
+    {
+      "ko": "불고기",
+      "roman": "bulgogi",
+      "en": "Bulgogi means fire meat: beef, soy, sugar, sesame.",
+      "sub_en": "Bulgogi means fire meat: beef, soy, sugar, sesame.",
+      "sub_vi": "Bulgogi nghĩa là 'thịt lửa': bò, nước tương, đường, dầu mè.",
+      "sub_id": "Bulgogi berarti 'daging api': sapi, kecap, gula, minyak wijen.",
+      "sub_es": "Bulgogi significa 'carne de fuego': ternera, soja, azúcar, sésamo.",
+      "sub_pt": "Bulgogi significa 'carne de fogo': bife, soja, açúcar, gergelim.",
+      "sub_ar": "بولغوغي تعني «لحم النار»: لحم بقري، صويا، سكر، سمسم.",
+      "sub_fil": "Ang bulgogi ay 'karne ng apoy': baka, toyo, asukal, sesame.",
+      "sub_hi": "बुलगोगी का मतलब 'आग का मांस': बीफ़, सोया, चीनी, तिल।",
+      "sub_ja": "プルコギは「火の肉」。牛肉、醤油、砂糖、ごま。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Bulgogi means fire meat: beef, soy, sugar, sesame."
+        },
+        {
+          "lang": "ko",
+          "text": "불고기"
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 1.0,
+      "dur": 3.9
+    },
+    {
+      "ko": "양념",
+      "roman": "yangnyeom",
+      "en": "Thin slices soak up the sweet soy marinade.",
+      "sub_en": "Thin slices soak up the sweet soy marinade.",
+      "sub_vi": "Miếng mỏng thấm nhanh nước ướp tương ngọt.",
+      "sub_id": "Irisan tipis menyerap marinasi kecap manis.",
+      "sub_es": "Las láminas finas absorben la marinada dulce de soja.",
+      "sub_pt": "As fatias finas absorvem a marinada doce de soja.",
+      "sub_ar": "الشرائح الرقيقة تتشبّع بالتتبيلة الحلوة.",
+      "sub_fil": "Sipsip agad ang manipis na hiwa sa matamis na toyo.",
+      "sub_hi": "पतले टुकड़े मीठे सोया मैरिनेड को सोख लेते हैं।",
+      "sub_ja": "薄切りだから甘いタレがすぐ染みます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Thin slices soak up the sweet soy marinade."
+        },
+        {
+          "lang": "ko",
+          "text": "양념"
+        }
+      ],
+      "video": "vid2.mp4",
+      "video_ss": 50.0,
+      "dur": 3.7
+    },
+    {
+      "ko": "불판",
+      "roman": "bulpan",
+      "en": "It cooks in seconds on the grill at your table.",
+      "sub_en": "It cooks in seconds on the grill at your table.",
+      "sub_vi": "Chín chỉ vài giây trên vỉ nướng ngay tại bàn.",
+      "sub_id": "Matang dalam hitungan detik di panggangan di meja.",
+      "sub_es": "Se hace en segundos en la parrilla de la mesa.",
+      "sub_pt": "Fica pronto em segundos na churrasqueira da mesa.",
+      "sub_ar": "ينضج في ثوانٍ على الشواية على طاولتك.",
+      "sub_fil": "Ilang segundo lang sa grill sa mesa.",
+      "sub_hi": "मेज़ पर लगे ग्रिल पर सेकंडों में पक जाता है।",
+      "sub_ja": "テーブルの鉄板で数秒で焼けます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "It cooks in seconds on the grill at your table."
+        },
+        {
+          "lang": "ko",
+          "text": "불판"
+        }
+      ],
+      "video": "vid0.mp4",
+      "video_ss": 2.2,
+      "dur": 3.4
+    },
+    {
+      "ko": "함께",
+      "roman": "hamkke",
+      "en": "In Korea, it's a meal you grill and share.",
+      "sub_en": "In Korea, it's a meal you grill and share.",
+      "sub_vi": "Ở Hàn Quốc, đây là bữa ăn cùng nướng và chia sẻ.",
+      "sub_id": "Di Korea, ini santapan yang dipanggang dan dibagi bersama.",
+      "sub_es": "En Corea, es una comida que se asa y se comparte.",
+      "sub_pt": "Na Coreia, é uma refeição grelhada e compartilhada.",
+      "sub_ar": "في كوريا، إنها وجبة تُشوى وتُشارَك معًا.",
+      "sub_fil": "Sa Korea, ito ay pagkain na inihaw at pinagsasaluhan.",
+      "sub_hi": "कोरिया में यह मेज़ पर साथ पकाकर खाया जाने वाला भोजन है।",
+      "sub_ja": "韓国ではみんなで焼いて分ける食事です。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "In Korea, it's a meal you grill and share."
+        },
+        {
+          "lang": "ko",
+          "text": "함께"
+        }
+      ],
+      "video": "vid3.mp4",
+      "video_ss": 0.3,
+      "dur": 3.5
+    }
+  ],
+  "cta": {
+    "en": "In Korea — bulgogi.",
+    "like": "Lettuce wrap or over rice? A or B 👇",
+    "sub_en": "So: lettuce wrap, or over rice?",
+    "sub_vi": "Vậy: cuốn xà lách hay ăn với cơm?",
+    "sub_id": "Jadi: bungkus selada atau pakai nasi?",
+    "sub_es": "Entonces, ¿en lechuga o con arroz?",
+    "sub_pt": "Então: na alface ou com arroz?",
+    "sub_ar": "إذن — في الخس أم مع الأرز؟",
+    "sub_fil": "Kaya, balot sa lettuce o kanin?",
+    "sub_hi": "तो, पत्ते में लपेटकर या चावल के साथ?",
+    "sub_ja": "サンチュで包む？ご飯と一緒？",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "So, lettuce wrap or over rice?"
+      }
+    ],
+    "video": "vid3.mp4",
+    "video_ss": 6.0,
+    "dur": 3.0
+  },
+  "particles": "none",
+  "voice_tempo": 1.21
+}
