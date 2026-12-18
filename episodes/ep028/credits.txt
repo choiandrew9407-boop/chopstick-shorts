@@ -1,0 +1,84 @@
+ep028 — 순두부찌개 (Sundubu-jjigae, Korean soft tofu stew) (한국 음식 편, 2026-12-18)
+수집·빌드: 2026-12-18 (Asia/Seoul) · 무료 실사 스톡만 사용 (AI 이미지 0장, Google Flow 미사용)
+대본: 피클 (C형 훅 = 호기심 질문형, 12-09 대표 결정 상시 승인) → 빌드·검수·업로드
+
+## 메뉴 선정 — 우선순위 3종 확인 후 4순위 순두부찌개
+- 1순위 **잡채(Japchae)**: Pexels `japchae`·`잡채`·`korean glass noodles`·`glass noodles` 검색과 Pixabay `japchae`·`잡채` 검색에서
+  한국 잡채로 확인되는 클립 0건(검색 결과는 중국·베트남·태국 당면 요리나 무관한 클립뿐). 세로 클립 부족 → 제외.
+- 2순위 **한국 길거리 토스트**: Pexels `korean toast`·`street toast`, Pixabay `korean toast`에서 한국식 길거리 토스트가 아니라
+  일반 토스트·아보카도 토스트·반미·호떡(20672041/20672042, ep020 사용)만 나옴 → 확인되는 클립 0건, 제외.
+- 3순위 **한국식 빙수(Bingsu)**: Pexels `bingsu`·`korean shaved ice`는 망고 셰이브드아이스·일본 가키고오리·일반 얼음 갈이만 있고
+  Pixabay `bingsu`는 0건. 한국 빙수로 확인되는 클립 없음 → 제외.
+- 4순위 대체 **순두부찌개(Sundubu-jjigae)**: 기존 편(반찬·붕어빵·라면·떡볶이·김밥·호떡·어묵·돌솥비빔밥·파전·치킨·삼겹살·김치찌개·불고기)과
+  겹치지 않는 한국 음식. Pexels에 ROMAN ODINTSOV 촬영의 한국식 순두부찌개(뚝배기) 시리즈 4K 세로 크롭 가능 클립 4편이 확인되어 이 메뉴로 확정.
+  (참고: ep026 김치찌개와 둘 다 찌개 계열이지만 메뉴·주재료·훅 문장이 겹치지 않는다.)
+
+## 구성 (실측 21.17초)
+0.00~2.50   훅      카드 `Why is Korean tofu too soft to slice?` / 음성 같은 문장      vid0 0.0~ (불 위에서 보글보글 끓는 순두부찌개)
+2.50~7.55   1장면   카드 `순두부 / sundubu / Sundubu is soft tofu that is never pressed solid.`
+                    음성 (영) 같은 문장 + (한) `순두부`                              vid1 0.0~ (하얀 순두부·대파가 든 뚝배기 클로즈업)
+7.55~10.90  2장면   카드 `뚝배기 / ttukbaegi / It's served in a ttukbaegi, a Korean earthenware pot.`
+                    음성 (영) + (한) `뚝배기`                                          vid2 0.0~ (나무 받침 위 검은 뚝배기, 김 피어오름)
+10.90~14.75 3장면   카드 `고춧가루 / gochugaru / Gochugaru and clams turn the broth deep red.`
+                    음성 (영) + (한) `고춧가루`                                        vid0 10.0~ (불 위 붉은 국물·하얀 두부)
+14.75~18.20 4장면   카드 `밥 / bap / It's eaten with rice, and an egg is often cracked on top.`
+                    음성 (영) + (한) `밥`                                             vid3 16.5~ (대파 고명을 손으로 올리는 장면)
+18.20~21.17 엔딩    카드 `In Korea — sundubu-jjigae.` / `Soft tofu or firm tofu? A or B 👇`
+                    음성 `So, soft tofu or firm tofu?`                                vid3 21.0~ (김 오르는 뚝배기)
+
+## vid0 — 불 위에서 끓는 순두부찌개 (Pexels, 4096x2160 가로 원본 → 9:16 중앙 크롭)
+  출처: Pexels / ROMAN ODINTSOV (ID 5337020) — 'Close-Up Video of Boiling Tofu in a Pot'
+  원본 페이지: https://www.pexels.com/video/close-up-video-of-boiling-tofu-in-a-pot-5337020/
+  파일 스펙(ffprobe): 4096x2160 · 23.06초 · 29.97fps · 51MB → scale 증가 + crop 1080x1920 + fps30
+  사용: 0.0~2.5(훅), 10.0~13.85(3장면)
+  프레임 확인(0/3/6/9/12/15/18/21초): 검은 뚝배기에 하얀 두부 큐브와 붉은 국물이 보글보글 끓고 뒤로 주황색 불꽃이 보인다.
+  사람 얼굴 0 · 상호·가격표 0 · 워터마크 0.
+  라이선스: Pexels License — 상업적 사용·편집 무료, 출처 표기 의무 없음
+
+## vid1 — 하얀 순두부·대파 클로즈업 (Pexels, 4096x2160 가로 원본 → 9:16 중앙 크롭)
+  출처: Pexels / ROMAN ODINTSOV (ID 5337028) — 'Sizzling Hot Miso Soup' (Pexels `sundubu jjigae` 검색에 노출되는 같은 촬영분)
+  원본 페이지: https://www.pexels.com/video/sizzling-hot-miso-soup-5337028/
+  파일 스펙: 4096x2160 · 21.22초 · 29.97fps · 55MB → scale 증가 + crop 1080x1920 + fps30
+  사용: 0.0~5.05(1장면)
+  프레임 확인(0/4/8/12/16/20초): 검은 뚝배기 속 하얀 두부 큐브와 진한 국물, 위에 쫑쫑 썬 대파 고명. 5337020·5337023과 같은 도마·뚝배기 구성.
+  사람 얼굴 0 · 글자·브랜드 0 · 워터마크 0.
+  라이선스: Pexels License
+
+## vid2 — 나무 받침 위 뚝배기 (Pexels, 4096x2160 가로 원본 → 9:16 중앙 크롭)
+  출처: Pexels / ROMAN ODINTSOV (ID 5337023) — 'Boiling Soup'
+  원본 페이지: https://www.pexels.com/video/boiling-soup-5337023/
+  파일 스펙: 4096x2160 · 18.82초 · 29.97fps · 51MB → scale 증가 + crop 1080x1920 + fps30
+  사용: 0.0~3.35(2장면)
+  프레임 확인(0/3/6/9/12/15/18초): 나무 받침 위 검은 뚝배기, 대파 고명과 하얀 두부, 김이 피어오른다. 상단에서 내려다보는 구도.
+  사람 얼굴 0 · 글자·브랜드 0 · 워터마크 0.
+  라이선스: Pexels License
+
+## vid3 — 대파 고명 올리기·김 나는 뚝배기 (Pexels, 4096x2160 가로 원본 → 9:16 중앙 크롭)
+  출처: Pexels / ROMAN ODINTSOV (ID 5337013) — 'Person Serving a Food' ('Delicious steaming tofu soup prepared in a traditional Korean style')
+  원본 페이지: https://www.pexels.com/video/person-serving-a-food-5337013/
+  파일 스펙: 4096x2160 · 29.00초 · 29.97fps · 75MB → scale 증가 + crop 1080x1920 + fps30
+  사용: 16.5~19.95(4장면, 대파 고명 올리는 손), 21.0~23.95(엔딩, 김 오르는 뚝배기)
+  프레임 확인(0/4/8/12/16/18/20/22/24/26/28초): 앞부분은 뚝배기에 국물을 붓고 레이들로 담는 장면, 16~20초는 손으로 대파 고명을 올리는 장면,
+    21~28초는 나무 받침 위에서 김 피어오르는 완성 뚝배기.
+  사람 얼굴 0(손만) · 글자·브랜드 0 · 워터마크 0.
+  라이선스: Pexels License
+
+## 후보 — 쓰지 않음 (이유)
+- Pexels 5337024·5337025·5337027 (ROMAN ODINTSOV, 비빔밥 시리즈) — ep022(돌솥비빔밥)에서 이미 사용.
+- Pexels 6149374 'Heat Evaporation of Korean Soup' — 맑은 국물의 다른 한국 국물 요리라 순두부찌개와 불일치(세로 아님 1080p).
+- Pexels 10200309·10200304·10200310·10200318 (宇航 钱, 조개 수프) — 업로더·메타가 일반 'clam soup'로만 표기, 한국 순두부찌개로 확인할 근거 부족.
+- Pexels 33091224 'Steamy Tofu and Vegetable Soup in Blue Pot' — 일반 두부 야채 수프(한국식 뚝배기·고춧가루 국물 아님).
+- Pexels 31801688 — 브리프 지정 금지. Pexels 35196990·11588425·30729530·35510473 — ep026(김치찌개)에서 사용한 클립.
+- Pexels 34753874·37905785·39286800·29267692·29896995 — ep025(삼겹살)에서 사용한 고기구이 클립.
+
+## 음성
+- Google AI Studio `gemini-3.8-flash-tts` `Charon` · `voice_tempo` 1.21
+- 사전 생성본 `episodes/ep028/voice/v0~v5.wav` (6줄 정상 생성)
+- 최종: -14.1 LUFS · 피크 -2.4 dBFS · 0 dB 샘플 0 · AAC 192k · 루프형 엔딩
+
+## 발행 (2026-12-18 22:24 KST)
+- 공개 URL: https://youtube.com/shorts/TaJMmO4apOU (동영상 ID `TaJMmO4apOU`)
+- 공개 · 아동용 아님 · 유료 프로모션 아니요 · AI 사용 아니요(OFF) · 동영상 언어 영어
+- 8개 언어 자막 게시(en·vi·id·es·pt·ar·fil·hi) + 9개 언어 제목·설명 게시(ja는 자막 없이 제목·설명만)
+- 첫 댓글 `Soft tofu or firm tofu? A or B 👇` @ChopstickClub — 링크·해시태그 없음, **상단 고정 완료**(22:30 KST)
+- 증빙: ep028/screenshots/02_details_public_audience.png · 04_translations_8langs.png · 05_public_shorts_playing.png · 06_pinned_comment.png · 07_qa_frame_sheet.jpg

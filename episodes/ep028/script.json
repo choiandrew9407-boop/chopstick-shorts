@@ -1,0 +1,168 @@
+{
+  "id": "ep028",
+  "status": "BUILD 2026-12-18 — 순두부찌개 (Sundubu-jjigae, Korean soft tofu stew) / 대본·스톡·빌드·업로드 = 피클 (C형 훅, 12-09 대표 결정 상시 승인)",
+  "title_en": "Why is Korean tofu too soft to slice? 🥣 #shorts",
+  "description_en": "In Korea, sundubu-jjigae is a stew made with sundubu, soft tofu that is never pressed solid, so it stays silky and soft. It's served bubbling in a ttukbaegi, a Korean earthenware pot, with gochugaru and clams giving the broth a deep red heat. An egg is often cracked on top, and it's eaten with rice. Soft tofu or firm tofu? A or B 👇\n\nStock footage: Pexels (free license)\n\n#koreanfood #sundubujjigae #tofu #korea #shorts",
+  "hashtags": [
+    "#koreanfood",
+    "#sundubujjigae",
+    "#tofu",
+    "#korea",
+    "#shorts"
+  ],
+  "hook_en": "Why is Korean tofu too soft to slice?",
+  "hook_sub_en": "Why is Korean tofu too soft to slice?",
+  "badge": "IN KOREA",
+  "hook_vi": "Vì sao đậu hũ Hàn Quốc mềm đến mức không thể cắt?",
+  "hook_id": "Kenapa tahu Korea terlalu lembut untuk dipotong?",
+  "hook_es": "¿Por qué el tofu coreano es tan blando que no se puede cortar?",
+  "hook_pt": "Por que o tofu coreano é tão macio que não dá para cortar?",
+  "hook_ar": "لماذا التوفو الكوري رخو جدًا لدرجة يصعب تقطيعه؟",
+  "hook_fil": "Bakit napakalambot ng tofu ng Korea na hindi na mahiwa?",
+  "hook_hi": "कोरियाई टोफू इतना मुलायम क्यों होता है कि कट ही नहीं सकता?",
+  "hook_ja": "韓国の豆腐はなぜ切れないほどやわらかいの？",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "Why is Korean tofu too soft to slice?"
+    }
+  ],
+  "hook_bg": "bapsang",
+  "hook_video": "vid0.mp4",
+  "hook_video_ss": 0.0,
+  "hook_dur": 2.5,
+  "particles": "none",
+  "voice_tempo": 1.21,
+  "scenes": [
+    {
+      "ko": "순두부",
+      "roman": "sundubu",
+      "en": "Sundubu is soft tofu that is never pressed solid.",
+      "sub_en": "Sundubu is soft tofu that is never pressed solid.",
+      "sub_vi": "Sundubu là đậu hũ non, không hề bị ép chặt.",
+      "sub_id": "Sundubu adalah tahu lembut yang tidak pernah dipadatkan.",
+      "sub_es": "El sundubu es un tofu blando que nunca se prensa.",
+      "sub_pt": "O sundubu é um tofu macio que nunca é prensado.",
+      "sub_ar": "السوندوبو توفو طري لا يُضغط أبدًا.",
+      "sub_fil": "Ang sundubu ay malambot na tofu na hindi pinipigaan.",
+      "sub_hi": "सुंदुबु एक मुलायम टोफू है जिसे कभी दबाकर कड़ा नहीं किया जाता।",
+      "sub_ja": "スンドゥブは押し固めない、やわらかい豆腐。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Sundubu is soft tofu that is never pressed solid."
+        },
+        {
+          "lang": "ko",
+          "text": "순두부"
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 0.0,
+      "dur": 5.05
+    },
+    {
+      "ko": "뚝배기",
+      "roman": "ttukbaegi",
+      "en": "It's served in a ttukbaegi, a Korean earthenware pot.",
+      "sub_en": "It's served in a ttukbaegi, a Korean earthenware pot.",
+      "sub_vi": "Món được dọn trong ttukbaegi, một chiếc nồi đất của Hàn Quốc.",
+      "sub_id": "Hidangan ini disajikan dalam ttukbaegi, panci tanah liat Korea.",
+      "sub_es": "Se sirve en un ttukbaegi, una olla de barro coreana.",
+      "sub_pt": "É servido em um ttukbaegi, panela de barro coreana.",
+      "sub_ar": "يُقدَّم في التُّكّبايغي، وهو قدر فخاري كوري.",
+      "sub_fil": "Inihahain ito sa ttukbaegi, isang palayok na luwad ng Korea.",
+      "sub_hi": "इसे त्तुकबेगी में परोसा जाता है, जो कोरिया का मिट्टी का बर्तन है।",
+      "sub_ja": "韓国の土鍋「トゥッペギ」に入れて出されます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "It's served in a ttukbaegi, a Korean earthenware pot."
+        },
+        {
+          "lang": "ko",
+          "text": "뚝배기"
+        }
+      ],
+      "video": "vid2.mp4",
+      "video_ss": 0.0,
+      "dur": 3.35
+    },
+    {
+      "ko": "고춧가루",
+      "roman": "gochugaru",
+      "en": "Gochugaru and clams turn the broth deep red.",
+      "sub_en": "Gochugaru and clams turn the broth deep red.",
+      "sub_vi": "Ớt bột gochugaru và nghêu làm nước dùng đỏ thẳm.",
+      "sub_id": "Gochugaru dan kerang membuat kuahnya merah pekat.",
+      "sub_es": "El gochugaru y las almejas tiñen el caldo de rojo intenso.",
+      "sub_pt": "O gochugaru e as amêijoas deixam o caldo vermelho intenso.",
+      "sub_ar": "الغوتشوغارو والمحار تجعل المرق أحمر قانيًا.",
+      "sub_fil": "Ang gochugaru at mga kabibe ang nagpapapula ng sabaw.",
+      "sub_hi": "गोचुगारू और क्लैम शोरबे को गहरा लाल कर देते हैं।",
+      "sub_ja": "コチュガルとアサリでスープが真っ赤に。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Gochugaru and clams turn the broth deep red."
+        },
+        {
+          "lang": "ko",
+          "text": "고춧가루"
+        }
+      ],
+      "video": "vid0.mp4",
+      "video_ss": 10.0,
+      "dur": 3.85
+    },
+    {
+      "ko": "밥",
+      "roman": "bap",
+      "en": "It's eaten with rice, and an egg is often cracked on top.",
+      "sub_en": "It's eaten with rice, and an egg is often cracked on top.",
+      "sub_vi": "Món ăn kèm cơm, và thường đập thêm một quả trứng lên trên.",
+      "sub_id": "Disantap dengan nasi, dan sering ditambah telur di atasnya.",
+      "sub_es": "Se come con arroz y a menudo se le casca un huevo encima.",
+      "sub_pt": "É comido com arroz, e muitas vezes leva um ovo por cima.",
+      "sub_ar": "يُؤكل مع الأرز، وغالبًا يُكسر فوقه بيض.",
+      "sub_fil": "Kinakain ito kasama ng kanin, at madalas may itlog sa ibabaw.",
+      "sub_hi": "इसे चावल के साथ खाया जाता है, और अक्सर ऊपर अंडा फोड़ा जाता है।",
+      "sub_ja": "ご飯と一緒に食べ、上に卵を落とすことも多いです。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "It's eaten with rice, and an egg is often cracked on top."
+        },
+        {
+          "lang": "ko",
+          "text": "밥"
+        }
+      ],
+      "video": "vid3.mp4",
+      "video_ss": 16.5,
+      "dur": 3.45
+    }
+  ],
+  "cta": {
+    "en": "In Korea — sundubu-jjigae.",
+    "like": "Soft tofu or firm tofu? A or B 👇",
+    "sub_en": "So: soft tofu or firm tofu?",
+    "sub_vi": "Vậy: đậu hũ non hay đậu hũ cứng?",
+    "sub_id": "Jadi: tahu lembut atau tahu padat?",
+    "sub_es": "Entonces, ¿tofu blando o firme?",
+    "sub_pt": "Então: tofu macio ou firme?",
+    "sub_ar": "إذن — توفو طري أم متماسك؟",
+    "sub_fil": "Kaya, malambot o matigas na tofu?",
+    "sub_hi": "तो, मुलायम टोफू या सख़्त टोफू?",
+    "sub_ja": "やわらかい豆腐？固い豆腐？",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "So, soft tofu or firm tofu?"
+      }
+    ],
+    "video": "vid3.mp4",
+    "video_ss": 21.0,
+    "dur": 2.95
+  }
+}
