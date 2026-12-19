@@ -1,0 +1,83 @@
+ep029 — 전골 (Jeongol, Korean hot pot) (한국 음식 편, 2026-12-19)
+수집·빌드: 2026-12-19 (Asia/Seoul) · 무료 실사 스톡만 사용 (AI 이미지 0장, Google Flow 미사용)
+대본: 피클 (C형 훅 = 호기심 질문형, 12-09 대표 결정 상시 승인) → 빌드·검수·업로드
+
+## 메뉴 선정 — 브리프 예시 5종 확인 후 전골(Jeongol)로 확정
+- **삼계탕(Samgyetang)**: Pexels `samgyetang` 검색 — 일반 치킨 수프·캠프파이어 클립뿐, 한국 삼계탕 클립 0건. Pixabay `samgyetang` 0건. → 제외.
+- **칼국수(Kalguksu)**: Pexels `kalguksu` 검색 — 파스타·일반 noodle soup·중국 국수뿐, 칼국수 클립 0건. Pixabay `kalguksu` 0건. → 제외.
+- **한국 만두(Mandu)**: Pexels `korean dumplings`·`mandu` — 중국 만두·교자·찐빵(찜통) 클립뿐, 한국 만두로 확인되는 클립 세트 없음. Pixabay `mandu` 검색은 무관 결과(사원·키스)뿐. → 제외.
+- **부대찌개(Budae-jjigae)**: Pexels `budae jjigae` 검색 — 부다페스트 관광지·일반 훠궈·일반 조개탕뿐, 부대찌개 클립 0건. → 제외.
+- **갈비찜(Galbijjim)**: Pexels `galbijjim` 검색 — 일반 braised·족발 등뿐, 갈비찜 클립 0건. Pixabay `galbijjim` 0건. → 제외.
+- **확정 전골(Jeongol, Korean hot pot)**: 기존 편(반찬·붕어빵·라면·떡볶이·김밥·호떡·어묵·돌솥비빔밥·파전·치킨·삼겹살·김치찌개·불고기·순두부찌개)과
+  겹치지 않는 한국 음식. Pexels `jeongol` 검색에서 한국 식당 전골 실사 클립 4편(IslandHopper X 3편 + 바람개비 바람개비 1편)이 확인되어
+  이 메뉴로 확정. (참고: ep026 김치찌개·ep028 순두부찌개는 뚝배기 찌개이고, 전골은 테이블 위 냄비에 손님 앞에서 끓이는 음식으로 구분된다.)
+
+## 구성 (실측 21.30초)
+0.00~2.50   훅      카드 `Why does Korean hot pot start with raw ingredients?` / 음성 같은 문장   vid2 0.0~ (날 만두·유부·당면·소고기·팽이버섯·배추가 담긴 재료 쟁반)
+2.50~6.45   1장면   카드 `전골 / jeongol / Jeongol is a Korean hot pot cooked right at your table.`
+                    음성 (영) 같은 문장 + (한) `전골`                                   vid0 0.0~ (테이블 위 냄비에서 끓는 빨간 전골 — 두부·배추·버섯)
+6.45~9.95   2장면   카드 `당면 / dangmyeon / Chewy glass noodles, called dangmyeon, go in next.`
+                    음성 (영) + (한) `당면`                                            vid1 0.0~ (집게로 넓은 당면을 냄비에 넣는 손)
+9.95~14.55  3장면   카드 `재료 / jaeryo / Dumplings, beef, mushrooms, and greens go in raw.`
+                    음성 (영) + (한) `재료`                                            vid2 2.2~ (만두·팽이버섯·소고기·유부·당면 쟁반 클로즈업)
+14.55~18.80 4장면   카드 `해산물 / haemul / Seafood jeongol adds crab, abalone, and clams.`
+                    음성 (영) + (한) `해산물`                                          vid3 0.0~ (전복·꽃게·문어·조개·칼국수면 해물전골)
+18.80~21.30 엔딩    카드 `In Korea — jeongol.` / `Beef or seafood? A or B 👇`
+                    음성 `So, beef or seafood?`                                        vid3 7.5~ (해물전골)
+
+## vid0 — 테이블 위 냄비에서 끓는 전골 (Pexels, 3840x2160 가로 원본 → 9:16 중앙 크롭)
+  출처: Pexels / IslandHopper X (ID 35636019) — 'Delicious Seafood Hot Pot Cooking in Kitchen'
+  원본 페이지: https://www.pexels.com/video/delicious-seafood-hot-pot-cooking-in-kitchen-35636019/
+  파일 스펙(ffprobe): 3840x2160 · 30.00초 · 24fps · 65MB → scale 증가 + crop 1080x1920 + fps30
+  사용: 0.0~3.95(1장면)
+  프레임 확인(1/8/16/24초): 은색 전골 냄비에 붉은 국물과 배추·두부·버섯·만두가 끓고, 16초 부근에는 집게로 국물 위 재료를 집어 올린다.
+    테이블 위 버너·파란 체크 식탁보·소주잔 등 한국 식당 전골 상차림. 사람 얼굴 0 · 상호·가격표 0 · 워터마크 0.
+  라이선스: Pexels License — 상업적 사용·편집 무료, 출처 표기 의무 없음
+
+## vid1 — 집게로 당면을 넣는 손 (Pexels, 3840x2160 가로 원본 → 9:16 중앙 크롭)
+  출처: Pexels / IslandHopper X (ID 35636021) — 'Delicious Hotpot Cooking Scene in Kitchen'
+  원본 페이지: https://www.pexels.com/video/delicious-hotpot-cooking-scene-in-kitchen-35636021/
+  파일 스펙: 3840x2160 · 20.46초 · 24fps · 37MB → scale 증가 + crop + fps30
+  사용: 0.0~3.50(2장면)
+  프레임 확인(1/6/12/18초): 한 손이 작은 냄비를 들고, 다른 손이 집게로 넓고 반투명한 당면(glass noodles)을 큰 전골 냄비에 옮겨 담는다.
+    국물에 배추·두부·버섯. 사람 얼굴 0(손만) · 글자·브랜드 0 · 워터마크 0.
+  라이선스: Pexels License
+
+## vid2 — 전골 재료 쟁반(만두·소고기·유부·당면·버섯) (Pexels, 3840x2160 가로 원본 → 9:16 중앙 크롭)
+  출처: Pexels / IslandHopper X (ID 35636020) — 'Delicious Hot Pot Ingredients Preparation'
+  원본 페이지: https://www.pexels.com/video/delicious-hot-pot-ingredients-preparation-35636020/
+  파일 스펙: 3840x2160 · 7.00초 · 24fps · 12MB → scale 증가 + crop + fps30
+  사용: 0.0~2.5(훅), 2.2~6.8(3장면)
+  프레임 확인(0.3/2/4/6초): 흰 쟁반 위에 만두(만두피 주름이 뚜렷한 교자형), 팽이버섯, 얇게 썬 소고기, 유부·어묵, 넓은 당면, 배추가 나란히 놓여 있다.
+    한국 전골 재료 준비 그대로. 사람 얼굴 0 · 글자·브랜드 0 · 워터마크 0(오른쪽 위 유리그릇 라벨은 작게 지나감).
+  라이선스: Pexels License
+
+## vid3 — 해물전골(전복·꽃게·문어·조개) (Pexels, 1080x1920 세로 원본)
+  출처: Pexels / 바람개비 바람개비 (ID 34657864) — 'Delicious Seafood Hot Pot with Fresh Clams'
+  원본 페이지: https://www.pexels.com/video/delicious-seafood-hot-pot-with-fresh-clams-34657864/
+  파일 스펙: 1080x1920 · 13.53초 · 30fps · 15MB → 세로 원본 그대로 1080x1920 + fps30
+  사용: 0.0~4.25(4장면), 7.5~10.0(엔딩)
+  프레임 확인(0.5/4/8/12초): 검은 냄비에 전복·꽃게 다리·문어·조개·칼국수면·대파가 듬뿍 올라간 해물전골이 테이블 버너 위에서 끓는다.
+    옆에 가위·집게·칼국수 면 접시. 한국 해물탕·전골집 상차림. 사람 얼굴 0 · 상호·가격표 0 · 워터마크 0.
+  라이선스: Pexels License
+
+## 후보 — 쓰지 않음 (이유)
+- Pexels 35629815 (Mallesh Baithi, 'Delicious Seafood Stew on Portable Stove') — 생선 알탕/매운탕이라 전골과 결이 달라 제외.
+- Pexels 36475627 (Mallesh Baithi, 'Delicious Korean Hot Pot with Fresh Ingredients') — 1920x1080 가로 저해상도라 세로 크롭 화질 부족으로 제외.
+- Pexels 34930003 (IslandHopper X, 제육볶음 griddle) · 29117384 (Paul Bill, 시장 볶음) — 메뉴가 제육볶음으로 갈려 제외.
+- Pexels 37391013 (계란찜 단일 클립) · 34921939 (족발 단일 클립) — 4편 이상 클립 확보 불가로 제외.
+- Pexels 4768006 (Korean Foods on the Table, BBQ 상차림) — ep025 삼겹살과 겹치는 구도로 제외.
+- Pexels 6007892 (Grilling Pork and Kimchi) — 삼겹살 구이 구도, 1080p 저해상도로 제외.
+- Pexels 31801688 — 브리프 지정 금지. Pexels 30729530·35510473 — ep026(김치찌개)에서 사용한 클립.
+
+## 음성
+- Google AI Studio `gemini-3.8-flash-tts` `Charon` · `voice_tempo` 1.21
+- 사전 생성본 `episodes/ep029/voice/v0~v5.wav` (6줄 정상 생성, 2026-12-19 22:20~22:22 KST)
+- 최종: -14.4 LUFS(2패스 loudnorm I=-14, TP=-2.5, LRA=7) · 피크 -2.2 dBFS · 0 dB 샘플 0 · AAC 192k · 루프형 엔딩
+
+## 발행 (2026-12-19 22:35 KST경)
+- 공개 URL: https://youtube.com/shorts/YggumBBhx8s (동영상 ID `YggumBBhx8s`)
+- 공개 · 아동용 아님 · 유료 프로모션 아니요 · AI 사용 아니요(OFF) · 동영상 언어 영어
+- 8개 언어 자막 게시(en·vi·es·ar·id·pt·fil·hi) + 9개 언어 제목·설명 게시(ja는 자막 없이 제목·설명만)
+- 첫 댓글 `Beef or seafood? A or B 👇` @ChopstickClub — 링크·해시태그 없음, **상단 고정 완료**(23:02 KST)
+- 증빙: ep029/screenshots/02_details_public_audience.png · 03_ai_promo_off_advanced_settings.png · 04_translations_8langs.png · 05_public_shorts_playing.png · 06_pinned_comment.png · 07_qa_frame_sheet.jpg

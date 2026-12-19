@@ -1,0 +1,168 @@
+{
+  "id": "ep029",
+  "status": "BUILD 2026-12-19 — 전골 (Jeongol, Korean hot pot) / 대본·스톡·빌드·업로드 = 피클 (C형 훅, 12-09 대표 결정 상시 승인)",
+  "title_en": "Why does Korean hot pot start with raw ingredients? 🍲 #shorts",
+  "description_en": "In Korea, jeongol is a hot pot cooked right at the table. Raw ingredients are arranged in the pot, broth is poured in, and a tabletop burner brings it to a boil. A classic version is packed with mandu (dumplings), sliced beef, mushrooms, greens and dangmyeon glass noodles, while seafood jeongol adds crab, abalone and clams. It's a dish made to be shared. Beef or seafood? A or B 👇\n\nStock footage: Pexels (free license)\n\n#koreanfood #jeongol #hotpot #korea #shorts",
+  "hashtags": [
+    "#koreanfood",
+    "#jeongol",
+    "#hotpot",
+    "#korea",
+    "#shorts"
+  ],
+  "hook_en": "Why does Korean hot pot start with raw ingredients?",
+  "hook_sub_en": "Why does Korean hot pot start with raw ingredients?",
+  "badge": "IN KOREA",
+  "hook_vi": "Vì sao lẩu Hàn Quốc bắt đầu bằng nguyên liệu sống?",
+  "hook_id": "Kenapa hot pot Korea dimulai dengan bahan mentah?",
+  "hook_es": "¿Por qué la olla caliente coreana empieza con ingredientes crudos?",
+  "hook_pt": "Por que a panela quente coreana começa com ingredientes crus?",
+  "hook_ar": "لماذا يبدأ الجونغول الكوري بمكونات نيئة؟",
+  "hook_fil": "Bakit nagsisimula ang Korean hot pot sa hilaw na sangkap?",
+  "hook_hi": "कोरियाई हॉट पॉट कच्ची सामग्री से क्यों शुरू होता है?",
+  "hook_ja": "韓国の寄せ鍋「チョンゴル」はなぜ生の具材から始まるの？",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "Why does Korean hot pot start with raw ingredients?"
+    }
+  ],
+  "hook_bg": "bapsang",
+  "hook_video": "vid2.mp4",
+  "hook_video_ss": 0.0,
+  "hook_dur": 2.5,
+  "particles": "none",
+  "voice_tempo": 1.21,
+  "scenes": [
+    {
+      "ko": "전골",
+      "roman": "jeongol",
+      "en": "Jeongol is a Korean hot pot cooked right at your table.",
+      "sub_en": "Jeongol is a Korean hot pot cooked right at your table.",
+      "sub_vi": "Jeongol là món lẩu Hàn Quốc được nấu ngay tại bàn.",
+      "sub_id": "Jeongol adalah hot pot Korea yang dimasak langsung di meja.",
+      "sub_es": "El jeongol es una olla caliente coreana que se cocina en la mesa.",
+      "sub_pt": "O jeongol é uma panela quente coreana cozida na própria mesa.",
+      "sub_ar": "الجونغول هو قدر ساخن كوري يُطبخ على الطاولة مباشرة.",
+      "sub_fil": "Ang jeongol ay Korean hot pot na niluluto mismo sa mesa.",
+      "sub_hi": "जोंगोल एक कोरियाई हॉट पॉट है जो मेज़ पर ही पकता है।",
+      "sub_ja": "チョンゴルは食卓で煮る韓国の鍋料理です。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Jeongol is a Korean hot pot cooked right at your table."
+        },
+        {
+          "lang": "ko",
+          "text": "전골"
+        }
+      ],
+      "video": "vid0.mp4",
+      "video_ss": 0.0,
+      "dur": 3.95
+    },
+    {
+      "ko": "당면",
+      "roman": "dangmyeon",
+      "en": "Chewy glass noodles, called dangmyeon, go in next.",
+      "sub_en": "Chewy glass noodles, called dangmyeon, go in next.",
+      "sub_vi": "Miến dai, gọi là dangmyeon, được thêm vào tiếp theo.",
+      "sub_id": "Soun kenyal yang disebut dangmyeon dimasukkan berikutnya.",
+      "sub_es": "Fideos de almidón, llamados dangmyeon, entran después.",
+      "sub_pt": "O macarrão de amido, chamado dangmyeon, entra em seguida.",
+      "sub_ar": "تُضاف بعدها شعرية الدانغميون المطاطية.",
+      "sub_fil": "Ang chewy glass noodles na tinatawag na dangmyeon ay isinasama next.",
+      "sub_hi": "चबाने योग्य ग्लास नूडल्स, जिन्हें दांगम्योन कहते हैं, अगले डाले जाते हैं।",
+      "sub_ja": "ダンミョンという弾力のある春雨を入れます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Chewy glass noodles, called dangmyeon, go in next."
+        },
+        {
+          "lang": "ko",
+          "text": "당면"
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 0.0,
+      "dur": 3.5
+    },
+    {
+      "ko": "재료",
+      "roman": "jaeryo",
+      "en": "Dumplings, beef, mushrooms, and greens go in raw.",
+      "sub_en": "Dumplings, beef, mushrooms, and greens go in raw.",
+      "sub_vi": "Bánh hấp, thịt bò, nấm và rau được cho vào khi còn sống.",
+      "sub_id": "Pangsit, daging sapi, jamur, dan sayuran dimasukkan mentah.",
+      "sub_es": "Empanadillas, carne, setas y verduras entran crudas.",
+      "sub_pt": "Pastéis, carne, cogumelos e verduras entram crus.",
+      "sub_ar": "تُوضع الزلابية واللحم والفطر والخضار نيئة.",
+      "sub_fil": "Ang dumplings, beef, kabute, at gulay ay inilalagay nang hilaw.",
+      "sub_hi": "डंपलिंग, बीफ़, मशरूम और सब्ज़ियाँ कच्ची ही डाली जाती हैं।",
+      "sub_ja": "餃子も牛肉もきのこも野菜も、生のまま入れます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Dumplings, beef, mushrooms, and greens go in raw."
+        },
+        {
+          "lang": "ko",
+          "text": "재료"
+        }
+      ],
+      "video": "vid2.mp4",
+      "video_ss": 2.2,
+      "dur": 4.6
+    },
+    {
+      "ko": "해산물",
+      "roman": "haemul",
+      "en": "Seafood jeongol adds crab, abalone, and clams.",
+      "sub_en": "Seafood jeongol adds crab, abalone, and clams.",
+      "sub_vi": "Jeongol hải sản có thêm cua, bào ngư và nghêu.",
+      "sub_id": "Jeongol seafood menambahkan kepiting, abalon, dan kerang.",
+      "sub_es": "El jeongol de mariscos añade cangrejo, abulón y almejas.",
+      "sub_pt": "O jeongol de frutos do mar leva caranguejo, abalone e amêijoas.",
+      "sub_ar": "جونغول المأكولات البحرية يضيف السلطعون والأبلوني والمحار.",
+      "sub_fil": "Ang seafood jeongol ay may alimango, abalone, at mga kabibe.",
+      "sub_hi": "सीफ़ूड जोंगोल में केकड़ा, एबालोन और क्लैम भी डाले जाते हैं।",
+      "sub_ja": "海鮮チョンゴルにはカニ、アワビ、アサリが入ります。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Seafood jeongol adds crab, abalone, and clams."
+        },
+        {
+          "lang": "ko",
+          "text": "해산물"
+        }
+      ],
+      "video": "vid3.mp4",
+      "video_ss": 0.0,
+      "dur": 4.25
+    }
+  ],
+  "cta": {
+    "en": "In Korea — jeongol.",
+    "like": "Beef or seafood? A or B 👇",
+    "sub_en": "So: beef or seafood?",
+    "sub_vi": "Vậy: thịt bò hay hải sản?",
+    "sub_id": "Jadi: daging sapi atau seafood?",
+    "sub_es": "Entonces, ¿carne o mariscos?",
+    "sub_pt": "Então: carne ou frutos do mar?",
+    "sub_ar": "إذن — لحم بقري أم مأكولات بحرية؟",
+    "sub_fil": "Kaya, beef o seafood?",
+    "sub_hi": "तो, बीफ़ या सीफ़ूड?",
+    "sub_ja": "牛肉？海鮮？",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "So, beef or seafood?"
+      }
+    ],
+    "video": "vid3.mp4",
+    "video_ss": 7.5,
+    "dur": 2.5
+  }
+}
