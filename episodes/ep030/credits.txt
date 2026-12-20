@@ -1,0 +1,80 @@
+ep030 — 김치볶음밥 (Kimchi-bokkeumbap, Korean kimchi fried rice) (한국 음식 편, 2026-12-20)
+수집·빌드: 2026-12-20 (Asia/Seoul) · 무료 실사 스톡만 사용 (AI 이미지 0장, Google Flow 미사용)
+대본: 피클 (C형 훅 = 호기심 질문형, 12-09 대표 결정 상시 승인) → 빌드·검수·업로드
+
+## 메뉴 선정 — 기존 편과 겹치지 않는 한국 음식 중 4편 이상 실사 클립이 확인되는 김치볶음밥으로 확정
+- 브리프 예시 **잡채·빙수·길거리 토스트·닭갈비·보쌈/족발·만두**는 ep027~ep029에서 이미 확인한 대로
+  Pexels·Pixabay에 한국 음식으로 확인되는 클립이 없거나(잡채·빙수·토스트·닭갈비·만두·보쌈) 단일 클립뿐이다(족발 34921939 1편).
+- **김치볶음밥(Kimchi-bokkeumbap, Korean kimchi fried rice)**: 기존 편(비빔밥·붕어빵·라면·떡볶이·김밥·호떡·어묵·돌솥비빔밥·파전·치킨·삼겹살·김치찌개·불고기·순두부찌개·전골)과
+  겹치지 않는 한국 음식(ep026 김치찌개는 뚝배기 찌개이고, 김치볶음밥은 밥을 볶는 볶음밥 요리로 구분).
+  - Pexels **IslandHopper X** 4K 가로 원본 3편: `34894500`(매운 볶음밥 팬 조리), `29868249`(가스불 팬 볶음밥), `41412160`(팬에서 노른자 두 개 프라이)
+  - Pixabay **santorihan**(경기도/대한민국, 4K 원본) 1편: `224220` 'Chopping Korean kimchi video'(한국 김치 썰기)
+  - 모두 제목·태그에 Korean/ham 등이 명시된 실사 스톡이며 AI 생성 아님(확인).
+- 후보 — 쓰지 않음: Pixabay `226638`(santorihan, 김치볶음밥 타임랩스) — 4K이나 초근접이라 초점이 무르고 기름져 화질이 떨어져 제외.
+  Pixabay `163381`(livesmart, 매운 볶음밥) — 9:16 크롭 상단에 붉은 간판 글자가 걸리고 조리물이 너무 젖어 보여 제외.
+  Pexels `41618431`(IslandHopper X, 계란 깨기) — 9:16 중앙 크롭에서 흰자·노른자가 좌측에 몰리고 화면 절반이 빈 회색 배경이라 `41412160`으로 대체.
+  Pexels `6289326`(Klaus Nielsen, 세로 프라이팬 계란) — 3.6초 이후 하단에 'PORTABLE GAS COOKER' 라벨이 노출돼 제외.
+  Pexels `31801688` — 브리프 지정 금지. ep026~ep029에서 사용한 클립(30729530·35510473·35196990·11588425·5337020·5337028·5337023·5337013·35636019~21·34657864 등) — 재사용 안 함.
+
+## 구성 (실측 21.10초)
+0.00~2.50   훅      카드 `Why is Korean kimchi fried rice red?` / 음성 같은 문장   vid0 0.0~ (붉은 볶음밥 클로즈업 — 완두콩·햄·김가루)
+2.50~6.70   1장면   카드 `김치볶음밥 / kimchi-bokkeumbap / Kimchi-bokkeumbap is Korean kimchi fried rice.`
+                    음성 (영) 같은 문장 + (한) `김치볶음밥`                            vid0 6.6~ (팬 위 볶음밥을 뒤집는 장면)
+6.70~10.30  2장면   카드 `묵은지 / mugeunji / It starts with sour, fermented kimchi.`
+                    음성 (영) + (한) `묵은지`                                        vid1 0.3~ (도마 위 김치를 칼로 써는 손 — 흰 장갑)
+10.30~14.30 3장면   카드 `볶음 / bokkeum / Fry the kimchi first, then add cold rice.`
+                    음성 (영) + (한) `볶음`                                          vid2 5.7~ (파란 가스불 위 팬에서 볶음밥을 뒤집는 장면)
+14.30~18.60 4장면   카드 `계란 / gyeran / A fried egg goes on top, then mix it all in.`
+                    음성 (영) + (한) `계란`                                          vid3 0.5~ (검은 팬에서 노른자 두 개가 부글부글 익는 프라이)
+18.60~21.10 엔딩    카드 `In Korea — kimchi-bokkeumbap.` / `Fried egg or no egg? A or B 👇`
+                    음성 `So, fried egg or no egg?`                                  vid0 0.0~ (훅과 같은 클립 → 루프)
+
+## vid0 — 붉은 볶음밥 팬 조리 (Pexels, 3840x2160 가로 원본 → 9:16 중앙 크롭)
+  출처: Pexels / IslandHopper X (ID 34894500) — 'Delicious Spicy Fried Rice Cooking in Pan'
+  원본 페이지: https://www.pexels.com/video/delicious-spicy-fried-rice-cooking-in-pan-34894500/
+  파일 스펙(ffprobe): 3840x2160 · 20.00초 · 24fps · 78MB → scale 증가 + crop 1080x1920 + fps30
+  사용: 0.0~2.5(훅), 6.6~10.8(1장면), 0.0~2.5(엔딩=루프)
+  프레임 확인(0.25~19.75초 타임라인): 검은 팬에 붉은 볶음밥(완두콩·햄 입자·김가루)이 가득 차고, 팬을 흔들 때마다 볶음밥이 부서지며 움직인다.
+    사람 얼굴 0 · 상호·가격표 0 · 워터마크 0. (6.6~10.8초 사이 주걱이 흐르는 구간은 짧게 지나간다.)
+  라이선스: Pexels License — 상업적 사용·편집 무료, 출처 표기 의무 없음
+
+## vid1 — 도마 위 한국 김치 썰기 (Pixabay, 3840x2160 가로 원본 → 9:16 중앙 크롭)
+  출처: Pixabay / santorihan (ID 224220) — 'Chopping Korean kimchi video' (태그 Kimchi·Napa Cabbage·Korean Cuisine)
+  원본 페이지: https://pixabay.com/videos/kimchi-napa-cabbage-korean-cuisine-224220/
+  원본 파일: https://cdn.pixabay.com/video/2024/08/01/224220_large.mp4
+  파일 스펙(ffprobe): 3840x2160 · 11.83초 · 30fps · 26.6MB → scale 증가 + crop 1080x1920 + fps30
+  사용: 0.3~3.9(2장면)
+  프레임 확인(0.7/2.2/3.7초): 나무 도마에 붉은 양념이 밴 김치가 놓여 있고, 흰 장갑 낀 손이 식칼로 김치를 썬다.
+    사람 얼굴 0(손만) · 글자·브랜드 0 · 워터마크 0.
+  라이선스: Pixabay Content License — 무료 사용·출처 표기 의무 없음
+
+## vid2 — 가스불 위 팬 볶음밥 (Pexels, 3840x2160 가로 원본 → 9:16 중앙 크롭)
+  출처: Pexels / IslandHopper X (ID 29868249) — 'Stir-Frying Rice on a Gas Stove'
+  원본 페이지: https://www.pexels.com/video/stir-frying-rice-on-a-gas-stove-29868249/
+  파일 스펙(ffprobe): 3840x2160 · 10.01초 · 23.98fps · 41MB → scale 증가 + crop 1080x1920 + fps30
+  사용: 5.7~9.7(3장면)
+  프레임 확인(5.7~9.7초): 파란 가스불 위 검은 팬에서 붉은 볶음밥(파·채소)을 뒤집개로 뒤섞는다. 뒤로 나무 주방 캐비닛.
+    사람 얼굴 0(뒤집개만) · 글자·브랜드 0 · 워터마크 0.
+  라이선스: Pexels License
+
+## vid3 — 팬 위 노른자 두 개 프라이 (Pexels, 3840x2160 가로 원본 → 9:16 크롭 x=1120)
+  출처: Pexels / IslandHopper X (ID 41412160) — 'Close-up of Two Eggs Frying in Pan'
+  원본 페이지: https://www.pexels.com/video/close-up-of-two-eggs-frying-in-pan-41412160/
+  파일 스펙(ffprobe): 3840x2160 · 10.01초 · 23.98fps · 20.7MB → crop=1215:2160:1120:0 (계란 두 개가 가운데 오게 왼쪽으로 192px 치우침) → scale 1080x1920 + fps30
+  사용: 0.5~4.8(4장면)
+  프레임 확인(0.5~4.8초): 검은 프라이팬 위에서 노른자 두 개가 든 프라이가 부글부글 익는다. 노른자가 화면 중앙에 나란히 온다.
+    사람 얼굴 0 · 글자·브랜드 0 · 워터마크 0 · 상단 회색 배경만 일부 보임.
+  라이선스: Pexels License
+
+## 음성
+- Google AI Studio `gemini-3.8-flash-tts` `Charon` · `voice_tempo` 1.21
+  - v0~v4(5줄) `gemini-3.8-flash-tts` 생성 · v5(CTA 1줄)는 당일 무료 한도(429 RPD)로 `gemini-2.5-flash-preview-tts` `Charon`로 생성(대본 규칙의 2차 모델)
+- 사전 생성본 `episodes/ep030/voice/v0~v5.wav` (6줄 정상 생성, 2026-12-20 22:16~22:19 KST)
+- 최종: **-13.8 LUFS**(loudnorm 측정 input_i -13.79, 2패스 loudnorm I=-14, TP=-2.5, LRA=7) · 피크 **-2.4 dBFS** · 0 dB 샘플 0 · AAC 192k · 루프형 엔딩
+
+## 발행 (2026-12-20 22:36 KST경)
+- 공개 URL: https://youtube.com/shorts/fo_sSDOjprM (동영상 ID `fo_sSDOjprM`)
+- 공개 · 아동용 아님 · 유료 프로모션 아니요 · AI 사용 아니요(OFF) · 동영상 언어 영어
+- 8개 언어 자막 게시(en·vi·es·ar·id·pt·fil·hi) + 9개 언어 제목·설명 게시(ja는 자막 없이 제목·설명만)
+- 첫 댓글 `Fried egg or no egg? A or B 👇` @ChopstickClub — 링크·해시태그 없음, **상단 고정 완료**(22:48 KST)
+- 증빙: ep030/screenshots/02_details_public_audience.png · 03_ai_promo_off_advanced_settings.png · 04_translations_8langs.png · 05_public_shorts_playing.png · 06_pinned_comment.png · 07_qa_frame_sheet.jpg

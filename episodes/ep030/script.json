@@ -1,0 +1,168 @@
+{
+  "id": "ep030",
+  "status": "BUILD 2026-12-20 — 김치볶음밥 (Kimchi-bokkeumbap, Korean kimchi fried rice) / 대본·스톡·빌드·업로드 = 피클 (C형 훅, 12-09 대표 결정 상시 승인)",
+  "title_en": "Why is Korean kimchi fried rice red? 🍳 #shorts",
+  "description_en": "In Korea, kimchi-bokkeumbap is fried rice made with kimchi. Sour, well-fermented kimchi is chopped and stir-fried first, then cold rice is mixed in until every grain turns red. It's often topped with a fried egg and mixed together before eating. Fried egg or no egg? A or B 👇\n\nStock footage: Pexels, Pixabay (free license)\n\n#koreanfood #kimchifriedrice #kimchi #korea #shorts",
+  "hashtags": [
+    "#koreanfood",
+    "#kimchifriedrice",
+    "#kimchi",
+    "#korea",
+    "#shorts"
+  ],
+  "hook_en": "Why is Korean kimchi fried rice red?",
+  "hook_sub_en": "Why is Korean kimchi fried rice red?",
+  "badge": "IN KOREA",
+  "hook_vi": "Vì sao cơm rang kimchi Hàn Quốc lại có màu đỏ?",
+  "hook_id": "Kenapa nasi goreng kimchi Korea berwarna merah?",
+  "hook_es": "¿Por qué el arroz frito con kimchi coreano es rojo?",
+  "hook_pt": "Por que o arroz frito com kimchi coreano é vermelho?",
+  "hook_ar": "لماذا يبدو الأرز المقلي بالكيمتشي الكوري أحمر؟",
+  "hook_fil": "Bakit pula ang Korean kimchi fried rice?",
+  "hook_hi": "कोरियाई किम्ची फ्राइड राइस लाल क्यों होता है?",
+  "hook_ja": "韓国のキムチチャーハンはなぜ赤いの？",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "Why is Korean kimchi fried rice red?"
+    }
+  ],
+  "hook_bg": "bapsang",
+  "hook_video": "vid0.mp4",
+  "hook_video_ss": 0.0,
+  "hook_dur": 2.5,
+  "particles": "none",
+  "voice_tempo": 1.21,
+  "scenes": [
+    {
+      "ko": "김치볶음밥",
+      "roman": "kimchi-bokkeumbap",
+      "en": "Kimchi-bokkeumbap is Korean kimchi fried rice.",
+      "sub_en": "Kimchi-bokkeumbap is Korean kimchi fried rice.",
+      "sub_vi": "Kimchi-bokkeumbap là cơm rang kimchi của Hàn Quốc.",
+      "sub_id": "Kimchi-bokkeumbap adalah nasi goreng kimchi Korea.",
+      "sub_es": "El kimchi-bokkeumbap es el arroz frito con kimchi coreano.",
+      "sub_pt": "O kimchi-bokkeumbap é o arroz frito com kimchi coreano.",
+      "sub_ar": "الكيمتشي-بوكومباب هو الأرز المقلي بالكيمتشي الكوري.",
+      "sub_fil": "Ang kimchi-bokkeumbap ay Korean kimchi fried rice.",
+      "sub_hi": "किम्ची-बोक्केउमबाप कोरियाई किम्ची फ्राइड राइस है।",
+      "sub_ja": "キムチボクムバプは韓国のキムチチャーハンです。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Kimchi-bokkeumbap is Korean kimchi fried rice."
+        },
+        {
+          "lang": "ko",
+          "text": "김치볶음밥"
+        }
+      ],
+      "video": "vid0.mp4",
+      "video_ss": 6.6,
+      "dur": 4.2
+    },
+    {
+      "ko": "묵은지",
+      "roman": "mugeunji",
+      "en": "It starts with sour, fermented kimchi.",
+      "sub_en": "It starts with sour, fermented kimchi.",
+      "sub_vi": "Món này bắt đầu từ kimchi chua đã lên men.",
+      "sub_id": "Dimulai dari kimchi asam yang sudah difermentasi.",
+      "sub_es": "Empieza con kimchi ácido y fermentado.",
+      "sub_pt": "Começa com kimchi ácido e fermentado.",
+      "sub_ar": "يبدأ بكيمتشي حامض ومخمّر.",
+      "sub_fil": "Nagsisimula ito sa maasim at fermentadong kimchi.",
+      "sub_hi": "शुरुआत होती है खट्टे, फ़र्मेंटेड किम्ची से।",
+      "sub_ja": "酸っぱく熟成したキムチから作ります。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "It starts with sour, fermented kimchi."
+        },
+        {
+          "lang": "ko",
+          "text": "묵은지"
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 0.3,
+      "dur": 3.6
+    },
+    {
+      "ko": "볶음",
+      "roman": "bokkeum",
+      "en": "Fry the kimchi first, then add cold rice.",
+      "sub_en": "Fry the kimchi first, then add cold rice.",
+      "sub_vi": "Xào kimchi trước, rồi cho cơm nguội vào.",
+      "sub_id": "Tumis kimchi dulu, lalu masukkan nasi dingin.",
+      "sub_es": "Primero se fríe el kimchi, luego se añade arroz frío.",
+      "sub_pt": "Frite o kimchi primeiro, depois junte o arroz frio.",
+      "sub_ar": "يُقلى الكيمتشي أولاً، ثم يُضاف الأرز البارد.",
+      "sub_fil": "Igisa muna ang kimchi, tapos idagdag ang malamig na kanin.",
+      "sub_hi": "पहले किम्ची भूनें, फिर ठंडा चावल डालें।",
+      "sub_ja": "キムチを先に炒めてから、冷たいご飯を入れます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Fry the kimchi first, then add cold rice."
+        },
+        {
+          "lang": "ko",
+          "text": "볶음"
+        }
+      ],
+      "video": "vid2.mp4",
+      "video_ss": 5.7,
+      "dur": 4.0
+    },
+    {
+      "ko": "계란",
+      "roman": "gyeran",
+      "en": "A fried egg goes on top, then mix it all in.",
+      "sub_en": "A fried egg goes on top, then mix it all in.",
+      "sub_vi": "Đặt trứng chiên lên trên rồi trộn đều.",
+      "sub_id": "Letakkan telur goreng di atasnya, lalu aduk rata.",
+      "sub_es": "Se pone un huevo frito encima y se mezcla todo.",
+      "sub_pt": "Um ovo frito vai por cima, e depois é só misturar tudo.",
+      "sub_ar": "تُوضع بيضة مقلية في الأعلى ثم يُخلط كل شيء.",
+      "sub_fil": "Nilalagyan ng pritong itlog sa ibabaw, tapos haluin lahat.",
+      "sub_hi": "ऊपर एक तला अंडा डालें, फिर सब मिला लें।",
+      "sub_ja": "目玉焼きをのせて、全体を混ぜていただきます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "A fried egg goes on top, then mix it all in."
+        },
+        {
+          "lang": "ko",
+          "text": "계란"
+        }
+      ],
+      "video": "vid3.mp4",
+      "video_ss": 0.5,
+      "dur": 4.3
+    }
+  ],
+  "cta": {
+    "en": "In Korea — kimchi-bokkeumbap.",
+    "like": "Fried egg or no egg? A or B 👇",
+    "sub_en": "So: fried egg or no egg?",
+    "sub_vi": "Vậy: có trứng chiên hay không?",
+    "sub_id": "Jadi: pakai telur goreng atau tidak?",
+    "sub_es": "Entonces: ¿con huevo frito o sin huevo?",
+    "sub_pt": "Então: com ovo frito ou sem ovo?",
+    "sub_ar": "إذن — ببيضة مقلية أم بدونها؟",
+    "sub_fil": "Kaya: may pritong itlog o wala?",
+    "sub_hi": "तो, तला अंडा या नहीं?",
+    "sub_ja": "目玉焼き、あり？なし？",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "So, fried egg or no egg?"
+      }
+    ],
+    "video": "vid0.mp4",
+    "video_ss": 0.0,
+    "dur": 2.5
+  }
+}
