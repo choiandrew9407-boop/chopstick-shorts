@@ -1,0 +1,87 @@
+ep031 — 계란찜 (Gyeranjjim, Korean steamed egg) (한국 음식 편, 2026-12-21)
+수집·빌드: 2026-12-21 (Asia/Seoul) · 무료 실사 스톡만 사용 (AI 이미지 0장, Google Flow 미사용)
+대본: 피클 (C형 훅 = 호기심 질문형, 12-09 대표 결정 상시 승인) → 빌드·검수·업로드
+
+## 메뉴 선정 — 브리프 예시(냉면·잡채·계란찜·삼계탕) 중 4K 실사 클립이 확인되는 계란찜으로 확정
+- **냉면(Naengmyeon)**: Pexels `naengmyeon`·`korean cold noodles` 검색 — 일반 국수·라멘 클립뿐, 냉면 클립 0건. Pixabay `naengmyeon` 0건. → 제외.
+- **잡채(Japchae)**: ep028·ep030에서 확인한 대로 Pexels `japchae`·Pixabay `japchae`에 한국 잡채 클립 0건. → 제외.
+- **삼계탕(Samgyetang)**: ep029에서 확인한 대로 Pexels·Pixabay에 한국 삼계탕 클립 0건. Pexels `ginseng chicken soup`도 일반 닭 수프뿐. → 제외.
+- **계란찜(Gyeranjjim) 확정**: Pexels `steamed egg`·`korean steamed egg`·`stone pot egg`·`ttukbaegi` 검색에서
+  **한국 뚝배기 계란찜 실사 클립**(37391013, Mallesh Baithi, 1080×1920 세로 18.3초, 'Close-up of Korean steamed egg in a hot stone pot')이 확인되고,
+  같은 날 찾은 **Annushka Ahuja의 한국 가정식 계란 조리 시리즈**(2160×3840 세로 4K, 2021-05-25 촬영분)에서
+  대파 썰기(8051338)·계란에 간장·대파 넣기(8051443)·계란 풀기(8051441) 클립 3편이 확인되어 4편 세트로 확정.
+  기존 편(반찬 리필·붕어빵·라면·떡볶이·김밥·호떡·어묵·돌솥비빔밥·파전·치킨·삼겹살·김치찌개·불고기·순두부찌개·전골·김치볶음밥)과 겹치지 않는다.
+- 후보 — 쓰지 않음: Pixabay `tteokguk` 390122(2026-12-02 게시)는 페이지에 **"AI generated"** 로 표시돼 제외(AI 이미지 0장 규칙).
+  Pexels `a person rolling an omelette in a frying pan` 6288308(Klaus Nielsen, 1920×1080 가로, 5초)은 가로·타 음식 재료(토마토·라디시)라 제외.
+  Pexels `hand breaking egg into small pot` 6288814(Klaus Nielsen)는 머그컵에 계란을 깨는 장면이라 계란찜과 무관해 제외.
+  Pexels 31801688 — 브리프 지정 금지. 이전 편 사용 클립(30729530·35510473·5337020·5337028·5337023·5337013·35636019~21·34657864·34894500·29868249·41412160·224220 등) — 재사용 안 함.
+
+## 구성 (실측 21.70초)
+0.00~2.66   훅      카드 `Why does Korean steamed egg rise like a volcano?` / 음성 같은 문장   vid0 0.0~ (뚝배기 계란찜 클로즈업)
+2.66~7.46   1장면   카드 `계란찜 / gyeranjjim / Gyeranjjim is Korean steamed egg, served in a hot stone pot.`
+                    음성 (영) 같은 문장 + (한) `계란찜`                                       vid0 4.2~ (뚝배기 계란찜)
+7.46~10.95  2장면   카드 `대파 / daepa / Green onions are chopped and mixed into the eggs.`
+                    음성 (영) + (한) `대파`                                                   vid3 0.4~ (도마 위 대파 썰기)
+10.95~14.94 3장면   카드 `간장 / ganjang / Eggs, green onions, and soy sauce go into the bowl.`
+                    음성 (영) + (한) `간장`                                                   vid1 0.3~ (그릇에 든 계란에 간장 붓기·대파 올리기)
+14.94~19.99 4장면   카드 `부풀다 / bupulda / Whisk it well, then steam until it puffs up like a cloud.`
+                    음성 (영) + (한) `부풀다`                                                 vid2 0.3~ (그릇에 든 계란·대파 풀기)
+19.99~21.70 엔딩    카드 `In Korea — gyeranjjim.` / `With rice or alone? A or B 👇`
+                    음성 `So: with rice, or alone?`                                          vid0 0.0~ (훅과 같은 클립 → 루프)
+
+## vid0 — 뚝배기 계란찜 (Pexels, 1080x1920 세로 원본 그대로 → 1080x1920 30fps)
+  출처: Pexels / Mallesh Baithi (ID 37391013) — 'Delicious Korean Steamed Egg Dish in Stone Pot'
+  원본 페이지: https://www.pexels.com/video/delicious-korean-steamed-egg-dish-in-stone-pot-37391013/
+  파일 스펙(ffprobe): 1080x1920 · 18.30초 · 30fps · 12.5MB → scale/crop 없음 + fps30
+  사용: 0.0~2.66(훅), 4.2~9.0(1장면), 0.0~1.7(엔딩=루프)
+  프레임 확인(1초 간격 18프레임): 검은 뚝배기에 노란 계란찜이 부풀어 오르고 대파·고춧가루가 뿌려져 있으며,
+    받침 접시·나무 테이블·뒤편 반찬 그릇이 보이는 한국 식당 상차림. 김(수증기)이 지속적으로 오른다.
+    사람 얼굴 0 · 상호·가격표·글자 0 · 워터마크 0.
+  라이선스: Pexels License — 상업적 사용·편집 무료, 출처 표기 의무 없음
+
+## vid1 — 그릇에 계란·간장·대파 (Pexels, 2160x3840 세로 원본 → 1080x1920 + fps30)
+  출처: Pexels / Annushka Ahuja (ID 8051443) — 'Video of Hand Mixing Eggs With Condiments and Onion Leaves'
+  원본 페이지: https://www.pexels.com/video/video-of-hand-mixing-eggs-with-condiments-and-onion-leaves-8051443/
+  파일 스펙(ffprobe): 2160x3840 · 10.01초 · 23.98fps · 25.8MB → scale 1080x1920(세로 원본 비율 그대로) + fps30
+  사용: 0.3~4.3(3장면)
+  프레임 확인(0.5초 간격 20프레임): 흰 그릇에 노른자 여러 개가 담기고 검은 병에서 간장을 붓고(0~1.5초),
+    이후 손이 그릇 위로 대파를 올린다. 나무 테이블 위 계란 판이 배경.
+    사람 얼굴 0(손만) · 글자·브랜드 0 · 워터마크 0.
+  라이선스: Pexels License
+
+## vid2 — 계란·대파 풀기 (Pexels, 1440x2560 세로 원본 → 1080x1920 + fps30)
+  출처: Pexels / Annushka Ahuja (ID 8051441) — 'Video of Mixing Raw Egg on a Bowl'
+  원본 페이지: https://www.pexels.com/video/video-of-mixing-raw-egg-on-a-bowl-8051441/
+  파일 스펙(ffprobe): 1440x2560 · 10.01초 · 23.98fps · 11.7MB → scale 1080x1920 + fps30
+  사용: 0.3~5.2(4장면)
+  프레임 확인(1초 간격 10프레임): 흰 그릇 안 노란 계란물에 썬 대파가 섞여 있고, 한 손이 포크로 계속 젓는다.
+    배경 계란 판·나무 테이블. 사람 얼굴 0(손만) · 글자·브랜드 0 · 워터마크 0.
+  라이선스: Pexels License
+
+## vid3 — 도마 위 대파 썰기 (Pexels, 2160x3840 세로 원본 → 1080x1920 + fps30)
+  출처: Pexels / Annushka Ahuja (ID 8051338) — 'Chopping Green Onions'
+  원본 페이지: https://www.pexels.com/video/chopping-green-onions-8051338/
+  파일 스펙(ffprobe): 2160x3840 · 10.01초 · 23.98fps · 25.8MB → scale 1080x1920 + fps30
+  사용: 0.4~4.1(2장면)
+  프레임 확인(1초 간격 10프레임): 나무 도마 위 대파를 검은 칼로 송송 썬다. 뒤로 흰 그릇(밥)·올리브 오일 병·버섯 유리병.
+    사람 얼굴 0(손·칼만) · 글자·브랜드 0(병 라벨은 흐르는 구간에서 판독 불가) · 워터마크 0.
+  라이선스: Pexels License
+
+## 음성
+- Google AI Studio `gemini-3.8-flash-tts` `Charon` — 6줄 모두 당일 한도 내 생성(v0~v5)
+- 사전 생성본 `episodes/ep031/voice/v0~v5.wav` (2026-12-21 22:13~22:15 KST)
+- `voice_tempo` 1.25 (v0 2.46s · v1 4.50s · v2 3.19s · v3 3.69s · v4 4.75s · v5 1.36s, tempo 후 실측)
+- 최종: **-14.13 LUFS**(loudnorm 측정 input_i -14.13, 2패스 loudnorm I=-14, TP=-2.5, LRA=7) · 피크 **-2.37 dBFS**(0 dB 샘플 0) · AAC 192k · 루프형 엔딩
+
+## QA (프레임 육안 검수, 2026-12-21)
+- `qa/frame_sheet.jpg` — 0.5초 간격 21프레임(0.5~20.5s) 시간표시 시트. 전 구간 `IN KOREA` 배지(y=330) 정상, 카드 잘림·겹침 없음.
+- `qa/q01~q21.jpg` — 0~20초 1초 간격 원본 프레임, `qa/full_0.0/6.0/12.0/21.0.jpg` — 대표 4프레임.
+- 사람 얼굴 0 · 상호·가격표·브랜드 글자 0 · 워터마크 0(전 소스 클립 프레임 확인). AI 생성 이미지 0장.
+- 훅(0.0s) → 엔딩(20.5s) 같은 클립(vid0 0.0~)으로 이어져 자연스럽게 루프.
+
+## 발행 (2026-12-21 22:21 KST경)
+- 공개 URL: https://youtube.com/shorts/j1UwdfnsjDc (동영상 ID `j1UwdfnsjDc`)
+- 공개 · 아동용 아님 · 유료 프로모션 아니요 · AI 사용 아니요(OFF) · 동영상 언어 영어
+- 8개 언어 자막 게시(en·vi·id·es·pt·ar·fil·hi) + 9개 언어 제목·설명 게시(ja는 자막 없이 제목·설명만)
+- 첫 댓글 `With rice or alone? A or B 👇` @ChopstickClub — 링크·해시태그 없음, **상단 고정 완료**(22:34 KST)
+- 증빙: ep031/screenshots/02_details_public_audience.png · 03_ai_promo_off_advanced_settings.png · 04_translations_8langs.png · 05_public_shorts_playing.png · 06_pinned_comment.png · 07_qa_frame_sheet.jpg

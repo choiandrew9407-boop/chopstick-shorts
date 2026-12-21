@@ -1,0 +1,168 @@
+{
+  "id": "ep031",
+  "status": "BUILD 2026-12-21 — 계란찜 (Gyeranjjim, Korean steamed egg) / 대본·스톡·빌드·업로드 = 피클 (C형 훅, 12-09 대표 결정 상시 승인)",
+  "title_en": "Why does Korean steamed egg rise like a volcano? 🥚 #shorts",
+  "description_en": "In Korea, gyeranjjim is steamed egg served bubbling in a hot stone pot. Eggs, chopped green onions, and a splash of soy sauce go into a bowl, then the mix is steamed until it puffs up like a cloud. It's eaten straight from the pot, usually with rice. With rice or alone? A or B 👇\n\nStock footage: Pexels (free license)\n\n#koreanfood #gyeranjjim #steamedegg #korea #shorts",
+  "hashtags": [
+    "#koreanfood",
+    "#gyeranjjim",
+    "#steamedegg",
+    "#korea",
+    "#shorts"
+  ],
+  "hook_en": "Why does Korean steamed egg rise like a volcano?",
+  "hook_sub_en": "Why does Korean steamed egg rise like a volcano?",
+  "badge": "IN KOREA",
+  "hook_vi": "Vì sao trứng hấp Hàn Quốc lại phồng lên như núi lửa?",
+  "hook_id": "Kenapa telur kukus Korea mengembang seperti gunung berapi?",
+  "hook_es": "¿Por qué el huevo al vapor coreano se infla como un volcán?",
+  "hook_pt": "Por que o ovo no vapor coreano infla como um vulcão?",
+  "hook_ar": "لماذا ينتفخ البيض المطبوخ على البخار الكوري مثل البركان؟",
+  "hook_fil": "Bakit lumolobo na parang bulkan ang Korean steamed egg?",
+  "hook_hi": "कोरियाई भाप में पका अंडा ज्वालामुखी की तरह क्यों फूलता है?",
+  "hook_ja": "韓国のケランチムはなぜ火山みたいに膨らむの？",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "Why does Korean steamed egg rise like a volcano?"
+    }
+  ],
+  "hook_bg": "bapsang",
+  "hook_video": "vid0.mp4",
+  "hook_video_ss": 0.0,
+  "hook_dur": 2.6,
+  "particles": "none",
+  "voice_tempo": 1.25,
+  "scenes": [
+    {
+      "ko": "계란찜",
+      "roman": "gyeranjjim",
+      "en": "Gyeranjjim is Korean steamed egg, served in a hot stone pot.",
+      "sub_en": "Gyeranjjim is Korean steamed egg, served in a hot stone pot.",
+      "sub_vi": "Gyeranjjim là trứng hấp kiểu Hàn Quốc, được phục vụ trong nồi đá nóng.",
+      "sub_id": "Gyeranjjim adalah telur kukus Korea yang disajikan dalam panci batu panas.",
+      "sub_es": "El gyeranjjim es huevo al vapor coreano, servido en una olla de piedra caliente.",
+      "sub_pt": "O gyeranjjim é ovo no vapor coreano, servido em uma panela de pedra quente.",
+      "sub_ar": "الغيرانجيم هو بيض مطبوخ على البخار كوري، يُقدَّم في قدر حجري ساخن.",
+      "sub_fil": "Ang gyeranjjim ay Korean steamed egg na inihahain sa mainit na palayok na bato.",
+      "sub_hi": "ग्येरानजिम कोरियाई स्टीम्ड एग है, जिसे गरम पत्थर के बर्तन में परोसा जाता है।",
+      "sub_ja": "ケランチムは韓国の蒸し卵で、熱い石鍋に入れて出されます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Gyeranjjim is Korean steamed egg, served in a hot stone pot."
+        },
+        {
+          "lang": "ko",
+          "text": "계란찜"
+        }
+      ],
+      "video": "vid0.mp4",
+      "video_ss": 4.2,
+      "dur": 4.6
+    },
+    {
+      "ko": "대파",
+      "roman": "daepa",
+      "en": "Green onions are chopped and mixed into the eggs.",
+      "sub_en": "Green onions are chopped and mixed into the eggs.",
+      "sub_vi": "Hành lá được thái nhỏ rồi trộn vào trứng.",
+      "sub_id": "Daun bawang dicincang lalu dicampur ke dalam telur.",
+      "sub_es": "Se pica cebolleta y se mezcla con los huevos.",
+      "sub_pt": "A cebolinha é picada e misturada aos ovos.",
+      "sub_ar": "يُفرم البصل الأخضر ويُخلط مع البيض.",
+      "sub_fil": "Hinihiwa ang dahon ng sibuyas at ihinahalo sa mga itlog.",
+      "sub_hi": "हरा प्याज़ बारीक काटकर अंडों में मिलाया जाता है।",
+      "sub_ja": "ねぎを刻んで卵に混ぜます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Green onions are chopped and mixed into the eggs."
+        },
+        {
+          "lang": "ko",
+          "text": "대파"
+        }
+      ],
+      "video": "vid3.mp4",
+      "video_ss": 0.4,
+      "dur": 3.4
+    },
+    {
+      "ko": "간장",
+      "roman": "ganjang",
+      "en": "Eggs, green onions, and soy sauce go into the bowl.",
+      "sub_en": "Eggs, green onions, and soy sauce go into the bowl.",
+      "sub_vi": "Trứng, hành lá và nước tương được cho vào tô.",
+      "sub_id": "Telur, daun bawang, dan kecap asin dimasukkan ke mangkuk.",
+      "sub_es": "Los huevos, la cebolleta y la salsa de soja van al cuenco.",
+      "sub_pt": "Ovos, cebolinha e molho de soja vão para a tigela.",
+      "sub_ar": "البيض والبصل الأخضر وصوص الصويا تُوضع في الوعاء.",
+      "sub_fil": "Mga itlog, dahon ng sibuyas, at toyo ay inilalagay sa mangkok.",
+      "sub_hi": "अंडे, हरा प्याज़ और सोया सॉस कटोरे में डाले जाते हैं।",
+      "sub_ja": "卵とねぎ、少しの醤油をボウルに入れます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Eggs, green onions, and soy sauce go into the bowl."
+        },
+        {
+          "lang": "ko",
+          "text": "간장"
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 0.3,
+      "dur": 3.9
+    },
+    {
+      "ko": "부풀다",
+      "roman": "bupulda",
+      "en": "Whisk it well, then steam until it puffs up like a cloud.",
+      "sub_en": "Whisk it well, then steam until it puffs up like a cloud.",
+      "sub_vi": "Đánh đều rồi hấp cho đến khi trứng phồng lên như một đám mây.",
+      "sub_id": "Kocok rata, lalu kukus sampai mengembang seperti awan.",
+      "sub_es": "Se bate bien y se cocina al vapor hasta que se infla como una nube.",
+      "sub_pt": "Bata bem e cozinhe no vapor até inflar como uma nuvem.",
+      "sub_ar": "يُخفق جيداً ثم يُطهى على البخار حتى ينتفخ مثل السحابة.",
+      "sub_fil": "Batiin itong mabuti, tapos singawan hanggang lumobo na parang ulap.",
+      "sub_hi": "अच्छी तरह फेंटें, फिर बादल की तरह फूलने तक भाप में पकाएँ।",
+      "sub_ja": "よく混ぜて、雲のように膨らむまで蒸します。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Whisk it well, then steam until it puffs up like a cloud."
+        },
+        {
+          "lang": "ko",
+          "text": "부풀다"
+        }
+      ],
+      "video": "vid2.mp4",
+      "video_ss": 0.3,
+      "dur": 4.9
+    }
+  ],
+  "cta": {
+    "en": "In Korea — gyeranjjim.",
+    "like": "With rice or alone? A or B 👇",
+    "sub_en": "So: with rice, or alone?",
+    "sub_vi": "Vậy: ăn với cơm hay ăn không?",
+    "sub_id": "Jadi: pakai nasi atau tanpa nasi?",
+    "sub_es": "Entonces: ¿con arroz o solo?",
+    "sub_pt": "Então: com arroz ou sem?",
+    "sub_ar": "إذن — مع الأرز أم بدونه؟",
+    "sub_fil": "Kaya: kasama ng kanin o wala?",
+    "sub_hi": "तो, चावल के साथ या अकेले?",
+    "sub_ja": "ご飯と一緒？それともそのまま？",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "So: with rice, or alone?"
+      }
+    ],
+    "video": "vid0.mp4",
+    "video_ss": 0.0,
+    "dur": 1.7
+  }
+}
