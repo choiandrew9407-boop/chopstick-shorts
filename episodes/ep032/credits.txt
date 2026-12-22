@@ -1,0 +1,78 @@
+ep032 — 미역국 (Miyeok-guk, Korean seaweed soup) (한국 음식 편, 2026-12-22)
+수집·빌드: 2026-12-22 (Asia/Seoul) · 무료 실사 스톡만 사용 (AI 이미지 0장, Google Flow 미사용)
+대본: 피클 (C형 훅 = 호기심 질문형, 12-09 대표 결정 상시 승인) → 빌드·검수·업로드
+
+## 메뉴 선정 — 브리프 추천 후보(잡채·냉면·감자전·닭갈비) 확인 후 4K 실사 세트가 있는 미역국으로 확정
+- **잡채(Japchae)**: Pexels `japchae`·Pixabay `japchae` 검색 — 한국 잡채 클립 0건(일반 볶음국수·파스타뿐). → 제외.
+- **냉면(Naengmyeon)**: Pexels `naengmyeon` — 일반 국수·라멘·수프 클립뿐, Pixabay도 0건. → 제외.
+- **감자전(Gamjajeon)**: Pexels `gamjajeon` — 한국 감자전 클립 0건, Pixabay `gamjajeon` 0건. → 제외.
+- **닭갈비(Dakgalbi)**: Pexels `dakgalbi` — 일반 닭 볶음·스튜 클립뿐(한국 확인 불가), Pixabay `dakgalbi` 1건(`133987`, ginlimone, 4K 6초)뿐이라 4장면 구성 불가. → 제외.
+- **미역국(Miyeok-guk) 확정**: Pixabay에서 한국 제작자(대한민국 업로더)의 **미역국 실사 4K 클립 2편**이 확인됨.
+  - `142754` KIMDAEJEUNG(대한민국) — 'Korean seaweed soup boiling in a pot' (3840×2160, 21.77초, 30fps, 2022-12-14 게시)
+  - `267249` Jangmose(울산/대한민국) — 'Korean seaweed soup in a stone pot' (3840×2160, 18.73초, 30fps, 2025-03-25 게시)
+  두 원본을 9:16 크롭·줌(1.45배/1.40배)으로 나눠 4컷(vid0~vid3)을 구성, 20~22초 루프형 엔딩에 맞췄다.
+  기존 편(반찬 리필·붕어빵·라면·떡볶이·김밥·호떡·어묵·돌솥비빔밥·파전·치킨·삼겹살·김치찌개·불고기·순두부찌개·전골·김치볶음밥·계란찜)과 겹치지 않는다.
+  소재 취지: 한국에서는 생일에 미역국을 먹으며(생일국), 출산한 산모도 미역국을 먹는다 — 외국인에게 낯선 문화적 질문형 훅.
+- 후보 — 쓰지 않음: Pixabay `95440`(kibums5976, 'Korean soup bubbling in a stone pot', 1920×1080 HD)은 군만두·김치·파가 들어간 매운 찌개류라 미역국이 아니어서 제외.
+  Pexels·Pixabay의 `tteokguk` 390122는 "AI generated" 표시로 제외. 나머지 한국 음식 클립(빙수·족발 34921939·ppokki 등)은 클립 1편뿐이거나 기존 편에서 사용.
+  Pexels 31801688 — 브리프 지정 금지. 이전 편 사용 클립 — 재사용 안 함.
+
+## 구성 (실측 21.33초)
+0.000~2.824  훅      카드 `Why do Koreans eat seaweed soup on their birthday?` / 음성 같은 문장   vid0 0.0~ (뚝배기 미역국, 반찬 곁들인 식탁)
+2.824~7.828  1장면   카드 `미역국 / miyeok-guk / Miyeok-guk is Korean seaweed soup, served bubbling hot.`
+                     음성 (영) 같은 문장 + (한) `미역국`                                     vid1 0.0~ (냄비에 끓는 미역국)
+7.828~11.572 2장면   카드 `미역 / miyeok / Dried seaweed is soaked until it turns soft.`
+                     음성 (영) 같은 문장 + (한) `미역`                                         vid2 3.0~ (뚝배기 국물 클로즈업 1.45배 줌)
+11.572~15.242 3장면  카드 `소고기 / sogogi / It is simmered with beef in a rich broth.`
+                     음성 (영) 같은 문장 + (한) `소고기`                                       vid3 6.0~ (냄비 미역 클로즈업 1.40배 줌)
+15.242~18.773 4장면  카드 `생일 / saengil / Koreans eat it on their birthday to thank their mother.`
+                     음성 (영) 같은 문장 + (한) `생일`                                         vid0 9.0~ (뚝배기 미역국)
+18.773~21.346 엔딩   카드 `In Korea — miyeok-guk.` / `Birthday only or anytime? A or B 👇`
+                     음성 `So: birthday only, or anytime?`                                    vid0 0.0~ (훅과 같은 클립 → 루프)
+
+## vid0 — 뚝배기 미역국과 반찬 (Pixabay, 3840x2160 가로 원본 → 가운데 9:16 크롭 + fps 30)
+  출처: Pixabay / Jangmose (울산/대한민국, ID 267249) — 'Korean seaweed soup in a stone pot'
+  원본 페이지: https://pixabay.com/videos/seaweed-soup-korean-cuisine-soup-267249/
+  원본 파일(ffprobe): 3840×2160 · 18.73초 · 30fps · 111.7MB → scale 1080x1920 + center crop + fps30 (crf 23)
+  사용: 0.0~2.82(훅), 9.0~12.8(4장면), 0.0~2.57(엔딩=루프)
+  프레임 확인(1초 간격 18프레임): 검은 뚝배기에 미역국이 보글보글 끓고 김이 오른다. 위쪽에 미역무침·겉절이·무절임 반찬 접시, 오른쪽에 숟가락.
+    사람 얼굴 0 · 상호·가격표·글자 0 · 워터마크 0.
+  라이선스: Pixabay Content License — 상업적 사용·편집 무료, 출처 표기 의무 없음
+
+## vid1 — 냄비에 끓는 미역국 (Pixabay, 3840x2160 가로 원본 → 가운데 9:16 크롭 + fps 30)
+  출처: Pixabay / KIMDAEJEUNG (대한민국, ID 142754) — 'Korean seaweed soup boiling in a pot' (태그 Seaweed Soup·Miyeok-Guk·Seaweed)
+  원본 페이지: https://pixabay.com/videos/seaweed-soup-miyeok-guk-seaweed-142754/
+  원본 파일(ffprobe): 3840×2160 · 21.77초 · 30fps · 66.0MB → scale 1080x1920 + center crop + fps30 (crf 23)
+  사용: 0.0~5.0(1장면)
+  프레임 확인(1초 간격 21프레임): 스테인리스 냄비에 짙은 녹색 미역국이 천천히 끓으며 김이 오른다. 뒤편 가스레인지와 뚜껑, 오른쪽 위 노란병 뚜껑.
+    사람 얼굴 0 · 상호·가격표·글자 0 · 워터마크 0.
+  라이선스: Pixabay Content License
+
+## vid2 — 뚝배기 국물 클로즈업 1.45배 줌 (Pixabay 267249 원본에서 크롭 838x1490 x=1425 y=425 → scale 1080x1920 + fps 30)
+  출처: Pixabay / Jangmose (ID 267249) — 같은 원본의 미역·국물 질감 클로즈업
+  사용: 3.0~6.4(2장면)
+
+## vid3 — 냄비 미역 클로즈업 1.40배 줌 (Pixabay 142754 원본에서 크롭 868x1543 x=1591 y=489 → scale 1080x1920 + fps 30)
+  출처: Pixabay / KIMDAEJEUNG (ID 142754) — 같은 원본의 미역 잎 클로즈업
+  사용: 6.0~9.4(3장면)
+
+## 음성
+- Google AI Studio `gemini-3.8-flash-tts` `Charon` — 6줄 모두 당일 한도 내 생성(v0~v5)
+- 사전 생성본 `episodes/ep032/voice/v0~v5.wav` (2026-12-22 22:13~22:15 KST)
+- `voice_tempo` 1.03 (tempo 후 실측: v0 2.62s · v1 4.70s · v2 3.44s · v3 3.37s · v4 3.23s · v5 2.27s)
+- 최종: **-14.33 LUFS**(loudnorm 측정 input_i -14.33, 2패스 loudnorm I=-14, TP=-2.5, LRA=7) · 피크 **-2.3 dBFS**(0 dB 샘플 0) · AAC 192k · 루프형 엔딩
+
+## QA (프레임 육안 검수, 2026-12-22)
+- `qa/frame_sheet.jpg` — 0.5초 간격 21프레임(0.5~20.5s) 시간표시 시트. 전 구간 `IN KOREA` 배지(y=330) 정상, 카드 잘림·겹침 없음.
+- `qa/q01~q21.jpg` — 0~20초 1초 간격 원본 프레임, `qa/full_0.0/6.0/12.0/21.0.jpg` — 대표 4프레임.
+- 사람 얼굴 0 · 상호·가격표·브랜드 글자 0 · 워터마크 0(전 소스 클립 프레임 확인). AI 생성 이미지 0장.
+- 훅(0.0s) → 엔딩(20.5s) 같은 클립(vid0 0.0~)으로 이어져 자연스럽게 루프.
+- 오디오: silencedetect(-45dB, 0.4s)에서 10.38~10.99s(0.62s) 한 번 — 미역 문장과 한국어 단어 사이의 TTS 자연 쉼(ep031과 동일 패턴). 0 dB 샘플 0.
+
+## 발행·증빙 (2026-12-22 22:19 KST경)
+- 공개 URL: https://youtube.com/shorts/jy031FxzVvc (동영상 ID `jy031FxzVvc`)
+- 공개·아동용 아님·유료 프로모션 아니요·AI 사용 아니요(OFF) / 동영상 언어 영어 / HD 완료
+- 자막 8개 언어 게시(en 직접 업로드 + vi·es·ar·id·pt·fil·hi) / ja는 제목·설명만
+- 첫 댓글 `Birthday only or anytime? A or B 👇` 게시·상단 고정(22:31 KST)
+- 증빙: `ep032/screenshots/02_details_public_audience.png` · `03_ai_promo_off_advanced_settings.png` · `04_translations_8langs.png` · `05_public_shorts_playing.png` · `06_pinned_comment.png` · `07_qa_frame_sheet.jpg`
+- 24시간 실측 기준 시각: 2026-12-23 22:19 KST 이후

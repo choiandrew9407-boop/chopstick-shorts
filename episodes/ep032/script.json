@@ -1,0 +1,169 @@
+{
+  "id": "ep032",
+  "status": "BUILD 2026-12-22 — 미역국 (Miyeok-guk, Korean seaweed soup) / 대본·스톡·빌드·업로드 = 피클 (C형 훅, 12-09 대표 결정 상시 승인)",
+  "title_en": "Why do Koreans eat seaweed soup on their birthday? 🍲 #shorts",
+  "description_en": "In Korea, miyeok-guk is a seaweed soup served bubbling hot. Dried seaweed is soaked until soft, then simmered with beef in a rich broth. Koreans eat it on their birthday to thank their mother — and new mothers eat it too. Birthday only or anytime? A or B 👇\n\nStock footage: Pixabay (free license)\n\n#koreanfood #miyeokguk #seaweed #soup #korea #shorts",
+  "hashtags": [
+    "#koreanfood",
+    "#miyeokguk",
+    "#seaweed",
+    "#soup",
+    "#korea",
+    "#shorts"
+  ],
+  "hook_en": "Why do Koreans eat seaweed soup on their birthday?",
+  "hook_sub_en": "Why do Koreans eat seaweed soup on their birthday?",
+  "badge": "IN KOREA",
+  "hook_vi": "Vì sao người Hàn Quốc ăn canh rong biển vào ngày sinh nhật?",
+  "hook_id": "Kenapa orang Korea makan sup rumput laut saat ulang tahun?",
+  "hook_es": "¿Por qué los coreanos comen sopa de algas en su cumpleaños?",
+  "hook_pt": "Por que os coreanos comem sopa de algas no aniversário?",
+  "hook_ar": "لماذا يأكل الكوريون حساء الأعشاب البحرية في عيد ميلادهم؟",
+  "hook_fil": "Bakit kumakain ng seaweed soup ang mga Koreano sa kanilang kaarawan?",
+  "hook_hi": "कोरियाई लोग अपने जन्मदिन पर समुद्री घास का सूप क्यों खाते हैं?",
+  "hook_ja": "韓国人はなぜ誕生日にワカメスープを飲むの？",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "Why do Koreans eat seaweed soup on their birthday?"
+    }
+  ],
+  "hook_bg": "bapsang",
+  "hook_video": "vid0.mp4",
+  "hook_video_ss": 0.0,
+  "hook_dur": 2.82,
+  "particles": "none",
+  "voice_tempo": 1.03,
+  "scenes": [
+    {
+      "ko": "미역국",
+      "roman": "miyeok-guk",
+      "en": "Miyeok-guk is Korean seaweed soup, served bubbling hot.",
+      "sub_en": "Miyeok-guk is Korean seaweed soup, served bubbling hot.",
+      "sub_vi": "Miyeok-guk là canh rong biển của Hàn Quốc, được phục vụ nóng hổi đang sôi.",
+      "sub_id": "Miyeok-guk adalah sup rumput laut Korea, disajikan panas dan mendidih.",
+      "sub_es": "El miyeok-guk es sopa de algas coreana, servida hirviendo.",
+      "sub_pt": "O miyeok-guk é sopa de algas coreana, servida borbulhando.",
+      "sub_ar": "الميوك غوك هو حساء الأعشاب البحرية الكوري، يُقدَّم ساخناً وهو يفور.",
+      "sub_fil": "Ang miyeok-guk ay seaweed soup ng Korea, inihahain na mainit at kumukulo.",
+      "sub_hi": "मियोक-गुक कोरियाई समुद्री घास का सूप है, जो उबलता हुआ गरम परोसा जाता है।",
+      "sub_ja": "ミヨッククは韓国のワカメスープで、熱々のまま出されます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Miyeok-guk is Korean seaweed soup, served bubbling hot."
+        },
+        {
+          "lang": "ko",
+          "text": "미역국"
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 0.0,
+      "dur": 5.0
+    },
+    {
+      "ko": "미역",
+      "roman": "miyeok",
+      "en": "Dried seaweed is soaked until it turns soft.",
+      "sub_en": "Dried seaweed is soaked until it turns soft.",
+      "sub_vi": "Rong biển khô được ngâm nước cho đến khi mềm.",
+      "sub_id": "Rumput laut kering direndam sampai lembut.",
+      "sub_es": "Las algas secas se remojan hasta que se ablandan.",
+      "sub_pt": "A alga seca é de molho até ficar macia.",
+      "sub_ar": "تُنقع الأعشاب البحرية المجففة حتى تصبح طرية.",
+      "sub_fil": "Ibabad muna ang tuyong seaweed hanggang lumambot.",
+      "sub_hi": "सूखी समुद्री घास को नरम होने तक भिगोया जाता है।",
+      "sub_ja": "乾燥ワカメを柔らかくなるまで水に戻します。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Dried seaweed is soaked until it turns soft."
+        },
+        {
+          "lang": "ko",
+          "text": "미역"
+        }
+      ],
+      "video": "vid2.mp4",
+      "video_ss": 3.0,
+      "dur": 3.74
+    },
+    {
+      "ko": "소고기",
+      "roman": "sogogi",
+      "en": "It is simmered with beef in a rich broth.",
+      "sub_en": "It is simmered with beef in a rich broth.",
+      "sub_vi": "Món này được ninh cùng thịt bò trong nước dùng đậm đà.",
+      "sub_id": "Sup ini direbus bersama daging sapi dalam kuah yang gurih.",
+      "sub_es": "Se cocina a fuego lento con carne de res en un caldo sabroso.",
+      "sub_pt": "É cozido lentamente com carne bovina em um caldo saboroso.",
+      "sub_ar": "يُطهى مع لحم البقر على نار هادئة في مرق غني.",
+      "sub_fil": "Hinihimay ito kasama ng baka sa masarap na sabaw.",
+      "sub_hi": "इसे बीफ़ के साथ एक स्वादिष्ट शोरबे में धीमी आँच पर पकाया जाता है।",
+      "sub_ja": "牛肉と一緒にコクのあるスープで煮込みます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "It is simmered with beef in a rich broth."
+        },
+        {
+          "lang": "ko",
+          "text": "소고기"
+        }
+      ],
+      "video": "vid3.mp4",
+      "video_ss": 6.0,
+      "dur": 3.67
+    },
+    {
+      "ko": "생일",
+      "roman": "saengil",
+      "en": "Koreans eat it on their birthday to thank their mother.",
+      "sub_en": "Koreans eat it on their birthday to thank their mother.",
+      "sub_vi": "Người Hàn Quốc ăn món này vào ngày sinh nhật để cảm ơn mẹ.",
+      "sub_id": "Orang Korea memakannya saat ulang tahun untuk berterima kasih kepada ibu.",
+      "sub_es": "Los coreanos lo comen en su cumpleaños para agradecer a su madre.",
+      "sub_pt": "Os coreanos comem no aniversário para agradecer à mãe.",
+      "sub_ar": "يأكله الكوريون في عيد ميلادهم ليشكروا أمهاتهم.",
+      "sub_fil": "Kinakain ito ng mga Koreano sa kanilang kaarawan para pasalamatan ang kanilang ina.",
+      "sub_hi": "कोरियाई लोग अपनी माँ को धन्यवाद देने के लिए इसे अपने जन्मदिन पर खाते हैं।",
+      "sub_ja": "お母さんに感謝するため、誕生日に食べます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Koreans eat it on their birthday to thank their mother."
+        },
+        {
+          "lang": "ko",
+          "text": "생일"
+        }
+      ],
+      "video": "vid0.mp4",
+      "video_ss": 9.0,
+      "dur": 3.53
+    }
+  ],
+  "cta": {
+    "en": "In Korea — miyeok-guk.",
+    "like": "Birthday only or anytime? A or B 👇",
+    "sub_en": "So: birthday only, or anytime?",
+    "sub_vi": "Vậy: chỉ ngày sinh nhật hay ăn bất cứ lúc nào?",
+    "sub_id": "Jadi: hanya saat ulang tahun atau kapan saja?",
+    "sub_es": "Entonces: ¿solo en el cumpleaños o cuando sea?",
+    "sub_pt": "Então: só no aniversário ou a qualquer hora?",
+    "sub_ar": "إذن: في عيد الميلاد فقط أم في أي وقت؟",
+    "sub_fil": "Kaya: tuwing kaarawan lang o kahit kailan?",
+    "sub_hi": "तो, सिर्फ़ जन्मदिन पर या कभी भी?",
+    "sub_ja": "誕生日だけ？それともいつでも？",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "So: birthday only, or anytime?"
+      }
+    ],
+    "video": "vid0.mp4",
+    "video_ss": 0.0,
+    "dur": 2.57
+  }
+}
