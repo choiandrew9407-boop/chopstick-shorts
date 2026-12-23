@@ -1,0 +1,168 @@
+{
+  "id": "ep033",
+  "status": "BUILD 2026-12-23 — 닭갈비 (Dakgalbi, Korean spicy stir-fried chicken) / 대본·스톡·빌드·업로드 = 피클 (C형 훅, 12-09 대표 결정 상시 승인)",
+  "title_en": "Why do Koreans stir-fry rice cakes with chicken? 🍗 #shorts",
+  "description_en": "In Korea, dakgalbi is a spicy stir-fried chicken dish cooked on a hot iron pan. Chicken pieces are coated in a sweet, fiery chili sauce, then stir-fried with chewy rice cakes and vegetables. Perilla leaves go on top just before serving. Cheese on top or no cheese? A or B 👇\n\nStock footage: Pexels & Pixabay (free license)\n\n#koreanfood #dakgalbi #chicken #korea #shorts",
+  "hashtags": [
+    "#koreanfood",
+    "#dakgalbi",
+    "#chicken",
+    "#korea",
+    "#shorts"
+  ],
+  "hook_en": "Why do Koreans stir-fry rice cakes with chicken?",
+  "hook_sub_en": "Why do Koreans stir-fry rice cakes with chicken?",
+  "badge": "IN KOREA",
+  "hook_vi": "Vì sao người Hàn Quốc xào bánh gạo cùng thịt gà?",
+  "hook_id": "Kenapa orang Korea menumis kue beras bersama ayam?",
+  "hook_es": "¿Por qué los coreanos saltean pastelitos de arroz con pollo?",
+  "hook_pt": "Por que os coreanos refogam bolinhos de arroz com frango?",
+  "hook_ar": "لماذا يقلي الكوريون كعك الأرز مع الدجاج؟",
+  "hook_fil": "Bakit ginigisa ng mga Koreano ang rice cake kasama ng manok?",
+  "hook_hi": "कोरियाई लोग चावल के केक को चिकन के साथ भूनते क्यों हैं?",
+  "hook_ja": "韓国人はなぜ餅と鶏肉を炒めるの？",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "Why do Koreans stir-fry rice cakes with chicken?"
+    }
+  ],
+  "hook_bg": "bapsang",
+  "hook_video": "vid0.mp4",
+  "hook_video_ss": 0.0,
+  "hook_dur": 2.74,
+  "particles": "none",
+  "voice_tempo": 1.1,
+  "scenes": [
+    {
+      "ko": "닭갈비",
+      "roman": "dakgalbi",
+      "en": "Dakgalbi is Korea's spicy stir-fried chicken.",
+      "sub_en": "Dakgalbi is Korea's spicy stir-fried chicken.",
+      "sub_vi": "Dakgalbi là món gà xào cay của Hàn Quốc.",
+      "sub_id": "Dakgalbi adalah ayam tumis pedas khas Korea.",
+      "sub_es": "El dakgalbi es pollo salteado picante de Corea.",
+      "sub_pt": "O dakgalbi é frango refogado apimentado da Coreia.",
+      "sub_ar": "الدكبّي هو دجاج مقلي حار كوري.",
+      "sub_fil": "Ang dakgalbi ay maanghang na ginisang manok ng Korea.",
+      "sub_hi": "दकगल्बी कोरिया का तीखा भुना हुआ चिकन है।",
+      "sub_ja": "タッカルビは韓国の辛い鶏肉炒めです。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Dakgalbi is Korea's spicy stir-fried chicken."
+        },
+        {
+          "lang": "ko",
+          "text": "닭갈비"
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 36.5,
+      "dur": 4.12
+    },
+    {
+      "ko": "닭",
+      "roman": "dak",
+      "en": "Chicken pieces are coated in a sweet, fiery chili sauce.",
+      "sub_en": "Chicken pieces are coated in a sweet, fiery chili sauce.",
+      "sub_vi": "Thịt gà được tẩm nước sốt ớt cay ngọt đậm đà.",
+      "sub_id": "Potongan ayam dilumuri saus cabai yang pedas dan manis.",
+      "sub_es": "Los trozos de pollo se bañan en una salsa de chile dulce y picante.",
+      "sub_pt": "Os pedaços de frango são envolvidos em molho de pimenta doce e ardido.",
+      "sub_ar": "تُغطى قطع الدجاج بصلصة فلفل حارة وحلوة.",
+      "sub_fil": "Ang mga piraso ng manok ay nilalagyan ng matamis at maanghang na sarsa ng sili.",
+      "sub_hi": "चिकन के टुकड़ों को मीठी और तीखी मिर्च की सॉस में लपेटा जाता है।",
+      "sub_ja": "鶏肉を甘辛い唐辛子ソースで絡めます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Chicken pieces are coated in a sweet, fiery chili sauce."
+        },
+        {
+          "lang": "ko",
+          "text": "닭"
+        }
+      ],
+      "video": "vid2.mp4",
+      "video_ss": 43.5,
+      "dur": 4.38
+    },
+    {
+      "ko": "떡",
+      "roman": "tteok",
+      "en": "Chewy rice cakes are stir-fried in the same pan.",
+      "sub_en": "Chewy rice cakes are stir-fried in the same pan.",
+      "sub_vi": "Bánh gạo dai dai được xào chung trong cùng chảo.",
+      "sub_id": "Kue beras yang kenyal ditumis dalam wajan yang sama.",
+      "sub_es": "Pastelitos de arroz masticables se saltean en la misma sartén.",
+      "sub_pt": "Bolinhos de arroz macios são refogados na mesma frigideira.",
+      "sub_ar": "تُقلى كعكات الأرز المطاطية في المقلاة نفسها.",
+      "sub_fil": "Ang chewy na rice cake ay ginigisa sa parehong kawali.",
+      "sub_hi": "चबाने योग्य चावल के केक उसी पैन में भुने जाते हैं।",
+      "sub_ja": "もちもちの餅を同じ鍋で炒めます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Chewy rice cakes are stir-fried in the same pan."
+        },
+        {
+          "lang": "ko",
+          "text": "떡"
+        }
+      ],
+      "video": "vid3.mp4",
+      "video_ss": 0.0,
+      "dur": 3.75
+    },
+    {
+      "ko": "깻잎",
+      "roman": "kkaennip",
+      "en": "Perilla leaves go on top, fresh and fragrant.",
+      "sub_en": "Perilla leaves go on top, fresh and fragrant.",
+      "sub_vi": "Lá tía tô được thêm lên trên cho thơm và tươi.",
+      "sub_id": "Daun perilla ditaburkan di atasnya, segar dan harum.",
+      "sub_es": "Hojas de perilla se añaden encima, frescas y aromáticas.",
+      "sub_pt": "Folhas de perilla vão por cima, frescas e perfumadas.",
+      "sub_ar": "تُضاف أوراق البيريلا فوقها طازجة وعطرة.",
+      "sub_fil": "Ang mga dahon ng perilla ay inilalagay sa ibabaw, sariwa at mabango.",
+      "sub_hi": "ऊपर ताज़ी और सुगंधित पेरिला पत्तियाँ डाली जाती हैं।",
+      "sub_ja": "仕上げに新鮮なエゴマの葉をのせます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Perilla leaves go on top, fresh and fragrant."
+        },
+        {
+          "lang": "ko",
+          "text": "깻잎"
+        }
+      ],
+      "video": "vid0.mp4",
+      "video_ss": 2.4,
+      "dur": 3.84
+    }
+  ],
+  "cta": {
+    "en": "In Korea — dakgalbi.",
+    "like": "Cheese on top or no cheese? A or B 👇",
+    "sub_en": "So: cheese on top, or no cheese?",
+    "sub_vi": "Vậy: thêm phô mai hay không thêm phô mai?",
+    "sub_id": "Jadi: pakai keju atau tanpa keju?",
+    "sub_es": "Entonces: ¿con queso o sin queso?",
+    "sub_pt": "Então: com queijo ou sem queijo?",
+    "sub_ar": "إذن: مع الجبنة أم بدونها؟",
+    "sub_fil": "Kaya: may keso o walang keso?",
+    "sub_hi": "तो, ऊपर चीज़ डालें या नहीं?",
+    "sub_ja": "チーズあり？なし？",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "So: cheese on top, or no cheese?"
+      }
+    ],
+    "video": "vid0.mp4",
+    "video_ss": 0.0,
+    "dur": 2.29
+  }
+}

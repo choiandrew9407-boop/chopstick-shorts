@@ -1,0 +1,77 @@
+ep033 — 닭갈비 (Dakgalbi, Korean spicy stir-fried chicken) (한국 음식 편, 2026-12-23)
+수집·빌드: 2026-12-23 (Asia/Seoul) · 무료 실사 스톡만 사용 (AI 이미지 0장, Google Flow 미사용)
+대본: 피클 (C형 훅 = 호기심 질문형, 12-09 대표 결정 상시 승인) → 빌드·검수·업로드
+
+## 메뉴 선정 — 브리프 추천 후보(냉면·짜장면·삼계탕) 확인 후 4K 실사 세트가 있는 닭갈비로 확정
+- **냉면(Naengmyeon)**: Pexels `naengmyeon` — 일반 국수·라면·수프 클립뿐(한국 냉면 0건), Pixabay `naengmyeon` 0건(한국어 `냉면`도 0건). → 제외.
+- **짜장면(Jajangmyeon)**: Pexels `jajangmyeon` — 일반 누들·파스타 클립뿐(0건), Pixabay `jajangmyeon`·`jjajangmyeon` 0건. → 제외.
+- **삼계탕(Samgyetang)**: Pexels `samgyetang`·`ginseng chicken soup` — 일반 치킨 수프·캠프파이어 클립뿐(한국 삼계탕 0건), Pixabay `samgyetang` 0건(ep029에서도 확인). → 제외.
+- **닭갈비(Dakgalbi) 확정**: 기존 편(비빔밥·붕어빵·라면·떡볶이·김밥·호떡·어묵·파전·치킨·삼겹살·김치찌개·불고기·순두부찌개·전골·김치볶음밥·계란찜·미역국)과 겹치지 않는 한국 음식.
+  - Pixabay **ginlimone** (ID `133987`) — 'Spicy Korean dakgalbi' (3840×2160, 6.57초, 30fps, 2022-10-09 게시) — 큰 검은 철판에 양배추·떡·고구마·깻잎·닭고기가 듬뿍 든 닭갈비.
+  - Pexels **Paul Bill** (ID `29117384`) — 'Sizzling Korean Stir-fry in Hot Pan' (3840×2160, 52.57초, 60fps, 2024-10-27 게시) — 나무 주걱 두 개로 큰 팬에서 볶는 빨간 양념 닭고기·깻잎·애호박 스타일 한국식 볶음(제목 "Korean stir-fry", 태그 Korean BBQ·Spicy Food).
+  - 두 원본을 9:16 크롭·줌(1.2배/1.35배)으로 나눠 4컷(vid0~vid3) 구성, 20~22초 루프형 엔딩에 맞췄다.
+- 후보 — 쓰지 않음: Pexels `34930003` (IslandHopper X, 'Spicy Stir-Fried Kimchi and Pork on Griddle') — 밥알이 섞인 김치제육볶음류(김치볶음밥 ep030과 유사)라 제외.
+  Pixabay `95440` (매운 찌개류) 제외. Pexels `31801688` — 브리프 지정 금지. 이전 편 사용 클립(35196990·4768006·30729530·35510473·11588425·35636019~21·34657864·37391013·8051443 등) — 재사용 안 함.
+
+## 구성 (실측 21.13초)
+0.000~2.740  훅      카드 `Why do Koreans stir-fry rice cakes with chicken?` / 음성 같은 문장   vid0 0.0~ (검은 철판 닭갈비: 양배추·떡·깻잎)
+2.740~6.861  1장면   카드 `닭갈비 / dakgalbi / Dakgalbi is Korea's spicy stir-fried chicken.`
+                     음성 (영) 같은 문장 + (한) `닭갈비`                                      vid1 36.5~ (나무 주걱으로 볶는 빨간 양념 고기)
+6.861~11.241 2장면   카드 `닭 / dak / Chicken pieces are coated in a sweet, fiery chili sauce.`
+                     음성 (영) 같은 문장 + (한) `닭`                                          vid2 43.5~ (1.2배 줌: 국자에 담긴 양념 고기)
+11.241~14.993 3장면  카드 `떡 / tteok / Chewy rice cakes are stir-fried in the same pan.`
+                     음성 (영) 같은 문장 + (한) `떡`                                          vid3 0.0~ (1.35배 줌: 떡·닭고기·깻잎 클로즈업)
+14.993~18.833 4장면  카드 `깻잎 / kkaennip / Perilla leaves go on top, fresh and fragrant.`
+                     음성 (영) 같은 문장 + (한) `깻잎`                                        vid0 2.4~ (깻잎이 올라간 철판 닭갈비)
+18.833~21.124 엔딩   카드 `In Korea — dakgalbi.` / `Cheese on top or no cheese? A or B 👇`
+                     음성 `So: cheese on top, or no cheese?`                                  vid0 0.0~ (훅과 같은 클립 → 루프)
+
+## vid0 — 검은 철판 닭갈비 (Pixabay, 3840x2160 가로 원본 → 가운데 9:16 크롭 + fps 30)
+  출처: Pixabay / ginlimone (ID 133987) — 'Spicy Korean dakgalbi' (태그 Dakgalbi·Chicken·Restaurant·Korean Food·Hotplate·Cabbage·Rice Cake·Perilla)
+  원본 페이지: https://pixabay.com/videos/dakgalbi-chicken-restaurant-133987/
+  원본 파일: https://cdn.pixabay.com/video/2022/10/08/133987-758543857_large.mp4
+  원본 스펙(ffprobe): 3840×2160 · 6.57초 · 30fps · 22.3MB → scale 증가 + center crop 1080x1920 + fps30 (crf 22)
+  사용: 0.0~2.74(훅), 2.4~6.24(4장면), 0.0~2.29(엔딩=루프)
+  프레임 확인(1초 간격 7프레임): 커다란 검은 철판에 빨간 양념 닭갈비가 가득하고, 양배추·떡(노란 고구마·흰 떡)·깻잎이 섞여 보글보글 익는다.
+    중반에 깻잎 한 장이 위로 올라온다. 사람 얼굴 0 · 상호·가격표·글자 0 · 워터마크 0.
+  라이선스: Pixabay Content License — 상업적 사용·편집 무료, 출처 표기 의무 없음
+
+## vid1 — 나무 주걱으로 볶는 빨간 양념 고기 (Pexels, 3840x2160 가로 원본 → 가운데 9:16 크롭 + fps 30, 밝기 +0.08)
+  출처: Pexels / Paul Bill (ID 29117384) — 'Sizzling Korean Stir-fry in Hot Pan' (Korean stir-fry, Korean BBQ, Spicy Food)
+  원본 페이지: https://www.pexels.com/video/sizzling-korean-stir-fry-in-hot-pan-29117384/
+  다운로드: https://www.pexels.com/download/video/29117384/
+  원본 스펙(ffprobe): 3840×2160 · 52.57초 · 60fps · 492MB → eq(brightness 0.08) + center crop 1080x1920 + fps30 (crf 23)
+  사용: 36.5~40.62(1장면)
+  프레임 확인(36~40초): 큰 스테인리스 팬에 빨간 양념에 버무려진 고기 조각과 애호박·깻잎이 보이고, 나무 주걱 두 개로 계속 저으며 김(수증기)이 오른다.
+    사람 얼굴 0(손·주걱만) · 상호·가격표·글자 0 · 워터마크 0.
+  라이선스: Pexels License — 상업적 사용·편집 무료, 출처 표기 의무 없음
+
+## vid2 — 1.2배 줌: 국자에 담긴 양념 고기 (Pexels 29117384 원본에서 crop=1012:1800:1414:180 → scale 1080x1920 + fps 30, 밝기 +0.08)
+  출처: Pexels / Paul Bill (ID 29117384) — 같은 원본의 국자·고기 클로즈업
+  사용: 43.5~47.88(2장면)
+  프레임 확인(43.5~47.5초): 나무 국자에 빨간 양념 고기와 깻잎·애호박이 담겨 들리고, 팬 위에서 김과 함께 뒤섞인다.
+
+## vid3 — 1.35배 줌: 떡·닭고기·깻잎 (Pixabay 133987 원본에서 crop=900:1600:1469:325 → scale 1080x1920 + fps 30)
+  출처: Pixabay / ginlimone (ID 133987) — 같은 원본의 떡·닭고기·깻잎 질감 클로즈업
+  사용: 0.0~3.75(3장면)
+
+## 음성
+- Google AI Studio `gemini-3.8-flash-tts` `Charon` — 6줄 모두 당일 한도 내 생성(v0~v5)
+- 사전 생성본 `episodes/ep033/voice/v0~v5.wav` (2026-12-23 22:20~22:22 KST)
+- `voice_tempo` 1.10 (tempo 후 실측: v0 2.54s · v1 3.82s · v2 4.08s · v3 3.45s · v4 3.54s · v5 1.99s)
+- 최종: **-14.19 LUFS**(loudnorm 측정 input_i -14.19, 2패스 loudnorm I=-14, TP=-2.5, LRA=7) · 피크 **-2.1 dBFS**(0 dB 샘플 0) · AAC 192k · 루프형 엔딩
+
+## QA (프레임 육안 검수, 2026-12-23)
+- `qa/frame_sheet.jpg` — 0.5초 간격 21프레임(0.5~20.5s) 시간표시 시트. 전 구간 `IN KOREA` 배지(y=330) 정상, 카드 잘림·겹침 없음.
+- `qa/q01~q21.jpg` — 0~20초 1초 간격 원본 프레임, `qa/full_0.0/6.0/12.0/21.0.jpg` — 대표 4프레임.
+- 사람 얼굴 0 · 상호·가격표·브랜드 글자 0 · 워터마크 0(전 소스 클립 프레임 확인). AI 생성 이미지 0장.
+- 훅(0.0s) → 엔딩(20.5s) 같은 클립(vid0 0.0~)으로 이어져 자연스럽게 루프.
+- 오디오: 0 dB 샘플 0, 피크 -2.1 dBFS. 밝기: Pexels 원본이 어두워 vid1·vid2에 밝기 +0.08 보정.
+
+## 발행·증빙 (2026-12-23 22:36 KST경)
+- 공개 URL: https://youtube.com/shorts/h1Qn34OdiAU (동영상 ID `h1Qn34OdiAU`)
+- 공개·아동용 아님·유료 프로모션 아니요·AI 사용 아니요(OFF) / 동영상 언어 영어 / HD 완료
+- 자막 8개 언어 게시(en 직접 업로드 + vi·es·ar·id·pt·fil·hi) / ja는 제목·설명만
+- 첫 댓글 `Cheese on top or no cheese? A or B 👇` 게시·상단 고정(22:49 KST, "@ChopstickClub님이 고정함" 확인)
+- 증빙: `ep033/screenshots/02_details_public_audience.png` · `03_ai_promo_off_advanced_settings.png` · `04_translations_8langs.png` · `05_public_shorts_playing.png` · `06_pinned_comment.png` · `07_qa_frame_sheet.jpg`
+- 24시간 실측 기준 시각: **2026-12-24 22:36 KST 이후**
