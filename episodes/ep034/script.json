@@ -1,0 +1,168 @@
+{
+  "id": "ep034",
+  "status": "BUILD 2026-12-24 — 갈비 (Galbi, Korean grilled short ribs) / 대본·스톡·빌드·업로드 = 피클 (C형 훅, 12-09 대표 결정 상시 승인)",
+  "title_en": "Why do Koreans cut ribs across the bone? 🥩 #shorts",
+  "description_en": "In Korea, galbi is beef short ribs cut thin across the bone. The thin cut lets a sweet soy marinade with garlic and sesame soak in, and it cooks fast over hot charcoal at the table. Wrap the sizzling rib in lettuce with a dab of ssamjang. Bone-in or boneless? A or B 👇\n\nStock footage: Pexels (free license)\n\n#koreanfood #galbi #koreanbbq #korea #shorts",
+  "hashtags": [
+    "#koreanfood",
+    "#galbi",
+    "#koreanbbq",
+    "#korea",
+    "#shorts"
+  ],
+  "hook_en": "Why do Koreans cut ribs across the bone?",
+  "hook_sub_en": "Why do Koreans cut ribs across the bone?",
+  "badge": "IN KOREA",
+  "hook_vi": "Vì sao người Hàn Quốc cắt sườn ngang qua xương?",
+  "hook_id": "Kenapa orang Korea memotong iga melintang tulang?",
+  "hook_es": "¿Por qué los coreanos cortan las costillas a través del hueso?",
+  "hook_pt": "Por que os coreanos cortam as costelas atravessando o osso?",
+  "hook_ar": "لماذا يقطع الكوريون الضلوع عرضياً عبر العظم؟",
+  "hook_fil": "Bakit hinihiwa ng mga Koreano ang ribs pahiga sa buto?",
+  "hook_hi": "कोरियाई लोग पसलियों को हड्डी के आर-पार क्यों काटते हैं?",
+  "hook_ja": "韓国人はなぜ骨ごと肋骨を切るの？",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "Why do Koreans cut ribs across the bone?"
+    }
+  ],
+  "hook_bg": "bapsang",
+  "hook_video": "vid0.mp4",
+  "hook_video_ss": 0.0,
+  "hook_dur": 2.6,
+  "particles": "none",
+  "voice_tempo": 1.1,
+  "scenes": [
+    {
+      "ko": "갈비",
+      "roman": "galbi",
+      "en": "Galbi means ribs, cut thin across the bone.",
+      "sub_en": "Galbi means ribs, cut thin across the bone.",
+      "sub_vi": "Galbi nghĩa là sườn, cắt mỏng ngang qua xương.",
+      "sub_id": "Galbi berarti iga, diiris tipis melintang tulang.",
+      "sub_es": "Galbi significa costillas, cortadas finas a través del hueso.",
+      "sub_pt": "Galbi significa costelas, cortadas finas atravessando o osso.",
+      "sub_ar": "غالبي تعني الأضلاع، مقطعة رقيقة عبر العظم.",
+      "sub_fil": "Ang galbi ay nangangahulugang ribs, manipis na hiwa pahiga sa buto.",
+      "sub_hi": "गल्बी का अर्थ है पसलियाँ, हड्डी के आर-पार पतली काटी हुई।",
+      "sub_ja": "カルビは肋骨のこと。骨ごと薄く切ります。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Galbi means ribs, cut thin across the bone."
+        },
+        {
+          "lang": "ko",
+          "text": "갈비"
+        }
+      ],
+      "video": "vid0.mp4",
+      "video_ss": 3.0,
+      "dur": 3.95
+    },
+    {
+      "ko": "양념",
+      "roman": "yangnyeom",
+      "en": "Sweet soy, garlic and sesame soak in.",
+      "sub_en": "Sweet soy, garlic and sesame soak in.",
+      "sub_vi": "Nước sốt đậu nành ngọt, tỏi và vừng thấm đều.",
+      "sub_id": "Kecap manis, bawang putih, dan wijen meresap.",
+      "sub_es": "Salsa de soja dulce, ajo y sésamo se impregnan.",
+      "sub_pt": "Soja agridoce, alho e gergelim penetram.",
+      "sub_ar": "الصويا الحلوة والثوم والسمسم تتشرب.",
+      "sub_fil": "Matamis na toyo, bawang at linga ang tumatagos.",
+      "sub_hi": "मीठा सोया, लहसुन और तिल अंदर तक रचता है।",
+      "sub_ja": "甘い醤油ダレに、にんにくとごまが染み込みます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Sweet soy, garlic and sesame soak in."
+        },
+        {
+          "lang": "ko",
+          "text": "양념"
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 0.2,
+      "dur": 4.55
+    },
+    {
+      "ko": "숯불",
+      "roman": "sutbul",
+      "en": "Hot charcoal cooks each thin strip in minutes.",
+      "sub_en": "Hot charcoal cooks each thin strip in minutes.",
+      "sub_vi": "Than hồng nóng nướng từng miếng mỏng chín trong vài phút.",
+      "sub_id": "Arang panas memasak setiap irisan tipis dalam hitungan menit.",
+      "sub_es": "El carbón caliente cocina cada tira fina en minutos.",
+      "sub_pt": "O carvão quente assa cada tira fina em minutos.",
+      "sub_ar": "الفحم الساخن ينضج كل شريحة رقيقة في دقائق.",
+      "sub_fil": "Ang mainit na uling ay nagluluto ng bawat manipis na hiwa sa ilang minuto.",
+      "sub_hi": "गरम कोयला हर पतली पट्टी को मिनटों में पका देता है।",
+      "sub_ja": "熱い炭火なら、薄い一切れが数分で焼けます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Hot charcoal cooks each thin strip in minutes."
+        },
+        {
+          "lang": "ko",
+          "text": "숯불"
+        }
+      ],
+      "video": "vid2.mp4",
+      "video_ss": 8.0,
+      "dur": 3.9
+    },
+    {
+      "ko": "쌈",
+      "roman": "ssam",
+      "en": "Wrap the sizzling rib in lettuce with ssamjang.",
+      "sub_en": "Wrap the sizzling rib in lettuce with ssamjang.",
+      "sub_vi": "Gói miếng sườn nóng hổi trong xà lách với ssamjang.",
+      "sub_id": "Bungkus iga yang mendesis dengan selada dan ssamjang.",
+      "sub_es": "Envuelve la costilla chisporroteante en lechuga con ssamjang.",
+      "sub_pt": "Embrulhe a costela chiando na alface com ssamjang.",
+      "sub_ar": "لفّ الضلع المشتعل في الخس مع السامجانغ.",
+      "sub_fil": "Balutin ang sumisirit na rib sa letsuga na may ssamjang.",
+      "sub_hi": "चटखती पसली को सलाद पत्ते और सेमजांग के साथ लपेटें।",
+      "sub_ja": "ジュージュー焼けたカルビを、サムジャンと一緒にサンチュで包みます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Wrap the sizzling rib in lettuce with ssamjang."
+        },
+        {
+          "lang": "ko",
+          "text": "쌈"
+        }
+      ],
+      "video": "vid3.mp4",
+      "video_ss": 0.3,
+      "dur": 4.2
+    }
+  ],
+  "cta": {
+    "en": "In Korea — galbi.",
+    "like": "Bone-in or boneless? A or B 👇",
+    "sub_en": "So: bone-in or boneless?",
+    "sub_vi": "Vậy: có xương hay không xương?",
+    "sub_id": "Jadi: pakai tulang atau tanpa tulang?",
+    "sub_es": "Entonces: ¿con hueso o sin hueso?",
+    "sub_pt": "Então: com osso ou sem osso?",
+    "sub_ar": "إذن: بالعظم أم بدونه؟",
+    "sub_fil": "Kaya: may buto o walang buto?",
+    "sub_hi": "तो, हड्डी सहित या बिना हड्डी?",
+    "sub_ja": "骨あり？なし？",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "So: bone-in or boneless?"
+      }
+    ],
+    "video": "vid0.mp4",
+    "video_ss": 0.0,
+    "dur": 2.2
+  }
+}
