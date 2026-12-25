@@ -1,0 +1,114 @@
+ep035 — 국밥 (Gukbap, Korean rice soup) (한국 음식 편, 2026-12-25)
+수집·빌드: 2026-12-25 (Asia/Seoul) · 무료 실사 스톡만 사용 (AI 이미지 0장, Google Flow 미사용)
+대본: 피클 (C형 훅 = 호기심 질문형, 12-09 대표 결정 상시 승인) → 빌드·검수·업로드
+
+## 메뉴 선정 — 브리프 후보를 확인한 결과 4K 세로 실사 세트가 확인되는 국밥(Gukbap)으로 확정
+- **냉면(Naengmyeon)·비빔냉면/물냉면**: Pexels·Pixabay 검색 0건(ep031·ep033·ep034에서 확인). → 제외.
+- **잡채(Japchae)**: Pexels·Pixabay 0건(ep028·ep030·ep034에서 확인). → 제외.
+- **짜장면(Jajangmyeon)·삼계탕(Samgyetang)·칼국수(Kalguksu)**: 0건(ep029·ep033·ep034에서 확인). → 제외.
+- **만두(Mandu)**: Pexels `mandu` 검색 — 중국·네팔 딤섬/모모 계열(Angela Roma의 찜통·만두 시리즈, Anna Tarazevich의 만두 클립)뿐, 한국 만두로 확인되는 세트 없음. Pixabay `korean dumpling` 검색에 `223079`(santorihan 'Korean dumpling hot pot video', 4K 22초) 단일 클립뿐이고, 만두전골은 ep029 전골과 메뉴가 겹친다. → 제외.
+- **보쌈·족발·수육**: Pixabay `bossam` 1건(무관한 카페 영상)·Pexels 0건, 족발은 Pexels 34921939 단일 클립(ep012 사용). → 제외.
+- **부대찌개·육개장·설렁탕·곰탕·콩나물국밥**: 검색 결과 한국 클립 0건. Pexels `seolleongtang`·`tteokguk` 검색은 아래 국밥 계열 클립(Annushka Ahuja)만 반환. → 제외.
+- **제육볶음**: Pexels 34930003(IslandHopper X, 'Spicy Stir-Fried Kimchi and Pork on Griddle') 단일 클립이며 밥알이 섞인 김치제육볶음류라 ep033에서 이미 제외(ep030 김치볶음밥과 유사). → 제외.
+- **감자전·김치전·해물파전**: Pexels `korean pancake`·`kimchi pancake` 검색 — Amanda Lim의 해물파전 2편(8366800·8366803, ep023 사용)과 Dominiquemel16 Ramos 40820060(ep023에서 호떡 노점으로 확인돼 제외)뿐, 새 클립 0건. → 제외.
+- **순대·떡순튀·회덮밥·김치**: 전용 클립 세트 없음. 김치는 224220(ep030 사용)·11588425(ep026 사용) 등 기존 편에서 사용. → 제외.
+- **국밥(Gukbap) 확정**: Pexels `tteokguk`·`seolleongtang`·`korean soup` 검색에서 **Annushka Ahuja의 한국 가정식 국물밥(국밥) 시리즈**(2160×3840 세로 4K, 2021-05-25 게시, 각 10.01초·23.976fps)가 확인됐다. 그릇에 밥알이 담긴 맑은 소고기 국물에 다진 고기·대파·새우가 올라간 모습으로, 숟가락으로 밥과 국물을 함께 떠먹는다.
+  ep031(계란찜)에서 같은 작가의 같은 촬영분(8051338·8051441·8051443)을 '한국 가정식 계란 조리 시리즈'로 사용한 적이 있고, 이번에는 그 시리즈 중 **아직 쓰지 않은 국밥 클립 5편**(8051346·8051344·8051335·8051993·8051393)을 새로 사용한다.
+  - Pexels **Annushka Ahuja** (ID `8051346`) — 'Steaming Bowls of Soup on a Table' — 식탁 위에 놓인 김 오르는 국밥 그릇 여러 개 (훅·엔딩 루프).
+  - Pexels **Annushka Ahuja** (ID `8051344`) — 'Hot Food in a Bowl' — 행주에 감싼 흰 그릇을 두 손으로 들고 내미는 국밥 클로즈업.
+  - Pexels **Annushka Ahuja** (ID `8051335`) — 'Steam From a Pot' — 가스레인지 위 냄비에서 육수가 끓으며 김 오름.
+  - Pexels **Annushka Ahuja** (ID `8051993`) — 'Putting Green Onions on a Soup' — 그릇 위에 대파 썰기를 올리는 손.
+  - Pexels **Annushka Ahuja** (ID `8051393`) — 'Cooked Food on a Bowl' — 숟가락으로 밥과 국물을 떠 먹는 클로즈업.
+  - 다섯 원본 모두 9:16 세로 2160×3840 4K 실사이며 AI 생성 아님. 1080×1920 30fps로만 리사이즈해 5컷(vid0~vid4)을 구성하고 21.25초 루프형 엔딩에 맞췄다.
+- 후보 — 쓰지 않음: Pexels 8051348('Putting Garnish on Cooked Food', 같은 시리즈 고명 올리기)은 vid3(8051993)과 장면이 겹쳐 예비로 두고 쓰지 않음. Pexels `31801688` — 브리프 지정 금지. 이전 편 사용 클립(35196990·4768006·30729530·35510473·11588425·34921939·37391013·8051443·8051441·8051338·37905785·37905787·29267692·34753874·29117384·133987·39044463·37122144·17598915·19810469 등) — 재사용 안 함.
+  Pixabay `jeyuk`·`mandu` 검색 — 무관 결과(주황·딤섬)뿐. Pixabay 223079(santorihan 'Korean dumpling hot pot video', 4K 22초)는 단일 클립이라 제외.
+  Pexels 5337024(ROMAN ODINTSOV 'Korean bibimbap with sunny-side-up egg')는 비빔밥(ep022)과 메뉴가 겹쳐 제외.
+
+## 구성 (실측 21.25초)
+0.000~2.500  훅      카드 `Why do Koreans eat rice inside their soup?` / 음성 같은 문장        vid0 0.0~ (식탁 위 김 오르는 국밥 그릇들)
+2.500~7.550  1장면   카드 `국밥 / gukbap / Gukbap means soup rice: hot broth with rice already in the bowl.`
+                     음성 (영) 같은 문장 + (한) `국밥`                                        vid1 0.2~ (행주에 감싼 그릇을 든 국밥 클로즈업)
+7.550~11.200 2장면  카드 `육수 / yuksu / Bones and meat simmer for hours to make the broth.`
+                     음성 (영) 같은 문장 + (한) `육수`                                        vid2 0.3~ (냄비에서 끓는 육수와 김)
+11.200~15.250 3장면 카드 `고명 / gomyeong / Green onions and meat go on top, just before serving.`
+                     음성 (영) 같은 문장 + (한) `고명`                                        vid3 0.3~ (그릇 위에 대파 올리기)
+15.250~19.100 4장면 카드 `해장 / haejang / Koreans eat it in the morning, or after a long night out.`
+                     음성 (영) 같은 문장 + (한) `해장`                                        vid4 0.4~ (숟가락으로 국밥 떠 먹기)
+19.100~21.250 엔딩   카드 `In Korea — gukbap.` / `With kimchi or without? A or B 👇`
+                     음성 `So: with kimchi, or without?`                                      vid0 0.0~ (훅과 같은 클립 → 루프)
+
+## vid0 — 식탁 위 김 오르는 국밥 그릇들 (Pexels, 2160x3840 세로 원본 → 1080x1920 30fps)
+  출처: Pexels / Annushka Ahuja (ID 8051346) — 'Steaming Bowls of Soup on a Table'
+  원본 페이지: https://www.pexels.com/video/steaming-bowls-of-soup-on-a-table-8051346/
+  받은 파일: https://www.pexels.com/download/video/8051346/ (22.5MB)
+  원본 스펙(ffprobe): 2160×3840 · 10.01초 · 23.976fps → scale 1080x1920 + fps 30 (crf 21)
+  사용: 0.0~2.5(훅), 19.1~21.25(엔딩=루프)
+  프레임 확인(1초 간격 10프레임): 나무 식탁 위 흰 그릇 여러 개에 국밥이 담겨 김을 내뿜는다. 밥알·다진 고기·대파가 보인다.
+    왼쪽 뒤로 갈색 와인병·노란 물컵이 배경에 흐리게 보이고, 글자·상호·가격표·워터마크 0. 사람 얼굴 0.
+  라이선스: Pexels License — 상업적 사용·편집 무료, 출처 표기 의무 없음
+
+## vid1 — 행주에 감싼 그릇을 드는 국밥 클로즈업 (Pexels, 2160x3840 세로 원본 → 1080x1920 30fps)
+  출처: Pexels / Annushka Ahuja (ID 8051344) — 'Hot Food in a Bowl'
+  원본 페이지: https://www.pexels.com/video/hot-food-in-a-bowl-8051344/
+  받은 파일: https://www.pexels.com/download/video/8051344/ (22.9MB)
+  원본 스펙(ffprobe): 2160×3840 · 10.01초 · 23.976fps → scale 1080x1920 + fps 30 (crf 21)
+  사용: 0.2~5.25(1장면)
+  프레임 확인(1초 간격 10프레임): 흰 줄무늬 행주에 감싼 흰 그릇을 두 손으로 들고 있다. 그릇 안에 밥알이 든 맑은 국물,
+    다진 고기·대파·새우가 올라가 있다. 사람 얼굴 0(손·팔만) · 글자·상호 0 · 워터마크 0.
+  라이선스: Pexels License
+
+## vid2 — 냄비에서 끓는 육수 (Pexels, 2160x3840 세로 원본 → 1080x1920 30fps)
+  출처: Pexels / Annushka Ahuja (ID 8051335) — 'Steam From a Pot'
+  원본 페이지: https://www.pexels.com/video/steam-from-a-pot-8051335/
+  받은 파일: https://www.pexels.com/download/video/8051335/ (23.3MB)
+  원본 스펙(ffprobe): 2160×3840 · 10.01초 · 23.976fps → scale 1080x1920 + fps 30 (crf 21)
+  사용: 0.3~3.95(2장면)
+  프레임 확인(1초 간격 10프레임): 가스레인지 위 검은 냄비에서 육수가 보글거리며 김을 내뿜는다. 배경은 흰 주방 벽·가스레인지.
+    사람 얼굴 0 · 글자·상호·브랜드 0 · 워터마크 0.
+  라이선스: Pexels License
+
+## vid3 — 그릇 위에 대파 올리기 (Pexels, 2160x3840 세로 원본 → 1080x1920 30fps)
+  출처: Pexels / Annushka Ahuja (ID 8051993) — 'Putting Green Onions on a Soup'
+  원본 페이지: https://www.pexels.com/video/putting-green-onions-on-a-soup-8051993/
+  받은 파일: https://www.pexels.com/download/video/8051993/ (24.2MB)
+  원본 스펙(ffprobe): 2160×3840 · 10.01초 · 23.976fps → scale 1080x1920 + fps 30 (crf 21)
+  사용: 0.3~4.35(3장면)
+  프레임 확인(1초 간격 10프레임): 나무 식탁 위 흰 그릇에 담긴 국밥 위로 손이 대파 썰기를 올린다. 뒤로 가스레인지·냄비·
+    그릇 여러 개. 8초 이후 인물의 얼굴 가장자리가 화면에 들어오므로 0.3~4.4초 구간만 사용. 글자·상호·워터마크 0.
+  라이선스: Pexels License
+
+## vid4 — 숟가락으로 국밥 떠 먹기 (Pexels, 2160x3840 세로 원본 → 1080x1920 30fps)
+  출처: Pexels / Annushka Ahuja (ID 8051393) — 'Cooked Food on a Bowl'
+  원본 페이지: https://www.pexels.com/video/cooked-food-on-a-bowl-8051393/
+  받은 파일: https://www.pexels.com/download/video/8051393/ (25.3MB)
+  원본 스펙(ffprobe): 2160×3840 · 10.01초 · 23.976fps → scale 1080x1920 + fps 30 (crf 21)
+  사용: 0.4~4.25(4장면)
+  프레임 확인(1초 간격 10프레임): 식탁 위 흰 그릇에서 숟가락으로 밥과 국물을 떠 올려 먹으려는 클로즈업. 물컵 두 개와
+    꽃무늬 테이블 매트. 인물의 흐린 어깨·팔·머리카락만 보이고 얼굴 0 · 글자·상호 0 · 워터마크 0.
+  라이선스: Pexels License
+
+## 음성
+- Google AI Studio `gemini-3.8-flash-tts` `Charon` — **1회 호출로 6줄 일괄 생성**(오늘 다른 작업과 키 공유 감안)
+  후 무음 구간(silencedetect -35dB d=0.2)으로 6개(v0~v5)로 분할 — 22.85초 원본 → v0 2.60 · v1 5.44 · v2 3.80 · v3 4.28 · v4 4.02 · v5 2.09
+- 사전 생성본 `episodes/ep035/voice/v0~v5.wav` (2026-12-25 22:23 KST)
+- `voice_tempo` 1.15 (tempo 후 실측: v0 2.27s · v1 4.74s · v2 3.31s · v3 3.71s · v4 3.51s · v5 1.83s)
+- 최종: **-14.57 LUFS** (loudnorm 측정 input_i -14.57, 2패스 loudnorm I=-14, TP=-2.5, LRA=7) · 피크 **-2.4 dBFS** · TP -2.37 dBTP · AAC 192k · 루프형 엔딩
+
+## QA (프레임 육안 검수, 2026-12-25)
+- `qa/frame_sheet.jpg` — 0.5초 간격 21프레임(0.5~20.5s) 시간표시 시트. 전 구간 `IN KOREA` 배지(y=330) 정상, 카드 잘림·겹침 없음.
+- `qa/q01~q21.jpg` — 0~20초 1초 간격 원본 프레임, `qa/full_0.0/6.0/12.0/21.0.jpg` — 대표 4프레임.
+- `qa/clip0~4_grid.jpg` — 원본 클립 1초 간격 그리드(소스 확인용).
+- 사람 얼굴: vid0·vid1·vid2는 얼굴 0(손·팔·그릇만). vid3은 8초 이후 얼굴 가장자리가 들어와 0.3~4.4초 구간만 사용, vid4는 흐린 머리카락·어깨만.
+  상호·가격표·브랜드 글자 0 · 워터마크 0. AI 생성 이미지 0장. Pexels 31801688 미사용.
+- 훅(0.0s) → 엔딩(19.1s~) 같은 클립(vid0 0.0~)으로 이어져 자연스럽게 루프.
+- 오디오: 0 dB 샘플 0, 피크 -2.4 dBFS.
+
+## 발행·증빙 (2026-12-25 22:31 KST경)
+- 공개 URL: https://youtube.com/shorts/0MG_RRooyno (동영상 ID `0MG_RRooyno`)
+- 게시 클릭 22:31:27 KST → 게시 완료 대화상자 ~22:31:31 KST / 게시일 2026. 12. 25.
+- 공개·아동용 아님·유료 프로모션 아니요·AI 사용 아니요(OFF) / 동영상 언어 영어 / HD 완료(표준·고화질)
+- 자막 8개 언어 게시(en 직접 업로드 + vi·id·es·pt·ar·fil·hi) / ja는 제목·설명만
+- 제목·설명 번역 8개 언어 게시(vi·es·ar·id·ja·pt·fil·hi) — 외국어 메타 한글 0자 확인
+- 첫 댓글 `With kimchi or without? A or B 👇` 게시·상단 고정(22:46 KST, "@ChopstickClub님이 고정함" 확인)
+- 증빙: `ep035/screenshots/02_details_public_audience.png` · `03_ai_promo_off_advanced_settings.png` · `04_translations_8langs.png` · `05_public_shorts_playing.png` · `06_pinned_comment.png` · `07_qa_frame_sheet.jpg`
+- 24시간 실측 기준 시각: **2026-12-26 22:31 KST 이후**

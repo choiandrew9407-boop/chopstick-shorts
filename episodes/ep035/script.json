@@ -1,0 +1,168 @@
+{
+  "id": "ep035",
+  "status": "BUILD 2026-12-25 — 국밥 (Gukbap, Korean rice soup) / 대본·스톡·빌드·업로드 = 피클 (C형 훅, 12-09 대표 결정 상시 승인)",
+  "title_en": "Why do Koreans eat rice inside their soup? 🍚 #shorts",
+  "description_en": "In Korea, gukbap is a bowl of hot soup with rice already in it. Bones and meat simmer for hours for the broth, and green onions and meat go on top. It is eaten for breakfast or as a hangover cure after a long night. With kimchi or without? A or B 👇\n\nStock footage: Pexels (free license)\n\n#koreanfood #gukbap #koreansoup #korea #shorts",
+  "hashtags": [
+    "#koreanfood",
+    "#gukbap",
+    "#koreansoup",
+    "#korea",
+    "#shorts"
+  ],
+  "hook_en": "Why do Koreans eat rice inside their soup?",
+  "hook_sub_en": "Why do Koreans eat rice inside their soup?",
+  "badge": "IN KOREA",
+  "hook_vi": "Vì sao người Hàn Quốc ăn cơm trong bát canh?",
+  "hook_id": "Kenapa orang Korea makan nasi di dalam sup?",
+  "hook_es": "¿Por qué los coreanos comen arroz dentro de la sopa?",
+  "hook_pt": "Por que os coreanos comem arroz dentro da sopa?",
+  "hook_ar": "لماذا يأكل الكوريون الأرز داخل الحساء؟",
+  "hook_fil": "Bakit kumakain ng kanin sa loob ng sabaw ang mga Koreano?",
+  "hook_hi": "कोरियाई लोग सूप के अंदर चावल क्यों खाते हैं?",
+  "hook_ja": "韓国人はなぜスープの中にご飯を入れて食べるの？",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "Why do Koreans eat rice inside their soup?"
+    }
+  ],
+  "hook_bg": "bapsang",
+  "hook_video": "vid0.mp4",
+  "hook_video_ss": 0.0,
+  "hook_dur": 2.5,
+  "particles": "none",
+  "voice_tempo": 1.15,
+  "scenes": [
+    {
+      "ko": "국밥",
+      "roman": "gukbap",
+      "en": "Gukbap means soup rice: hot broth with rice already in the bowl.",
+      "sub_en": "Gukbap means soup rice: hot broth with rice already in the bowl.",
+      "sub_vi": "Gukbap nghĩa là cơm canh: nước dùng nóng với cơm đã có sẵn trong bát.",
+      "sub_id": "Gukbap berarti nasi sup: kuah panas dengan nasi yang sudah ada di mangkuk.",
+      "sub_es": "Gukbap significa arroz con sopa: caldo caliente con arroz ya servido en el cuenco.",
+      "sub_pt": "Gukbap significa arroz com sopa: caldo quente com arroz já servido na tigela.",
+      "sub_ar": "غوكباب تعني أرز الحساء: مرق ساخن مع الأرز الجاهز في الوعاء.",
+      "sub_fil": "Ang gukbap ay nangangahulugang kanin na may sabaw: mainit na sabaw na may kanin na sa loob ng mangkok.",
+      "sub_hi": "गुकबाप का अर्थ है सूप-चावल: गरम शोरबे में पहले से चावल डला हुआ।",
+      "sub_ja": "クッパはスープご飯。熱いスープにご飯が入った料理です。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Gukbap means soup rice: hot broth with rice already in the bowl."
+        },
+        {
+          "lang": "ko",
+          "text": "국밥"
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 0.2,
+      "dur": 5.05
+    },
+    {
+      "ko": "육수",
+      "roman": "yuksu",
+      "en": "Bones and meat simmer for hours to make the broth.",
+      "sub_en": "Bones and meat simmer for hours to make the broth.",
+      "sub_vi": "Xương và thịt được ninh nhiều giờ để ra nước dùng.",
+      "sub_id": "Tulang dan daging direbus berjam-jam untuk membuat kuahnya.",
+      "sub_es": "Huesos y carne se cuecen a fuego lento durante horas para hacer el caldo.",
+      "sub_pt": "Ossos e carne cozinham por horas para fazer o caldo.",
+      "sub_ar": "تُطبخ العظام واللحم ببطء لساعات لصنع المرق.",
+      "sub_fil": "Pinapakuluan nang ilang oras ang buto at karne para makuha ang sabaw.",
+      "sub_hi": "शोरबा बनाने के लिए हड्डियाँ और मांस घंटों तक धीमी आँच पर पकते हैं।",
+      "sub_ja": "骨と肉を何時間も煮込んでスープを取ります。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Bones and meat simmer for hours to make the broth."
+        },
+        {
+          "lang": "ko",
+          "text": "육수"
+        }
+      ],
+      "video": "vid2.mp4",
+      "video_ss": 0.3,
+      "dur": 3.65
+    },
+    {
+      "ko": "고명",
+      "roman": "gomyeong",
+      "en": "Green onions and meat go on top, just before serving.",
+      "sub_en": "Green onions and meat go on top, just before serving.",
+      "sub_vi": "Hành lá và thịt được rắc lên trên ngay trước khi dọn ra.",
+      "sub_id": "Daun bawang dan daging ditaruh di atasnya tepat sebelum disajikan.",
+      "sub_es": "Cebolleta y carne se sirven encima justo antes de comer.",
+      "sub_pt": "Cebolinha e carne vão por cima, logo antes de servir.",
+      "sub_ar": "يوضع البصل الأخضر واللحم فوقه قبل التقديم مباشرة.",
+      "sub_fil": "Nilalagyan ng dahon ng sibuyas at karne sa ibabaw bago ihain.",
+      "sub_hi": "परोसने से ठीक पहले ऊपर हरी प्याज़ और मांस डाला जाता है।",
+      "sub_ja": "食べる直前に、上からわけぎと肉をのせます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Green onions and meat go on top, just before serving."
+        },
+        {
+          "lang": "ko",
+          "text": "고명"
+        }
+      ],
+      "video": "vid3.mp4",
+      "video_ss": 0.3,
+      "dur": 4.05
+    },
+    {
+      "ko": "해장",
+      "roman": "haejang",
+      "en": "Koreans eat it in the morning, or after a long night out.",
+      "sub_en": "Koreans eat it in the morning, or after a long night out.",
+      "sub_vi": "Người Hàn Quốc ăn nó vào buổi sáng, hoặc sau một đêm dài quá chén.",
+      "sub_id": "Orang Korea memakannya di pagi hari, atau setelah malam yang panjang.",
+      "sub_es": "Los coreanos lo comen por la mañana o después de una larga noche.",
+      "sub_pt": "Os coreanos comem no café da manhã ou depois de uma longa noite.",
+      "sub_ar": "يأكله الكوريون في الصباح، أو بعد ليلة طويلة خارج المنزل.",
+      "sub_fil": "Kinakain ito ng mga Koreano sa umaga, o pagkatapos ng mahabang gabi.",
+      "sub_hi": "कोरियाई लोग इसे सुबह, या लंबी रात बाहर बिताने के बाद खाते हैं।",
+      "sub_ja": "韓国人は朝ごはんに、または長い夜のあとに食べます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Koreans eat it in the morning, or after a long night out."
+        },
+        {
+          "lang": "ko",
+          "text": "해장"
+        }
+      ],
+      "video": "vid4.mp4",
+      "video_ss": 0.4,
+      "dur": 3.85
+    }
+  ],
+  "cta": {
+    "en": "In Korea — gukbap.",
+    "like": "With kimchi or without? A or B 👇",
+    "sub_en": "So: with kimchi, or without?",
+    "sub_vi": "Vậy: ăn kèm kimchi hay không?",
+    "sub_id": "Jadi: dengan kimchi atau tanpa?",
+    "sub_es": "Entonces: ¿con kimchi o sin kimchi?",
+    "sub_pt": "Então: com kimchi ou sem?",
+    "sub_ar": "إذن: مع الكيمتشي أم بدونه؟",
+    "sub_fil": "Kaya: may kimchi o wala?",
+    "sub_hi": "तो, किमची के साथ या बिना?",
+    "sub_ja": "キムチあり？なし？",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "So: with kimchi, or without?"
+      }
+    ],
+    "video": "vid0.mp4",
+    "video_ss": 0.0,
+    "dur": 2.15
+  }
+}
