@@ -93,14 +93,14 @@ Stock footage: Pexels (free license)
 ## 자막 8개 언어
 | 언어 | 파일 | 상태 |
 |---|---|---|
-| 영어 en | ep036.en.srt (자동 자막 대신 직접 업로드) | ⏳ |
-| 베트남어 vi | ep036.vi.srt | ⏳ |
-| 인도네시아어 id | ep036.id.srt | ⏳ |
-| 스페인어 es | ep036.es.srt | ⏳ |
-| 포르투갈어(브라질) pt | ep036.pt.srt | ⏳ |
-| 아랍어 ar | ep036.ar.srt | ⏳ |
-| 필리핀어 fil | ep036.fil.srt | ⏳ |
-| 힌디어 hi | ep036.hi.srt | ⏳ |
+| 영어 en | ep036.en.srt (자동 자막 대신 직접 업로드) | 미게시 — 파일 업로드 "선택한 파일을 파싱할 수 없습니다" 오류(ep035.en.srt 포함 동일) |
+| 베트남어 vi | ep036.vi.srt | 미게시 |
+| 인도네시아어 id | ep036.id.srt | 미게시 |
+| 스페인어 es | ep036.es.srt | 미게시 |
+| 포르투갈어(브라질) pt | ep036.pt.srt | 미게시 |
+| 아랍어 ar | ep036.ar.srt | 미게시 |
+| 필리핀어 fil | ep036.fil.srt | 미게시 |
+| 힌디어 hi | ep036.hi.srt | 미게시 |
 | 일본어 ja | – | 자막 없음(제목·설명만 게시) |
 
 ## 구성 (실측 21.30초)
@@ -114,7 +114,9 @@ Stock footage: Pexels (free license)
 | 18.811~21.292 엔딩 | `In Korea — bingsu.` / `Red beans or mango? A or B 👇` | So: red beans, or mango? |
 
 ## 첫 댓글
-`Red beans or mango? A or B 👇` — 링크·해시태그 없음, ⏳ 고정 대기
+`Red beans or mango? A or B 👇` — 링크·해시태그 없음, 미게시(브라우저 프록시 장애로 보류)
 
-## 발행 결과
-⏳ (업로드 진행 중)
+## 발행 결과 (미완료 — 2026-12-26 23:31 KST 기준)
+- **YouTube Studio에 동영상 업로드 및 세부정보 입력 완료**: 제목·설명·아동용 아님·유료 프로모션 아니요·AI 사용 아니요(OFF) → 동영상 ID **`EShXshlxIBk`** (https://youtube.com/shorts/EShXshlxIBk), 22:33 KST경 **비공개 초안** 상태로 저장. 공개 상태 라디오·게시 버튼은 아직 누르지 않음.
+- **미완료**: 자막 트랙 게시(8개 언어), 제목·설명 번역 8개 언어, 공개 게시, 고정 댓글, 증빙 캡처(01·02·04·05·06), 틱톡·노션(원래 범위 밖).
+- **막힌 경위**: 자막 추가 → 파일 업로드 → "타이밍 포함" → 계속 → srt 첨부에서 "선택한 파일을 파싱할 수 없습니다"가 반복돼(ep036.en.srt, ep035.en.srt 검증본, ASCII 단일행 srt 모두 동일 실패) 자막 트랙을 게시하지 못했다. 자동 동기화(스크립트 붙여넣기)도 "자막 트랙을 업데이트할 수 없습니다"로 실패. 그 직후(22:40 KST경부터) 원격 브라우저 네트워크가 모든 사이트에서 `ERR_TUNNEL_CONNECTION_FAILED`로 끊겨 23:31 KST까지 복구되지 않아 공개·번역·댓글·캡처를 진행하지 못했다.
