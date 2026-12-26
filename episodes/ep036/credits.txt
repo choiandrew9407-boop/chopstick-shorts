@@ -1,0 +1,85 @@
+ep036 — 빙수 (Bingsu, Korean shaved ice) (한국 음식 편, 2026-12-26)
+수집·빌드: 2026-12-26 (Asia/Seoul) · 무료 실사 스톡만 사용 (AI 이미지 0장, Google Flow 미사용)
+대본: 피클 (C형 훅 = 호기심 질문형, 12-09 대표 결정 상시 승인) → 빌드·검수·업로드
+
+## 메뉴 선정 — 브리프 후보(냉면·잡채·짜장면·삼계탕·빙수·칼국수) 중 프레임 확인으로 한국 빙수 세트 실사가 확인되는 빙수(Bingsu)로 확정
+- **냉면(Naengmyeon)**: Pexels `naengmyeon`·`수제비`·`korean noodles` 검색 — 일반 국수·라면·수프 클립뿐(한국 냉면 0건). Pixabay도 0건(ep033·ep035에서도 0건 확인). → 제외.
+- **잡채(Japchae)**: Pexels `japchae` — 사진 2건(2612344·8935153)뿐, 영상 0건. Pixabay `japchae` 영상 0건. Pexels `36220727`('Stir-Frying Noodles in a Wok')은 밀가루 얇은 면이라 당면 잡채 아님. → 제외.
+- **짜장면(Jajangmyeon)**: Pexels `jajangmyeon`·`black bean noodles` — 사진(5339076·32014945)뿐, 영상 0건. `12837558`('Man Stirring Noodles with Chopsticks')은 갈색 국물 면이라 짜장 아님. → 제외.
+- **삼계탕(Samgyetang)**: Pexels `samgyetang`·`ginseng chicken soup` — 사진(37614802)뿐, 영상은 일반 치킨 수프(`29526816` 폴란드 촬영 'Fresh Chicken Soup in a Steel Pot'), 한국 삼계탕 0건. → 제외.
+- **칼국수(Kalguksu)**: Pexels `kalguksu`·`korean noodle soup` — `9984065`는 캡션이 "Korean noodle soup"이지만 프레임 확인 결과 부대찌개(스팸·베이크드빈·라면)였고, 잔치국수·칼국수 실사 0건. → 제외.
+- **수제비(Sujebi)**: Pexels `6149374`(USHIN BUM, 'Heat Evaporation of Korean Soup', 캡션 "authentic Korean sujebi soup") 1편 확인. 1920×1080 가로 정적 1컷뿐이라 장면 구성이 어려워 예비. → 제외.
+- **김치·된장찌개·부대찌개·만두·찹쌀도넛·떡국 등**: 김치는 ep026·ep030에서 사용, 된장찌개·만두·사진뿐, 부대찌개는 위 9984065 1컷뿐(라면 사리 중심), 찹쌀도넛(11999080)은 단일 컷. → 제외.
+- **빙수(Bingsu) 확정**: Pexels `bingsu` 검색에서 **Anh Nguyen의 빙수 세트 3컷**(1920×1080 가로, 30fps, 2026-06-19 게시)이 확인됐다. 원본 페이지 태그에 `Korean Street Food`·`Matcha Powder`가 있고, 프레임을 직접 열어 보면 **우유 얼음(눈꽃 빙수)에 팥·인절미 떡 고명·콘플레이크·생크림, 녹차 잔과 숟가락이 놓인 나무 쟁반**으로 한국 카페 빙수 구성임이 확인된다.
+  - Pexels **Anh Nguyen** (ID `38192804`) — 'Delicious Matcha Dessert with Sweet Red Beans' — 눈높이에서 본 빙수 한 그릇 (훅·엔딩 루프).
+  - Pexels **Anh Nguyen** (ID `38192805`) — 'Delicious Matcha Dessert with Toppings Pouring' — 작은 주전자에서 녹차 시럽이 빙수 위로 내려지는 장면.
+  - Pexels **Anh Nguyen** (ID `38192797`) — 'Delicious Matcha Shaved Ice Dessert' — 위에서 내려다본 같은 빙수 한 그릇(고명이 모두 보임).
+  - 세 원본 모두 16:9 1920×1080 30fps이며 세로 9:16 크롭·줌(1.17배)으로 5컷(vid0~vid4)을 구성, 21.30초 루프형 엔딩에 맞췄다.
+  - ⚠️ 참고(판단 근거): 업로더의 제목·캡션은 "matcha dessert / matcha shaved ice"로만 적혀 있어 "빙수"라는 단어는 없다. 프레임에서 한국식 빙수 구성(우유 눈꽃 얼음·팥·인절미 떡·콘플레이크·녹차 잔 세트)을 눈으로 확인했고 Pexels 태그에 `Korean Street Food`가 붙어 있어 한국 빙수로 판단했다. 녹차(말차) 맛이라는 점은 영상·메타에 그대로 반영했다.
+- 후보 — 쓰지 않음: Pexels `38274391`(frank minjarez, 'Refreshing Mango Shaved Ice Dessert', 1080×1918 세로 12초) — 망고 얼음빙수지만 한국 빙수라는 표시가 없어 제외. Pexels `41559237`(Mariano Quintero, 길거리 면도얼음) — 한국과 무관한 동남아 길거리. Pexels `10944223`('Close Up on Adding Sauce to Snow in Bowl') — 눈 위에 시럽 붓는 장면이라 무관. Pexels `32636776`(유리그릇 망고 디저트) — 빙수 아님. Pexels `31801688` — 브리프 지정 금지. 이전 편 사용 클립(35196990·4768006·30729530·35510473·11588425·8051346·8051344·8051335·8051993·8051393·39044463·37122144·17598915·19810469·29117384·133987 등) — 재사용 안 함.
+
+## 구성 (실측 21.30초)
+0.000~3.050  훅      카드 `Why do Koreans put sweet beans on shaved ice?` / 음성 같은 문장     vid0 0.0~ (눈높이 빙수 한 그릇)
+3.050~8.070  1장면   카드 `빙수 / bingsu / Bingsu is Korea's summer dessert: milk ice shaved into snow.`
+                     음성 (영) 같은 문장 + (한) `빙수`                                      vid1 0.2~ (위에서 내려다본 빙수)
+8.070~11.990 2장면   카드 `팥 / pat / Sweet red beans go on top, soft and slightly warm.`
+                     음성 (영) 같은 문장 + (한) `팥`                                        vid2 0.3~ (1.17배 줌: 팥)
+11.990~15.850 3장면  카드 `떡 / tteok / Chewy rice cakes and crunchy cornflakes go on top too.`
+                     음성 (영) 같은 문장 + (한) `떡`                                        vid3 0.3~ (1.17배 줌: 떡·크림)
+15.850~18.811 4장면  카드 `시럽 / siryeop / Green tea syrup is poured over the whole bowl.`
+                     음성 (영) 같은 문장 + (한) `시럽`                                      vid4 0.4~ (녹차 시럽 붓기)
+18.811~21.292 엔딩   카드 `In Korea — bingsu.` / `Red beans or mango? A or B 👇`
+                     음성 `So: red beans, or mango?`                                        vid0 0.0~ (훅과 같은 클립 → 루프)
+
+## vid0 — 눈높이 빙수 한 그릇 (Pexels, 1920x1080 가로 원본 → 9:16 크롭 + 1.78배 업스케일)
+  출처: Pexels / Anh Nguyen (ID 38192804) — 'Delicious Matcha Dessert with Sweet Red Beans'
+  원본 페이지: https://www.pexels.com/video/delicious-matcha-dessert-with-sweet-red-beans-38192804/
+  받은 파일: https://www.pexels.com/download/video/38192804/ (3.2MB)
+  원본 스펙(ffprobe): 1920×1080 · 6.13초 · 30fps → crop=608:1080:656:0 + scale 1080x1920(lanczos) + fps 30 (crf 19)
+  사용: 0.0~3.05(훅), 18.81~21.29(엔딩=루프)
+  프레임 확인(0.5초 간격 6프레임): 나무 쟁반 위 흰 그릇에 초록빛 우유 얼음(눈꽃 빙수)이 산처럼 올라가 있고,
+    위에 생크림·녹차 가루, 왼쪽에 팥, 가운데 노란 인절미 떡 고명, 오른쪽에 콘플레이크가 보인다.
+    왼쪽 아래 녹차 잔, 오른쪽 아래 숟가락 두 개. 사람 얼굴 0 · 글자·상호·가격표 0 · 워터마크 0.
+  라이선스: Pexels License — 상업적 사용·편집 무료, 출처 표기 의무 없음
+
+## vid1 — 위에서 내려다본 빙수 (Pexels 38192797 원본 → 9:16 크롭)
+  출처: Pexels / Anh Nguyen (ID 38192797) — 'Delicious Matcha Shaved Ice Dessert'
+  원본 페이지: https://www.pexels.com/video/delicious-matcha-shaved-ice-dessert-38192797/
+  받은 파일: https://www.pexels.com/download/video/38192797/ (3.5MB)
+  원본 스펙(ffprobe): 1920×1080 · 6.70초 · 30fps → crop=608:1080:676:0 + scale 1080x1920(lanczos) + fps 30 (crf 19)
+  사용: 0.2~5.22(1장면)
+  프레임 확인(0.5/2.5/4.5/6.0초): 위에서 내려다본 같은 빙수 그릇. 생크림·팥·흰 떡 큐브·노란 떡 고명·콘플레이크가
+    한 화면에 보이고 오른쪽에 숟가락, 왼쪽 아래 녹차 잔. 사람 얼굴 0 · 글자·상호 0 · 워터마크 0.
+  라이선스: Pexels License
+
+## vid2 — 1.17배 줌: 팥 (Pexels 38192797 원본에서 crop=520:924:560:60 → scale 1080x1920 + fps 30)
+  출처: Pexels / Anh Nguyen (ID 38192797) — 같은 원본의 팥·떡 클로즈업
+  사용: 0.3~4.22(2장면)
+  프레임 확인: 왼쪽 아래 팥 알갱이와 가운데 떡 고명이 크게 잡힌다.
+
+## vid3 — 1.17배 줌: 떡·크림 (Pexels 38192804 원본에서 crop=520:924:830:88 → scale 1080x1920 + fps 30)
+  출처: Pexels / Anh Nguyen (ID 38192804) — 같은 원본의 떡 고명·생크림 클로즈업
+  사용: 0.3~4.16(3장면)
+  프레임 확인: 노란 떡 고명 네 조각과 그 위 생크림·녹차 가루, 오른쪽 콘플레이크가 크게 잡힌다.
+
+## vid4 — 녹차 시럽 붓기 (Pexels 38192805 원본 → 9:16 크롭)
+  출처: Pexels / Anh Nguyen (ID 38192805) — 'Delicious Matcha Dessert with Toppings Pouring'
+  원본 페이지: https://www.pexels.com/video/delicious-matcha-dessert-with-toppings-pouring-38192805/
+  받은 파일: https://www.pexels.com/download/video/38192805/ (4.1MB)
+  원본 스펙(ffprobe): 1920×1080 · 6.80초 · 30fps → crop=608:1080:686:0 + scale 1080x1920(lanczos) + fps 30 (crf 19)
+  사용: 0.4~3.36(4장면)
+  프레임 확인(0.4/1.2/2.0/2.8/3.6/4.4초): 작은 주전자가 위에서 녹차 시럽을 빙수 위로 붓고, 시럽이 생크림·
+    떡·팥 위로 흘러내린다. 사람 얼굴 0(손 일부만 화면 위 가장자리에 스침) · 글자·상호 0 · 워터마크 0.
+  라이선스: Pexels License
+
+## 음성
+- Google AI Studio `gemini-3.8-flash-tts` `Charon` — **1회 호출로 6줄 일괄 생성**(24.31초 WAV) → `silencedetect`(-35dB, d=0.2)로 무음 구간을 찾아 v0~v5로 분할
+- 사전 생성본 `episodes/ep036/voice/v0~v5.wav` (2026-12-26 22:27 KST) · `voice_tempo` 1.03
+- 분할 구간(일괄 WAV 초): v0 0.20~3.12(훅) · v1 3.85~8.75(빙수) · v2 9.55~13.32(팥) · v3 14.05~17.78(떡) · v4 18.55~21.42(시럽) · v5 22.03~24.30(엔딩)
+- 최종 믹스: 2패스 `loudnorm(I=-14, TP=-2.5, LRA=7)` + alimiter(-2.5 dBFS) + aresample 44100 · AAC 192k
+
+## 최종 영상 (2026-12-26 22:28 KST 빌드)
+- 21.30초 · 1080×1920 30fps · 12.5MB(12,484,558 bytes) · H.264 4.5Mbps · AAC 181k(nominal 192k)
+- loudnorm input_i **-14.36 LUFS** · input_tp **-2.30 dBFS** · 0 dB 샘플 0
+- `IN KOREA` 태극 금색 배지 y=330 전 구간 고정 · 루프형 엔딩 `In Korea — bingsu.` / `Red beans or mango? A or B 👇`
+- QA: `qa/frame_sheet.jpg`(1초 간격 21프레임) + `q01~q21.jpg`·`full_*.jpg` 육안 검수 — 배지·카드 정상, 잘림·겹침 없음, 얼굴 0, 화면 글자·상호·워터마크 0

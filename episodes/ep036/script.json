@@ -1,0 +1,168 @@
+{
+  "id": "ep036",
+  "status": "BUILD 2026-12-26 — 빙수 (Bingsu, Korean shaved ice) / 대본·스톡·빌드·업로드 = 피클 (C형 훅, 12-09 대표 결정 상시 승인)",
+  "title_en": "Why do Koreans put sweet beans on shaved ice? 🍧 #shorts",
+  "description_en": "In Korea, bingsu is a bowl of milk ice shaved into snow. Sweet red beans, chewy rice cakes and crunchy cornflakes go on top, and green tea syrup is poured over the whole bowl. It is eaten in summer, often shared with friends. Red beans or mango? A or B 👇\n\nStock footage: Pexels (free license)\n\n#koreanfood #bingsu #koreandessert #korea #shorts",
+  "hashtags": [
+    "#koreanfood",
+    "#bingsu",
+    "#koreandessert",
+    "#korea",
+    "#shorts"
+  ],
+  "hook_en": "Why do Koreans put sweet beans on shaved ice?",
+  "hook_sub_en": "Why do Koreans put sweet beans on shaved ice?",
+  "badge": "IN KOREA",
+  "hook_vi": "Vì sao người Hàn Quốc cho đậu ngọt lên đá bào?",
+  "hook_id": "Kenapa orang Korea menaruh kacang manis di atas es serut?",
+  "hook_es": "¿Por qué los coreanos ponen judías dulces sobre el hielo raspado?",
+  "hook_pt": "Por que os coreanos colocam feijão doce no gelo raspado?",
+  "hook_ar": "لماذا يضع الكوريون الفاصولياء الحلوة على الثلج المجروش؟",
+  "hook_fil": "Bakit nilalagyan ng matamis na beans ang shaved ice ng mga Koreano?",
+  "hook_hi": "कोरियाई लोग बर्फ़ के टुकड़ों पर मीठी फलियाँ क्यों डालते हैं?",
+  "hook_ja": "韓国人はなぜかき氷に甘い小豆をのせるの？",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "Why do Koreans put sweet beans on shaved ice?"
+    }
+  ],
+  "hook_bg": "bapsang",
+  "hook_video": "vid0.mp4",
+  "hook_video_ss": 0.0,
+  "hook_dur": 3.05,
+  "particles": "none",
+  "voice_tempo": 1.03,
+  "scenes": [
+    {
+      "ko": "빙수",
+      "roman": "bingsu",
+      "en": "Bingsu is Korea's summer dessert: milk ice shaved into snow.",
+      "sub_en": "Bingsu is Korea's summer dessert: milk ice shaved into snow.",
+      "sub_vi": "Bingsu là món tráng miệng mùa hè của Hàn Quốc: đá sữa bào mịn như tuyết.",
+      "sub_id": "Bingsu adalah hidangan penutup musim panas Korea: es susu diserut seperti salju.",
+      "sub_es": "El bingsu es el postre de verano de Corea: hielo de leche raspado como nieve.",
+      "sub_pt": "O bingsu é a sobremesa de verão da Coreia: gelo de leite raspado como neve.",
+      "sub_ar": "البينغسو حلوى الصيف في كوريا: ثلج الحليب يُجرش كالثلج المتساقط.",
+      "sub_fil": "Ang bingsu ay pampalamig ng tag-init sa Korea: gatas na yelo na ginadgad na parang niyebe.",
+      "sub_hi": "बिंगसु कोरिया की गर्मियों की मिठाई है: दूध की बर्फ़, बर्फ़ की तरह बारीक कद्दूकस।",
+      "sub_ja": "ピンスは韓国の夏のデザート。牛乳の氷を雪のように細かく削ります。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Bingsu is Korea's summer dessert: milk ice shaved into snow."
+        },
+        {
+          "lang": "ko",
+          "text": "빙수"
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 0.2,
+      "dur": 5.02
+    },
+    {
+      "ko": "팥",
+      "roman": "pat",
+      "en": "Sweet red beans go on top, soft and slightly warm.",
+      "sub_en": "Sweet red beans go on top, soft and slightly warm.",
+      "sub_vi": "Đậu đỏ ngọt được rắc lên trên, mềm và hơi ấm.",
+      "sub_id": "Kacang merah manis ditaruh di atasnya, lembut dan agak hangat.",
+      "sub_es": "Por encima van judías rojas dulces, blandas y un poco tibias.",
+      "sub_pt": "Feijão vermelho doce vai por cima, macio e levemente morno.",
+      "sub_ar": "تُوضع فوقه الفاصولياء الحمراء الحلوة، طرية ودافئة قليلاً.",
+      "sub_fil": "Nilalagyan ito ng matamis na pulang beans sa ibabaw, malambot at medyo mainit.",
+      "sub_hi": "ऊपर मीठी लाल फलियाँ डाली जाती हैं, नरम और हल्की गरम।",
+      "sub_ja": "上には甘い小豆。やわらかくて、ほんのり温かい。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Sweet red beans go on top, soft and slightly warm."
+        },
+        {
+          "lang": "ko",
+          "text": "팥"
+        }
+      ],
+      "video": "vid2.mp4",
+      "video_ss": 0.3,
+      "dur": 3.92
+    },
+    {
+      "ko": "떡",
+      "roman": "tteok",
+      "en": "Chewy rice cakes and crunchy cornflakes go on top too.",
+      "sub_en": "Chewy rice cakes and crunchy cornflakes go on top too.",
+      "sub_vi": "Bánh gạo dai và ngũ cốc giòn cũng được thêm lên trên.",
+      "sub_id": "Kue beras kenyal dan cornflakes renyah juga ditambahkan.",
+      "sub_es": "También se añaden pastelitos de arroz masticables y copos de maíz crujientes.",
+      "sub_pt": "Bolinhos de arroz macios e flocos de milho crocantes também entram.",
+      "sub_ar": "وتُضاف إليه كعكات الأرز المطاطية ورقائق الذرة المقرمشة.",
+      "sub_fil": "Nilalagyan din ng malambot na rice cake at malutong na cornflakes.",
+      "sub_hi": "चबाने वाली चावल की मिठाई और कुरकुरे कॉर्नफ्लेक्स भी ऊपर डाले जाते हैं।",
+      "sub_ja": "もちもちの餅とカリカリのコーンフレークものせます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Chewy rice cakes and crunchy cornflakes go on top too."
+        },
+        {
+          "lang": "ko",
+          "text": "떡"
+        }
+      ],
+      "video": "vid3.mp4",
+      "video_ss": 0.3,
+      "dur": 3.86
+    },
+    {
+      "ko": "시럽",
+      "roman": "siryeop",
+      "en": "Green tea syrup is poured over the whole bowl.",
+      "sub_en": "Green tea syrup is poured over the whole bowl.",
+      "sub_vi": "Si-rô trà xanh được rưới đều lên cả bát.",
+      "sub_id": "Sirup teh hijau dituangkan ke seluruh mangkuk.",
+      "sub_es": "Se vierte sirope de té verde por todo el cuenco.",
+      "sub_pt": "Xarope de chá verde é despejado sobre toda a tigela.",
+      "sub_ar": "يُسكب شراب الشاي الأخضر فوق الوعاء كله.",
+      "sub_fil": "Binubuhusan ng green tea syrup ang buong mangkok.",
+      "sub_hi": "ऊपर से हरी चाय की चाशनी पूरे कटोरे पर डाली जाती है।",
+      "sub_ja": "緑茶シロップを全体にかけます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Green tea syrup is poured over the whole bowl."
+        },
+        {
+          "lang": "ko",
+          "text": "시럽"
+        }
+      ],
+      "video": "vid4.mp4",
+      "video_ss": 0.4,
+      "dur": 2.96
+    }
+  ],
+  "cta": {
+    "en": "In Korea — bingsu.",
+    "like": "Red beans or mango? A or B 👇",
+    "sub_en": "So: red beans, or mango?",
+    "sub_vi": "Vậy: đậu đỏ hay xoài?",
+    "sub_id": "Jadi: kacang merah atau mangga?",
+    "sub_es": "Entonces: ¿judías rojas o mango?",
+    "sub_pt": "Então: feijão vermelho ou manga?",
+    "sub_ar": "إذن: فاصولياء حمراء أم مانجو؟",
+    "sub_fil": "Kaya: pulang beans o mangga?",
+    "sub_hi": "तो, लाल फलियाँ या आम?",
+    "sub_ja": "小豆？マンゴー？",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "So: red beans, or mango?"
+      }
+    ],
+    "video": "vid0.mp4",
+    "video_ss": 0.0,
+    "dur": 2.48
+  }
+}
