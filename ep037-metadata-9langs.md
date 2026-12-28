@@ -1,6 +1,6 @@
 # ep037 — 부대찌개 (Budae-jjigae, Korean army-base stew) · 9개 언어 메타 · 2026-12-28
 
-- 대본/빌드/검수: 피클 (C형 훅 = 호기심 질문형, 12-09 대표 결정 상시 승인) · YouTube 공개 업로드는 메인 에이전트가 별도 진행 (이 작업은 업로드 대기)
+- 대본/빌드/검수: 피클 (C형 훅 = 호기심 질문형, 12-09 대표 결정 상시 승인) · 2026-12-28 22:25 KST YouTube 공개 업로드 완료 (`https://youtube.com/shorts/S1207kpwOwg`)
 - 영상: **21.37초** · 1080x1920 30fps · 10.3MB · **-14.47 LUFS** · 피크 -2.22 dBFS(0 dB 샘플 0) — 2026-12-28 22:11 KST 빌드
 - 음성: Google AI Studio `gemini-3.8-flash-tts` `Charon` (1회 호출로 6줄 일괄 생성 후 무음 구간 분할) · `voice_tempo` 1.0 · 원본 WAV `episodes/ep037/voice/v0~v5.wav`
 - 실사: Pexels `9984065`(젓가락이 스팸을 국물에 올리기) + `9984067`(치즈·쪽파 얹은 냄비) + `9984062`(젓가락으로 라면 사리 들기) — 宇航 钱, 2160×3840 세로 4K 실사 3컷에 줌 2컷(9984065·9984067 크롭)을 더해 5컷 구성 · AI 이미지 0장 · Google Flow 미사용 · Pexels `31801688` 미사용
@@ -93,15 +93,15 @@ Stock footage: Pexels (free license)
 ## 자막 8개 언어
 | 언어 | 파일 | 상태 |
 |---|---|---|
-| 영어 en | ep037.en.srt (자동 자막 대신 직접 업로드) | ⏳ 업로드 대기 |
-| 베트남어 vi | ep037.vi.srt | ⏳ 업로드 대기 |
-| 인도네시아어 id | ep037.id.srt | ⏳ 업로드 대기 |
-| 스페인어 es | ep037.es.srt | ⏳ 업로드 대기 |
-| 포르투갈어(브라질) pt | ep037.pt.srt | ⏳ 업로드 대기 |
-| 아랍어 ar | ep037.ar.srt | ⏳ 업로드 대기 |
-| 필리핀어 fil (tl) | ep037.fil.srt | ⏳ 업로드 대기 |
-| 힌디어 hi | ep037.hi.srt | ⏳ 업로드 대기 |
-| 일본어 ja | – | 자막 없음(제목·설명만 게시 예정) |
+| 영어 en | ep037.en.srt (자동 자막 대신 직접 업로드) | 2026-12-28 게시 완료 — 원본 `.srt` 파일 업로드("타이밍 포함")·6 cue 확인 후 게시(파싱 오류 없음) |
+| 베트남어 vi | ep037.vi.srt | 2026-12-28 게시 완료 — `.srt` 파일 업로드("타이밍 포함")·6 cue 확인 후 게시 |
+| 인도네시아어 id | ep037.id.srt | 2026-12-28 게시 완료 — `.srt` 파일 업로드("타이밍 포함")·6 cue 확인 후 게시 |
+| 스페인어 es | ep037.es.srt | 2026-12-28 게시 완료 — `.srt` 파일 업로드("타이밍 포함")·6 cue 확인 후 게시 |
+| 포르투갈어(브라질) pt | ep037.pt.srt | 2026-12-28 게시 완료 — `.srt` 파일 업로드("타이밍 포함")·6 cue 확인 후 게시 |
+| 아랍어 ar | ep037.ar.srt | 2026-12-28 게시 완료 — `.srt` 파일 업로드("타이밍 포함")·6 cue 확인 후 게시 |
+| 필리핀어 fil (tl) | ep037.fil.srt | 2026-12-28 게시 완료 — `.srt` 파일 업로드("타이밍 포함")·6 cue 확인 후 게시 |
+| 힌디어 hi | ep037.hi.srt | 2026-12-28 게시 완료 — `.srt` 파일 업로드("타이밍 포함")·6 cue 확인 후 게시 |
+| 일본어 ja | – | 자막 없음(제목·설명만 게시 완료) |
 
 ## 구성 (실측 21.37초)
 | 구간 | 카드 | 음성 |
@@ -113,8 +113,8 @@ Stock footage: Pexels (free license)
 | 15.768~19.232 4장면 | `치즈 / chijeu / Then a slice of cheese melts right over the top.` | (영) 같은 문장 + (한) `치즈` |
 | 19.232~21.367 엔딩 | `In Korea — budae-jjigae.` / `Spam or cheese? A or B 👇` | So: Spam, or cheese? |
 
-## 첫 댓글 (고정용 초안)
-`Spam or cheese? A or B 👇` — 링크·해시태그 없음, ⏳ 게시·고정 대기
+## 첫 댓글 (고정 완료)
+`Spam or cheese? A or B 👇` — 링크·해시태그 없음, 2026-12-28 22:37 KST 게시 직후 고정 완료("@ChopstickClub님이 고정함" 확인)
 
 ## 업로드 설정 요약 (YouTube Studio, 메인 에이전트용)
 - 제목: `Why do Koreans put Spam and cheese inside stew? 🍲 #shorts`
@@ -122,8 +122,15 @@ Stock footage: Pexels (free license)
 - 동영상 언어: 영어 · 카테고리: 인물/블로그 · 아동용 아님 · 유료 프로모션 아니요 · **변경·합성 콘텐츠(AI) 아니요(OFF)**
 - 공개: 공개 · 영어 자막 `out/ep037/ep037.en.srt` 직접 업로드(타이밍 포함) · 번역 8개 언어(vi·id·es·pt·ar·fil·hi·ja, ja는 제목·설명만) · 자막 7개 언어 추가 게시(vi·id·es·pt·ar·fil·hi)
 - 고정 댓글: `Spam or cheese? A or B 👇`
-- 업로드 후 증빙: `ep037/screenshots/`에 `01_channel_content_public.png`, `02_video_details_public.png`, `03_ai_promo_off_advanced_settings.png`, `04_translations_8langs.png`, `05_public_shorts_playing.png`, `06_pinned_comment.png`, `07_qa_frame_sheet.jpg`
+- 업로드 후 증빙: `ep037/screenshots/`에 `01_channel_content_public.png`, `02_video_details_saved.png`, `03_ai_promo_off_advanced_settings.png`, `03_subtitles_en.png`, `04_translations_8langs.png`, `05_public_shorts_playing.png`, `06_pinned_comment.png`, `07_qa_frame_sheet.jpg`
 
-## 발행 결과 ⏳ (업로드 대기 — 2026-12-28 22:15 KST 기준)
-- 영상 파일: `work/chopstick-shorts/out/ep037/ep037.mp4` (21.37초 · 1080×1920 30fps · 10.3MB) · GH 커밋 `cb69463`(main 푸시 완료, CI `Build shorts` run 52302673875 성공) 후 업로드 대기
-- 브리프 지시대로 이 작업에서는 **browser_* 도구를 일절 호출하지 않았다**(다른 백그라운드 작업이 Yaya archive Inc 업로드로 브라우저를 쓰는 중). YouTube 공개 업로드·자막 게시·번역·고정 댓글은 메인 에이전트가 진행한다.
+## 발행 결과 (완료 — 2026-12-28 22:38 KST 기준)
+- **공개 게시**: 2026-12-28 **22:25:08 KST** 게시 클릭 → 22:25 KST "게시된 동영상" 대화상자 확인(게시 날짜 2026. 12. 28.). URL **https://youtube.com/shorts/S1207kpwOwg** (동영상 ID `S1207kpwOwg`, 채널 Chopstick Club @ChopstickClub `UClPLE4OH7jfD0E5aoG6NEzg` — 계정 전환에서 활성 채널이 Yaya archive Inc로 되어 있음을 확인하고 Chopstick Club으로 전환 후 업로드). Studio 콘텐츠 목록 공개 상태 "공개"·게시일 2026. 12. 28. 확인.
+- **설정**: 공개 / 아동용 아님 / 유료 프로모션 아니요 / AI 사용하지 않음(OFF) / 동영상 언어 영어 / 카테고리 인물/블로그.
+- **영어 자막**: `ep037.en.srt` 원본 그대로 파일 업로드("타이밍 포함") 성공 → 6 cue 확인 → "영어 자막이 게시되었습니다." (파싱 오류 없음)
+- **제목·설명 번역 8개 언어 게시**: vi·id·es·pt·ar·fil·hi·ja (위 원문 그대로, 일본어는 제목·설명만)
+- **자막 7개 언어 게시**: vi·id·es·pt·ar·fil·hi 각 1개 (`.srt` 파일 업로드·타이밍 포함, 6 cue 확인 후 게시) / 일본어 자막 없음
+- **첫 고정 댓글**: `Spam or cheese? A or B 👇` — 2026-12-28 22:37 KST경 게시 직후 고정 → "@ChopstickClub님이 고정함" 확인
+- **증빙 스크린샷** (`work/chopstick-shorts/ep037/screenshots/`): `01_channel_content_public.png`, `02_video_details_saved.png`, `03_ai_promo_off_advanced_settings.png`, `03_subtitles_en.png`, `04_translations_8langs.png`, `05_public_shorts_playing.png`, `06_pinned_comment.png`, `07_qa_frame_sheet.jpg`
+- **조회수 스냅샷 (2026-12-28 22:36 KST, Studio 콘텐츠 목록)**: ep037 **7** (공개·게시 12-28·댓글 0) · ep036 **1,134** (12-27) · ep035 **1,203** (12-25) · ep034 **1,228** (12-24) · ep033 **1,208** (12-23) · ep032 **1,240** (12-22) · ep031 **142** (12-21) · ep030 **237** (12-20) · ep029 **980** (12-19) · ep028 **207** (12-18) · ep027 **1,241** (12-17) · ep026 **9** (12-16) · ep025 **1,216** (12-15)
+- **경위**: 2026-12-28 22:22 KST 착수 → YouTube Studio 계정 전환에서 활성 채널이 Yaya archive Inc임을 확인·Chopstick Club으로 전환 → 업로드·설정 → 22:25 공개 → 영어 자막 → 번역 8개 언어·자막 7개 언어 → 22:37 고정 댓글 → 증빙 캡처.
