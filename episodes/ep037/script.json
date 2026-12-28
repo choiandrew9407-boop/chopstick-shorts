@@ -1,0 +1,168 @@
+{
+  "id": "ep037",
+  "status": "BUILD 2026-12-28 — 부대찌개 (Budae-jjigae, Korean army-base stew) / 대본·스톡·빌드 = 피클 (C형 훅, 12-09 대표 결정 상시 승인)",
+  "title_en": "Why do Koreans put Spam and cheese inside stew? 🍲 #shorts",
+  "description_en": "In Korea, budae-jjigae is an army-base stew born after the Korean War. Surplus US Army Spam went straight into the pot, then instant ramen noodles to soak up the spicy broth, and a slice of cheese melted right on top. Spam or cheese? A or B 👇\n\nStock footage: Pexels (free license)\n\n#koreanfood #budaejjigae #koreanstew #korea #shorts",
+  "hashtags": [
+    "#koreanfood",
+    "#budaejjigae",
+    "#koreanstew",
+    "#korea",
+    "#shorts"
+  ],
+  "hook_en": "Why do Koreans put Spam and cheese inside stew?",
+  "hook_sub_en": "Why do Koreans put Spam and cheese inside stew?",
+  "badge": "IN KOREA",
+  "hook_vi": "Vì sao người Hàn Quốc cho thịt hộp Spam và phô mai vào nồi canh?",
+  "hook_id": "Kenapa orang Korea memasukkan Spam dan keju ke dalam sup?",
+  "hook_es": "¿Por qué los coreanos ponen Spam y queso dentro del guiso?",
+  "hook_pt": "Por que os coreanos colocam Spam e queijo dentro do ensopado?",
+  "hook_ar": "لماذا يضع الكوريون لحم سبام والجبنة داخل اليخنة؟",
+  "hook_fil": "Bakit nilalagyan ng mga Koreano ng Spam at keso ang sabaw na nilaga?",
+  "hook_hi": "कोरियाई लोग स्टू में स्पैम और पनीर क्यों डालते हैं?",
+  "hook_ja": "韓国人はなぜスパムとチーズをスープ鍋に入れるの？",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "Why do Koreans put Spam and cheese inside stew?"
+    }
+  ],
+  "hook_bg": "bapsang",
+  "hook_video": "vid0.mp4",
+  "hook_video_ss": 0.0,
+  "hook_dur": 3.5,
+  "particles": "none",
+  "voice_tempo": 1.0,
+  "scenes": [
+    {
+      "ko": "부대찌개",
+      "roman": "budae-jjigae",
+      "en": "Budae-jjigae means army base stew, born after the Korean War.",
+      "sub_en": "Budae-jjigae means army base stew, born after the Korean War.",
+      "sub_vi": "Budae-jjigae nghĩa là canh căn cứ quân đội, ra đời sau Chiến tranh Triều Tiên.",
+      "sub_id": "Budae-jjigae berarti sup pangkalan militer, lahir setelah Perang Korea.",
+      "sub_es": "Budae-jjigae significa estofado de base militar, nacido tras la Guerra de Corea.",
+      "sub_pt": "Budae-jjigae significa ensopado de base militar, surgido depois da Guerra da Coreia.",
+      "sub_ar": "البوديه جيجيه تعني يخنة قاعدة عسكرية، ظهرت بعد الحرب الكورية.",
+      "sub_fil": "Ang budae-jjigae ay nangangahulugang sabaw ng base militar, na umusbong pagkatapos ng Korean War.",
+      "sub_hi": "बुदे-ज्जिगे का मतलब है सेना के बेस का स्टू, जो कोरियाई युद्ध के बाद पैदा हुआ।",
+      "sub_ja": "プデチゲは「軍の基地の鍋」。朝鮮戦争のあとに生まれた料理です。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Budae-jjigae means army base stew, born after the Korean War."
+        },
+        {
+          "lang": "ko",
+          "text": "부대찌개"
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 0.3,
+      "dur": 5.1
+    },
+    {
+      "ko": "스팸",
+      "roman": "seupaem",
+      "en": "Surplus US Army Spam went straight into the pot.",
+      "sub_en": "Surplus US Army Spam went straight into the pot.",
+      "sub_vi": "Thịt hộp Spam dư thừa của quân đội Mỹ được thả thẳng vào nồi.",
+      "sub_id": "Spam sisa tentara AS langsung masuk ke dalam panci.",
+      "sub_es": "El Spam sobrante del ejército de EE. UU. fue directo a la olla.",
+      "sub_pt": "O Spam excedente do exército dos EUA foi direto para a panela.",
+      "sub_ar": "لحم سبام الفائض من الجيش الأمريكي ذهب مباشرة إلى القدر.",
+      "sub_fil": "Ang sobrang Spam ng hukbong Amerikano ay direktang isinama sa kaldero.",
+      "sub_hi": "अमेरिकी सेना का बचा हुआ स्पैम सीधे पतीले में चला गया।",
+      "sub_ja": "米軍の余ったスパムがそのまま鍋へ。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Surplus US Army Spam went straight into the pot."
+        },
+        {
+          "lang": "ko",
+          "text": "스팸"
+        }
+      ],
+      "video": "vid2.mp4",
+      "video_ss": 0.2,
+      "dur": 3.9
+    },
+    {
+      "ko": "라면",
+      "roman": "ramyeon",
+      "en": "Instant ramen noodles went in to soak up the broth.",
+      "sub_en": "Instant ramen noodles went in to soak up the broth.",
+      "sub_vi": "Mì ăn liền được cho vào để thấm đẫm nước dùng.",
+      "sub_id": "Mi instan dimasukkan untuk menyerap kuahnya.",
+      "sub_es": "Los fideos instantáneos entraron para absorber el caldo.",
+      "sub_pt": "O macarrão instantâneo entrou para absorver o caldo.",
+      "sub_ar": "النودلز سريعة التحضير دخلت لتتشرب المرق.",
+      "sub_fil": "Isinama ang instant ramen noodles para masipsip ang sabaw.",
+      "sub_hi": "इंस्टेंट रामेन नूडल्स शोरबे को सोखने के लिए डाले गए।",
+      "sub_ja": "インスタントラーメンを入れて、スープを吸わせます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Instant ramen noodles went in to soak up the broth."
+        },
+        {
+          "lang": "ko",
+          "text": "라면"
+        }
+      ],
+      "video": "vid3.mp4",
+      "video_ss": 1.8,
+      "dur": 3.2
+    },
+    {
+      "ko": "치즈",
+      "roman": "chijeu",
+      "en": "Then a slice of cheese melts right over the top.",
+      "sub_en": "Then a slice of cheese melts right over the top.",
+      "sub_vi": "Rồi một lát phô mai tan chảy ngay trên mặt nồi.",
+      "sub_id": "Lalu selembar keju meleleh tepat di atasnya.",
+      "sub_es": "Luego una loncha de queso se derrite justo encima.",
+      "sub_pt": "Então uma fatia de queijo derrete bem por cima.",
+      "sub_ar": "ثم تذوب شريحة جبنة مباشرة فوق الوجه.",
+      "sub_fil": "Tapos isang pirasong keso ang natutunaw mismo sa ibabaw.",
+      "sub_hi": "फिर ऊपर से पनीर का एक टुकड़ा पिघल जाता है।",
+      "sub_ja": "その上にチーズを一枚のせて、とろけさせます。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Then a slice of cheese melts right over the top."
+        },
+        {
+          "lang": "ko",
+          "text": "치즈"
+        }
+      ],
+      "video": "vid4.mp4",
+      "video_ss": 1.4,
+      "dur": 3.45
+    }
+  ],
+  "cta": {
+    "en": "In Korea — budae-jjigae.",
+    "like": "Spam or cheese? A or B 👇",
+    "sub_en": "So: Spam, or cheese?",
+    "sub_vi": "Vậy: Spam hay phô mai?",
+    "sub_id": "Jadi: Spam atau keju?",
+    "sub_es": "Entonces: ¿Spam o queso?",
+    "sub_pt": "Então: Spam ou queijo?",
+    "sub_ar": "إذن: سبام أم جبنة؟",
+    "sub_fil": "Kaya: Spam o keso?",
+    "sub_hi": "तो, स्पैम या पनीर?",
+    "sub_ja": "スパム？チーズ？",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "So: Spam, or cheese?"
+      }
+    ],
+    "video": "vid0.mp4",
+    "video_ss": 0.0,
+    "dur": 2.15
+  }
+}

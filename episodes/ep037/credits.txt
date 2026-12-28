@@ -1,0 +1,80 @@
+ep037 — 부대찌개 (Budae-jjigae, Korean army-base stew) (한국 음식 편, 2026-12-28)
+수집·빌드: 2026-12-28 (Asia/Seoul) · 무료 실사 스톡만 사용 (AI 이미지 0장, Google Flow 미사용)
+대본: 피클 (C형 훅 = 호기심 질문형, 12-09 대표 결정 상시 승인) → 빌드·검수 (공개 업로드는 메인 에이전트가 별도 진행)
+
+## 메뉴 선정 — 브리프 후보 3종(냉면 · 부대찌개 · 떡국)을 무료 실사에서 검색·프레임 확인 후 부대찌개(Budae-jjigae)로 확정
+- **냉면(Naengmyeon)**: Pexels `naengmyeon` 검색 페이지 — 결과가 일반 국수·라면·수프 클립뿐(한국 냉면 실사 0건). Pixabay `naengmyeon` 검색 "0 matches". → 제외.
+- **떡국(Tteokguk)**: Pexels `tteokguk`·`rice cake soup` — 결과가 일반 수프·오뎅·닭수프뿐(떡국 실사 0건). Pixabay `tteokguk`은 1건(`390122`, Suraajm20, 3840×2160 24fps 15초)뿐이지만 원본 페이지에 **"AI generated"** 표기 — AI 생성물 사용 금지 원칙에 따라 제외. → 제외.
+- **부대찌개(Budae-jjigae) 확정**: Pexels `budae jjigae` 검색은 정확 일치가 없었지만, 관련 결과로 나온 **宇航 钱(사용자 @3525678)의 같은 촬영분 시리즈 4컷**을 찾았다(모두 **2160×3840 세로 4K · 25fps · 2021-10-22 게시**). 원본 ID 주변(9984058~9984068)을 훑어 시리즈 전체를 확인했고, 프레임을 직접 열어 **황금 냄비의 빨간 부대찌개 국물에 스팸 네 조각·라면 사리·녹은 치즈·송송 썬 쪽파**가 일관되게 담긴 한국 부대찌개 구성임을 눈으로 확인했다. 4K 세로 원본이라 크롭·업스케일 없이(줌 2컷만 크롭) 1080×1920에 그대로 맞는다.
+  - Pexels **宇航 钱** (ID `9984065`) — 'Asian Soup With Noodles and Meat' — 젓가락이 스팸 한 조각을 국물 위에 올려놓는 장면 (4.80초).
+  - Pexels **宇航 钱** (ID `9984067`) — 'Hand Sprinkling Chives Over Asian Soup' — 끓는 냄비(녹은 치즈·라면·스팸) 위에 쪽파를 뿌리는 장면 (8.64초).
+  - Pexels **宇航 钱** (ID `9984062`) — 'Chopsticks Picking Up Noodles From Ramen' — 젓가락으로 라면 사리를 들어 올리는 장면, 스팸·치즈·쪽파가 함께 보인다 (9.69초).
+  - Pexels **宇航 钱** (ID `9984059`) — 'Soup Pouring Over Noodles' — 빨간 소스를 라면 위에 붓는 장면 (7.68초) — **프레임 확인 후 예비로만 두고 vid에는 쓰지 않음**(부대찌개보다 소스 조리 장면으로 보여 주인공 컷에서 제외).
+  - 같은 시리즈로 보이는 이웃 ID 중 9984058(꼬치구이)·9984060/9984064(새우 오일파스타)·9984061/9984066(닭/고기 조림)·9984063/9984068(조개 요리)은 다른 음식이라 사용하지 않음.
+  - ⚠️ 참고(판단 근거): 업로더의 제목·캡션은 "Asian soup / noodles and meat / ramen"으로만 적혀 "budae-jjigae"라는 단어는 없다. 프레임에서 스팸(직사각형 통조림 햄) 조각·라면 사리·녹은 치즈·쪽파·빨간 국물이라는 부대찌개의 대표 구성을 직접 확인해 판단했다.
+- 후보 — 쓰지 않음: Pexels `31801688` — 브리프 지정 금지. 이전 편 사용 클립(38192804·38192805·38192797·8051346·8051344·8051335·8051993·8051393·39044463·37122144·17598915·19810469·29117384·133987 등) — 재사용 안 함.
+
+## 구성 (실측 21.37초)
+0.000~3.514  훅      카드 `Why do Koreans put Spam and cheese inside stew?` / 음성 같은 문장     vid0 0.0~ (젓가락이 스팸을 국물에 올리기)
+3.514~8.667  1장면   카드 `부대찌개 / budae-jjigae / Budae-jjigae means army base stew, born after the Korean War.`
+                     음성 (영) 같은 문장 + (한) `부대찌개`                                      vid1 0.3~ (치즈·쪽파 얹은 냄비)
+8.667~12.567 2장면   카드 `스팸 / seupaem / Surplus US Army Spam went straight into the pot.`
+                     음성 (영) 같은 문장 + (한) `스팸`                                          vid2 0.2~ (1.66배 줌: 스팸 조각)
+12.567~15.768 3장면  카드 `라면 / ramyeon / Instant ramen noodles went in to soak up the broth.`
+                     음성 (영) 같은 문장 + (한) `라면`                                          vid3 1.8~ (젓가락으로 라면 사리 들기)
+15.768~19.232 4장면  카드 `치즈 / chijeu / Then a slice of cheese melts right over the top.`
+                     음성 (영) 같은 문장 + (한) `치즈`                                          vid4 1.4~ (1.44배 줌: 녹은 치즈·쪽파)
+19.232~21.367 엔딩   카드 `In Korea — budae-jjigae.` / `Spam or cheese? A or B 👇`
+                     음성 `So: Spam, or cheese?`                                        vid0 0.0~ (훅과 같은 클립 → 루프)
+
+## vid0 — 젓가락이 스팸을 국물에 올리기 (Pexels 9984065 2160×3840 원본 → 1080×1920 30fps, 크롭 없음)
+  출처: Pexels / 宇航 钱 (ID 9984065) — 'Asian Soup With Noodles and Meat'
+  원본 페이지: https://www.pexels.com/video/asian-soup-with-noodles-and-meat-9984065/
+  받은 파일: https://www.pexels.com/download/video/9984065/ (13,678,058 bytes)
+  원본 스펙(ffprobe): 2160×3840 · 4.80초 · 25fps → scale 1080x1920(lanczos) + fps 30 (crf 19)
+  사용: 0.0~3.51(훅), 19.23~21.37(엔딩=루프)
+  프레임 확인(0.5/1.5/2.5/3.5/4.5초): 황금색 냄비에 빨간 국물, 왼쪽 위 스팸 네 조각, 가운데 녹은 치즈·라면 사리,
+    그 위 송송 썬 쪽파. 젓가락이 스팸 한 조각을 들어 국물에 넣는다. 사람 얼굴 0 · 글자·상호·워터마크 0.
+  라이선스: Pexels License — 상업적 사용·편집 무료, 출처 표기 의무 없음
+
+## vid1 — 치즈·쪽파 얹은 냄비 (Pexels 9984067 원본 → 1080×1920 30fps, 크롭 없음)
+  출처: Pexels / 宇航 钱 (ID 9984067) — 'Hand Sprinkling Chives Over Asian Soup'
+  원본 페이지: https://www.pexels.com/video/hand-sprinkling-chives-over-asian-soup-9984067/
+  받은 파일: https://www.pexels.com/download/video/9984067/ (24,601,738 bytes)
+  원본 스펙(ffprobe): 2160×3840 · 8.64초 · 25fps → scale 1080x1920(lanczos) + fps 30 (crf 19)
+  사용: 0.3~5.47(1장면)
+  프레임 확인(0.5/2.0/4.0/6.0/8.0초): 손이 쪽파를 냄비 위에 뿌리고, 표면에는 녹은 치즈 한 장과 라면·빨간 국물이
+    보인다. 사람 얼굴 0(손만 스침) · 글자·상호 0 · 워터마크 0.
+  라이선스: Pexels License
+
+## vid2 — 1.66배 줌: 스팸 (Pexels 9984065에서 crop=1300:2311:80:400 → scale 1080x1920 + fps 30)
+  출처: Pexels / 宇航 钱 (ID 9984065) — 같은 원본의 스팸 클로즈업
+  사용: 0.2~3.72(2장면)
+  프레임 확인(0.5/1.5/2.5/3.5/4.5초): 스팸 조각 네 개가 큰 비중으로 잡히고 그 아래 치즈·쪽파·라면이 보인다.
+
+## vid3 — 젓가락으로 라면 사리 들기 (Pexels 9984062 원본 → 1080×1920 30fps, 크롭 없음)
+  출처: Pexels / 宇航 钱 (ID 9984062) — 'Chopsticks Picking Up Noodles From Ramen'
+  원본 페이지: https://www.pexels.com/video/chopsticks-picking-up-noodles-from-ramen-9984062/
+  받은 파일: https://www.pexels.com/download/video/9984062/ (26,854,081 bytes)
+  원본 스펙(ffprobe): 2160×3840 · 9.69초 · 25fps → scale 1080x1920(lanczos) + fps 30 (crf 19)
+  사용: 1.8~4.84(3장면)
+  프레임 확인(0.5/2.0/4.0/6.0/8.0/9.0초): 젓가락이 라면 사리를 집어 들어 올리고, 냄비에는 스팸·치즈·쪽파·빨간 국물.
+    사람 얼굴 0(손만) · 글자·상호 0 · 워터마크 0.
+  라이선스: Pexels License
+
+## vid4 — 1.44배 줌: 녹은 치즈·쪽파 (Pexels 9984067에서 crop=1500:2667:450:667 → scale 1080x1920 + fps 30)
+  출처: Pexels / 宇航 钱 (ID 9984067) — 같은 원본의 치즈 클로즈업
+  사용: 1.4~4.84(4장면)
+  프레임 확인(0.5/2.0/4.0/6.0/8.0초): 녹은 치즈 한 장과 그 위로 떨어지는 쪽파가 화면 가득 잡힌다(첫 1초 손 끝 일부).
+
+## 음성
+- Google AI Studio `gemini-3.8-flash-tts` `Charon` — **1회 호출로 6줄 일괄 생성**(23.15초 WAV) → `silencedetect`(-35dB, d=0.2)로 무음 구간을 찾아 v0~v5로 분할
+- 사전 생성본 `episodes/ep037/voice/v0~v5.wav` (2026-12-28 22:10 KST) · `voice_tempo` 1.0 (atempo 없음 — 원음 속도)
+- 분할 구간(일괄 WAV 초): v0 0.000~3.677(훅) · v1 3.677~9.292(부대찌개) · v2 9.292~13.608(스팸) · v3 13.608~17.142(라면) · v4 17.142~20.893(치즈) · v5 20.893~23.151(엔딩)
+- 최종 믹스: 2패스 `loudnorm(I=-14, TP=-2.5, LRA=7)` + alimiter(-2.5 dBFS) + aresample 44100 · AAC 192k
+
+## 최종 영상 (2026-12-28 22:11 KST 빌드)
+- 21.37초 · 1080×1920 30fps · 10.3MB(10,320,583 bytes) · H.264 3.67Mbps · AAC 182k(nominal 192k)
+- loudnorm input_i **-14.47 LUFS** · input_tp **-2.22 dBFS** · 0 dB 샘플 0
+- `IN KOREA` 태극 금색 배지 y=330 전 구간 고정 · 루프형 엔딩 `In Korea — budae-jjigae.` / `Spam or cheese? A or B 👇`
+- QA: `qa/frame_sheet.jpg`(0.5초부터 1초 간격 21프레임) + `q01~q21.jpg`·`full_*.jpg` 육안 검수 — 배지·카드 정상, 잘림·겹침 없음, 얼굴 0, 화면 글자·상호·워터마크 0
