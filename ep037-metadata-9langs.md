@@ -125,5 +125,5 @@ Stock footage: Pexels (free license)
 - 업로드 후 증빙: `ep037/screenshots/`에 `01_channel_content_public.png`, `02_video_details_public.png`, `03_ai_promo_off_advanced_settings.png`, `04_translations_8langs.png`, `05_public_shorts_playing.png`, `06_pinned_comment.png`, `07_qa_frame_sheet.jpg`
 
 ## 발행 결과 ⏳ (업로드 대기 — 2026-12-28 22:15 KST 기준)
-- 영상 파일: `work/chopstick-shorts/out/ep037/ep037.mp4` (21.37초 · 1080×1920 30fps · 10.3MB) · GH 커밋 후 업로드 대기
+- 영상 파일: `work/chopstick-shorts/out/ep037/ep037.mp4` (21.37초 · 1080×1920 30fps · 10.3MB) · GH 커밋 `cb69463`(main 푸시 완료, CI `Build shorts` run 52302673875 성공) 후 업로드 대기
 - 브리프 지시대로 이 작업에서는 **browser_* 도구를 일절 호출하지 않았다**(다른 백그라운드 작업이 Yaya archive Inc 업로드로 브라우저를 쓰는 중). YouTube 공개 업로드·자막 게시·번역·고정 댓글은 메인 에이전트가 진행한다.
