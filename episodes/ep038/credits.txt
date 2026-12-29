@@ -1,0 +1,64 @@
+ep038 — 족발 (Jokbal, Korean braised pig's trotters) (한국 음식 편, 2026-12-29)
+수집·빌드: 2026-12-29 (Asia/Seoul) · 무료 실사 스톡만 사용 (AI 이미지 0장, Google Flow 미사용)
+대본: 피클 (C형 훅 = 호기심 질문형, 12-09 대표 결정 상시 승인) → 빌드·검수·공개 업로드
+
+## 메뉴 선정 — 브리프 우선순위 후보 4종(떡국·짜장면·냉면·잡채) 모두 무료 실사 0건 → 대체 후보(족발) 확정
+- **떡국(Tteokguk)**: Pexels `tteokguk`·`rice cake soup`·`떡국` — 떡국 실사 0건(오뎅·라면·수프 클립뿐). Pixabay `tteokguk`/`떡국` 1건(`390122`, Suraajm20)뿐인데 원본이 **AI generated** 표기(ep037에서도 확인) → 제외. Mixkit `tteokguk` "No results found". → 제외.
+- **짜장면(Jajangmyeon)**: Pexels `jajangmyeon` — 일반 누들·파스타 클립뿐(한국 짜장면 0건). → 제외.
+- **냉면(Naengmyeon)**: Pexels `naengmyeon` — 일반 국수·수프 클립뿐(한국 냉면 0건, ep033·ep037에서도 확인). → 제외.
+- **잡채(Japchae)**: Pexels `japchae` — 일반 누들·야키소바 클립뿐(한국 잡채 0건). → 제외.
+- **대체 후보 확인**: Pexels `kalguksu`·`gamjatang`·`samgyetang`·`bossam`·`gopchang`·`yukhoe`·`mandu`·`korean dumplings`·`sundae` — 해당 한국 음식 실사 0건. Pixabay·Mixkit `sujebi`(수제비)는 Pexels `6149374` 1건뿐인데 어두운 클로즈업 1080p(품질 낮음)라 제외. Pexels `34930003`(IslandHopper X, 김치제육 볶음)은 ep029·ep033·ep035에서 "밥알 섞인 김치볶음밥류"로 이미 제외. Pexels `40820060`(한국 팬케이크 노점)은 조리자 얼굴이 정면으로 나와 제외. Pexels `8366800`(부추전)은 ep023 파전과 중복. → 제외.
+- **족발(Jokbal) 확정**: Pexels `jokbal`·`pig trotters` 검색 상단에 나온 **바람개비(사용자 @509187164)** 의 **1080×1920 세로 · 30fps · 11.13초** 실사 클립 **1편(34921939)**.
+  - Pexels **바람개비** (ID `34921939`) — 'Delicious Korean Pig Trotters with Side Dishes' — 한국 족발집 식탁 위 철판 한 상: 아래쪽에 얇게 썬 **족발(껍질+살, 참깨 뿌림)**, 가운데 **다리뼈**, 위쪽에 빨간 양념으로 볶은 **불족발(떡·깨소금 얹음)**, 아래 접시에 **곁들임 절임 나물(명이나물류)**, 탁자 위에 테이블 호출벨·`15` 번호 스티커·손글씨 `족발`. 프레임을 직접 열어 확인함.
+  - 원본 1개(11.13초)에서 크롭·줌만 달리해 5컷(vid0~vid4)을 만들어 사용(별도 편집·합성 없음, 같은 촬영분).
+  - 참고: 클립은 거의 고정된 탑뷰 한 상(손으로 들고 찍어 미세한 흔들림만 있음)이라, 장면마다 다른 크롭(1.0배·1.20배·1.35배·1.42배·1.32배)으로 시각 변화를 줬다.
+- 후보 — 쓰지 않음: Pexels `31801688` — 브리프 지정 금지. 이전 편 사용 클립(9984065·9984067·9984062·38192804·8051346·39044463 등) — 재사용 안 함.
+
+## 구성 (실측 21.60초)
+0.000~2.418  훅      카드 `Why do Koreans eat pig's feet at night?` / 음성 같은 문장   vid0 0.0~ (원본 그대로: 족발·불족발 한 상)
+2.418~7.085  1장면   카드 `족발 / jokbal / Jokbal is pig's trotters, braised in soy sauce until soft.`
+                     음성 (영) 같은 문장 + (한) `족발`                                  vid1 0.2~ (1.20배 줌: 접시 전체)
+7.085~10.859 2장면   카드 `껍질 / kkeopjil / The skin turns sticky and chewy, packed with collagen.`
+                     음성 (영) 같은 문장 + (한) `껍질`                                  vid2 1.0~ (1.35배 줌: 썬 족발·껍질)
+10.859~15.735 3장면  카드 `불족발 / bul-jokbal / Some like it fiery, stir-fried in red chili sauce with rice cakes.`
+                     음성 (영) 같은 문장 + (한) `불족발`                                vid3 2.0~ (1.42배 줌: 불족발·떡)
+15.735~19.474 4장면  카드 `야식 / yasik / In Korea, it's a favorite late-night snack with soju.`
+                     음성 (영) 같은 문장 + (한) `야식`                                  vid4 1.5~ (1.32배 줌: 족발·곁들임)
+19.474~21.624 엔딩   카드 `In Korea — jokbal.` / `Mild or spicy? A or B 👇`
+                     음성 `So: mild, or spicy?`                                       vid0 0.0~ (훅과 같은 클립 → 루프)
+
+## vid0 — 족발·불족발 한 상 (Pexels 34921939 1080×1920 원본 → 1080×1920 30fps, 크롭 없음)
+  출처: Pexels / 바람개비 (ID 34921939) — 'Delicious Korean Pig Trotters with Side Dishes'
+  원본 페이지: https://www.pexels.com/video/delicious-korean-pig-trotters-with-side-dishes-34921939/
+  받은 파일: https://www.pexels.com/download/video/34921939/ (9,765,585 bytes)
+  원본 스펙(ffprobe): 1080×1920 · 11.13초 · 30fps → scale 1080:1920(lanczos) + fps 30 (crf 19)
+  사용: 0.0~2.42(훅), 19.47~21.60(엔딩=루프)
+  프레임 확인: 검은 뚝배기 모양 철판에 빨간 불족발(떡·깨·허브) 위, 얇게 썬 족발(껍질·살·참깨) 아래,
+    가운데 다리뼈, 흰 접시에 절임 나물. 식탁 상단에 호출벨·`15` 스티커·손글씨 `족발`.
+    사람 얼굴 0 · 워터마크 0 · 상호 0(접시 가장자리 작은 도자기 문양 글자만 있음).
+  라이선스: Pexels License — 상업적 사용·편집 무료, 출처 표기 의무 없음
+
+## vid1 — 1.20배 줌: 접시 전체 (Pexels 34921939에서 crop=900:1600:150:320 → scale 1080x1920 + fps 30)
+  사용: 0.2~4.70(1장면). 프레임 확인: 족발·불족발·뼈·곁들임이 한눈에 들어오는 구도(상단 벨·스티커 잘라냄).
+
+## vid2 — 1.35배 줌: 썬 족발·껍질 (Pexels 34921939에서 crop=800:1422:140:439 → scale 1080x1920 + fps 30)
+  사용: 1.0~4.65(2장면). 프레임 확인: 참깨 뿌린 족발 슬라이스와 껍질 층, 가운데 뼈가 크게 잡힌다.
+
+## vid3 — 1.42배 줌: 불족발·떡 (Pexels 34921939에서 crop=760:1351:180:180 → scale 1080x1920 + fps 30)
+  사용: 2.0~6.85(3장면). 프레임 확인: 빨간 양념 불족발 덩어리와 노란 떡 두 개가 화면 위쪽에 크게 보인다.
+
+## vid4 — 1.32배 줌: 족발·곁들임 (Pexels 34921939에서 crop=820:1458:200:462 → scale 1080x1920 + fps 30)
+  사용: 1.5~5.45(4장면). 프레임 확인: 족발 슬라이스와 아래 절임 나물 접시가 함께 보인다.
+
+## 음성
+- Google AI Studio `gemini-3.8-flash-tts` `Charon` — **1회 호출로 6줄 일괄 생성**(23.86초 WAV) → `silencedetect`(-35dB, d=0.2)로 무음 구간을 찾아 v0~v5로 분할
+- 사전 생성본 `episodes/ep038/voice/v0~v5.wav` (2026-12-29 22:12 KST) · `voice_tempo` 1.08 (atempo)
+- 분할 구간(일괄 WAV 초): v0 0.000~2.580(훅) · v1 2.580~7.929(족발) · v2 7.929~12.202(껍질) · v3 12.202~17.514(불족발) · v4 17.514~21.721(야식) · v5 21.721~23.860(엔딩)
+- faster-whisper(small.en) 전사로 6줄 문장 확인: "Why do Koreans eat pigs' feet at night?" / "Jokbal is pigs' trotters, braised in soy sauce until soft. Jokbal." / "The skin turns sticky and chewy, packed with collagen. Gopchil." / "Some like it fiery, stir-fried in red chili sauce with rice cakes. Pulchokbal." / "In Korea, it's a favorite late-night snack with soju. Yashik." / "So, mild or spicy?" (한국어 단어는 영어 음차 표기로 인식됨)
+- 최종 믹스: 2패스 `loudnorm(I=-14, TP=-2.5, LRA=7)` + alimiter(-2.5 dBFS) + aresample 44100 · AAC 192k(nominal 181.6k)
+
+## 최종 영상 (2026-12-29 22:14 KST 빌드)
+- 21.60초 · 1080×1920 30fps · 15.1MB(15,110,990 bytes) · H.264 5.41Mbps · AAC 181.6k
+- loudnorm input_i **-14.50 LUFS** · input_tp **-2.35 dBFS** · volumedetect max_volume **-2.4 dB** · 0 dB 샘플 0
+- `IN KOREA` 태극 금색 배지 y=330 전 구간 고정 · 루프형 엔딩 `In Korea — jokbal.` / `Mild or spicy? A or B 👇`
+- QA: `qa/frame_sheet.jpg`(0.5초부터 1초 간격 21프레임) + `full_0.0/3.0/8.0/13.0/18.0/21.5.jpg` 육안 검수 — 배지·카드 정상, 잘림·겹침 없음, 얼굴 0, 화면 워터마크·상호 0

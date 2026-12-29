@@ -1,0 +1,168 @@
+{
+  "id": "ep038",
+  "status": "BUILD 2026-12-29 — 족발 (Jokbal, Korean braised pig's trotters) / 대본·스톡·빌드 = 피클 (C형 훅, 12-09 대표 결정 상시 승인)",
+  "title_en": "Why do Koreans eat pig's feet at night? 🐷 #shorts",
+  "description_en": "In Korea, jokbal is a plate of pig's trotters braised in soy sauce until the skin turns sticky and chewy. Sliced thin and dusted with sesame, it's a favorite late-night dish with soju — and if you like heat, the fiery bul-jokbal version is stir-fried in red chili sauce with rice cakes. Mild or spicy? A or B 👇\n\nStock footage: Pexels (free license)\n\n#koreanfood #jokbal #pigfeet #korea #shorts",
+  "hashtags": [
+    "#koreanfood",
+    "#jokbal",
+    "#pigfeet",
+    "#korea",
+    "#shorts"
+  ],
+  "hook_en": "Why do Koreans eat pig's feet at night?",
+  "hook_sub_en": "Why do Koreans eat pig's feet at night?",
+  "badge": "IN KOREA",
+  "hook_vi": "Vì sao người Hàn Quốc ăn chân giò heo vào ban đêm?",
+  "hook_id": "Kenapa orang Korea makan kaki babi di malam hari?",
+  "hook_es": "¿Por qué los coreanos comen patas de cerdo por la noche?",
+  "hook_pt": "Por que os coreanos comem pés de porco à noite?",
+  "hook_ar": "لماذا يأكل الكوريون أقدام الخنزير في الليل؟",
+  "hook_fil": "Bakit kumakain ng paa ng baboy ang mga Koreano sa gabi?",
+  "hook_hi": "कोरियाई लोग रात में सूअर के पैर क्यों खाते हैं?",
+  "hook_ja": "韓国人はなぜ夜に豚足を食べるの？",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "Why do Koreans eat pig's feet at night?"
+    }
+  ],
+  "hook_bg": "bapsang",
+  "hook_video": "vid0.mp4",
+  "hook_video_ss": 0.0,
+  "hook_dur": 2.3,
+  "particles": "none",
+  "voice_tempo": 1.08,
+  "scenes": [
+    {
+      "ko": "족발",
+      "roman": "jokbal",
+      "en": "Jokbal is pig's trotters, braised in soy sauce until soft.",
+      "sub_en": "Jokbal is pig's trotters, braised in soy sauce until soft.",
+      "sub_vi": "Jokbal là chân giò heo kho nước tương cho đến khi mềm.",
+      "sub_id": "Jokbal adalah kaki babi yang direbus dalam kecap asin hingga lembut.",
+      "sub_es": "El jokbal son patas de cerdo estofadas en salsa de soja hasta ablandarse.",
+      "sub_pt": "Jokbal são pés de porco cozidos na soja até ficarem macios.",
+      "sub_ar": "الجوكبال هو أقدام خنزير مطهوة ببطء في صلصة الصويا حتى تلين.",
+      "sub_fil": "Ang jokbal ay paa ng baboy na pinakuluan sa toyo hanggang lumambot.",
+      "sub_hi": "जोकबाल सूअर के पैर हैं, जिन्हें सोया सॉस में नरम होने तक पकाया जाता है।",
+      "sub_ja": "ジョクバルは豚足を醤油でやわらかく煮込んだ料理。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Jokbal is pig's trotters, braised in soy sauce until soft."
+        },
+        {
+          "lang": "ko",
+          "text": "족발"
+        }
+      ],
+      "video": "vid1.mp4",
+      "video_ss": 0.2,
+      "dur": 4.5
+    },
+    {
+      "ko": "껍질",
+      "roman": "kkeopjil",
+      "en": "The skin turns sticky and chewy, packed with collagen.",
+      "sub_en": "The skin turns sticky and chewy, packed with collagen.",
+      "sub_vi": "Lớp da trở nên dẻo quánh, giàu collagen.",
+      "sub_id": "Kulitnya jadi kenyal dan lengket, penuh kolagen.",
+      "sub_es": "La piel queda pegajosa y chiclosa, llena de colágeno.",
+      "sub_pt": "A pele fica grudenta e mastigável, cheia de colágeno.",
+      "sub_ar": "يتحول الجلد إلى قوام لزج ومطاطي مليء بالكولاجين.",
+      "sub_fil": "Ang balat ay nagiging malagkit at chewy, puno ng collagen.",
+      "sub_hi": "खाल चिपचिपी और चबाने लायक हो जाती है, जो कोलेजन से भरपूर है।",
+      "sub_ja": "皮はぷるぷる、コラーゲンたっぷり。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "The skin turns sticky and chewy, packed with collagen."
+        },
+        {
+          "lang": "ko",
+          "text": "껍질"
+        }
+      ],
+      "video": "vid2.mp4",
+      "video_ss": 1.0,
+      "dur": 3.6
+    },
+    {
+      "ko": "불족발",
+      "roman": "bul-jokbal",
+      "en": "Some like it fiery, stir-fried in red chili sauce with rice cakes.",
+      "sub_en": "Some like it fiery, stir-fried in red chili sauce with rice cakes.",
+      "sub_vi": "Có người thích cay nồng — xào với sốt ớt đỏ và bánh gạo.",
+      "sub_id": "Ada yang suka pedas menyala — ditumis dengan saus cabai merah dan tteok.",
+      "sub_es": "A algunos les gusta picante: salteado en salsa de chile rojo con pastelitos de arroz.",
+      "sub_pt": "Tem quem goste ardido: refogado no molho de pimenta vermelha com bolinhos de arroz.",
+      "sub_ar": "بعضهم يحبه حارًا: مقلي بصلصة الفلفل الحمراء مع كعك الأرز.",
+      "sub_fil": "May gusto ng maanghang — ginisa sa pulang sarsa ng sili kasama ang rice cakes.",
+      "sub_hi": "कुछ लोग इसे तीखा पसंद करते हैं — लाल मिर्च की चटनी में चावल के केक के साथ भूनकर।",
+      "sub_ja": "辛いのが好きな人は、唐辛子ソースで餅と炒めた「プルジョクバル」。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Some like it fiery, stir-fried in red chili sauce with rice cakes."
+        },
+        {
+          "lang": "ko",
+          "text": "불족발"
+        }
+      ],
+      "video": "vid3.mp4",
+      "video_ss": 2.0,
+      "dur": 4.7
+    },
+    {
+      "ko": "야식",
+      "roman": "yasik",
+      "en": "In Korea, it's a favorite late-night snack with soju.",
+      "sub_en": "In Korea, it's a favorite late-night snack with soju.",
+      "sub_vi": "Ở Hàn Quốc, đây là món ăn đêm khoái khẩu với rượu soju.",
+      "sub_id": "Di Korea, ini camilan malam favorit yang dimakan dengan soju.",
+      "sub_es": "En Corea es un bocado nocturno favorito, acompañado de soju.",
+      "sub_pt": "Na Coreia, é um petisco de madrugada favorito, com soju.",
+      "sub_ar": "في كوريا، إنها وجبة السهرة المفضلة مع السوجو.",
+      "sub_fil": "Sa Korea, paboritong midnight snack ito kasama ang soju.",
+      "sub_hi": "कोरिया में यह सोजू के साथ रात का पसंदीदा नाश्ता है।",
+      "sub_ja": "韓国ではソジュと一緒に楽しむ定番の夜食。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "In Korea, it's a favorite late-night snack with soju."
+        },
+        {
+          "lang": "ko",
+          "text": "야식"
+        }
+      ],
+      "video": "vid4.mp4",
+      "video_ss": 1.5,
+      "dur": 3.6
+    }
+  ],
+  "cta": {
+    "en": "In Korea — jokbal.",
+    "like": "Mild or spicy? A or B 👇",
+    "sub_en": "So: mild, or spicy?",
+    "sub_vi": "Vậy: nhạt hay cay?",
+    "sub_id": "Jadi: tidak pedas atau pedas?",
+    "sub_es": "Entonces: ¿suave o picante?",
+    "sub_pt": "Então: suave ou picante?",
+    "sub_ar": "إذن: عادي أم حار؟",
+    "sub_fil": "Kaya: hindi maanghang o maanghang?",
+    "sub_hi": "तो, हल्का या तीखा?",
+    "sub_ja": "マイルド？辛口？",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "So: mild, or spicy?"
+      }
+    ],
+    "video": "vid0.mp4",
+    "video_ss": 0.0,
+    "dur": 2.15
+  }
+}
