@@ -1,6 +1,6 @@
 # ep038 — 족발 (Jokbal, Korean braised pig's trotters) · 9개 언어 메타 · 2026-12-29
 
-- 대본/빌드/검수: 피클 (C형 훅 = 호기심 질문형, 12-09 대표 결정 상시 승인) · 2026-12-29 YouTube 공개 업로드 예정
+- 대본/빌드/검수: 피클 (C형 훅 = 호기심 질문형, 12-09 대표 결정 상시 승인) · 2026-12-29 22:19:20 KST YouTube 공개 업로드 완료 (`https://youtube.com/shorts/uELjtRsS8RE`)
 - 영상: **21.60초** · 1080x1920 30fps · 15.1MB · **-14.50 LUFS** · 피크 -2.35 dBFS(volumedetect -2.4 dB, 0 dB 샘플 0) — 2026-12-29 22:14 KST 빌드
 - 음성: Google AI Studio `gemini-3.8-flash-tts` `Charon` (1회 호출로 6줄 일괄 생성 후 무음 구간 분할) · `voice_tempo` 1.08 · 원본 WAV `episodes/ep038/voice/v0~v5.wav`
 - 실사: Pexels `34921939`(족발·불족발 한 상, 바람개비, 1080×1920 세로 30fps 11.13초) 1편에서 크롭·줌 5컷(vid0~vid4) 구성 · AI 이미지 0장 · Google Flow 미사용 · Pexels `31801688` 미사용
@@ -93,15 +93,15 @@ Stock footage: Pexels (free license)
 ## 자막 8개 언어
 | 언어 | 파일 | 상태 |
 |---|---|---|
-| 영어 en | ep038.en.srt (자동 자막 대신 직접 업로드) | 대기 — 게시 예정 |
-| 베트남어 vi | ep038.vi.srt | 대기 — 게시 예정 |
-| 인도네시아어 id | ep038.id.srt | 대기 — 게시 예정 |
-| 스페인어 es | ep038.es.srt | 대기 — 게시 예정 |
-| 포르투갈어(브라질) pt | ep038.pt.srt | 대기 — 게시 예정 |
-| 아랍어 ar | ep038.ar.srt | 대기 — 게시 예정 |
-| 필리핀어 fil (tl) | ep038.fil.srt | 대기 — 게시 예정 |
-| 힌디어 hi | ep038.hi.srt | 대기 — 게시 예정 |
-| 일본어 ja | – | 자막 없음(제목·설명만) |
+| 영어 en | ep038.en.srt (자동 자막 대신 직접 업로드) | 2026-12-29 게시 완료 — 원본 `.srt` 파일 업로드("타이밍 포함")·6 cue 확인 후 게시(파싱 오류 없음) |
+| 베트남어 vi | ep038.vi.srt | 2026-12-29 게시 완료 — `.srt` 파일 업로드("타이밍 포함")·6 cue 확인 후 게시 |
+| 인도네시아어 id | ep038.id.srt | 2026-12-29 게시 완료 — `.srt` 파일 업로드("타이밍 포함")·6 cue 확인 후 게시 |
+| 스페인어 es | ep038.es.srt | 2026-12-29 게시 완료 — `.srt` 파일 업로드("타이밍 포함")·6 cue 확인 후 게시 |
+| 포르투갈어(브라질) pt | ep038.pt.srt | 2026-12-29 게시 완료 — `.srt` 파일 업로드("타이밍 포함")·6 cue 확인 후 게시 |
+| 아랍어 ar | ep038.ar.srt | 2026-12-29 게시 완료 — `.srt` 파일 업로드("타이밍 포함")·6 cue 확인 후 게시 |
+| 필리핀어 fil (tl) | ep038.fil.srt | 2026-12-29 게시 완료 — `.srt` 파일 업로드("타이밍 포함")·6 cue 확인 후 게시 |
+| 힌디어 hi | ep038.hi.srt | 2026-12-29 게시 완료 — `.srt` 파일 업로드("타이밍 포함")·6 cue 확인 후 게시 |
+| 일본어 ja | – | 자막 없음(제목·설명만 게시 완료) |
 
 ## 구성 (실측 21.60초)
 | 구간 | 카드 | 음성 |
@@ -113,8 +113,8 @@ Stock footage: Pexels (free license)
 | 15.735~19.474 4장면 | `야식 / yasik / In Korea, it's a favorite late-night snack with soju.` | (영) 같은 문장 + (한) `야식` |
 | 19.474~21.624 엔딩 | `In Korea — jokbal.` / `Mild or spicy? A or B 👇` | So: mild, or spicy? |
 
-## 첫 댓글 (예정)
-`Mild or spicy? A or B 👇` — 링크·해시태그 없음
+## 첫 댓글 (고정 완료)
+`Mild or spicy? A or B 👇` — 링크·해시태그 없음, 2026-12-29 22:34 KST경 게시 직후 고정 완료("@ChopstickClub님이 고정함" 확인)
 
 ## 업로드 설정 요약 (YouTube Studio, 메인 에이전트용)
 - 제목: `Why do Koreans eat pig's feet at night? 🐷 #shorts`
@@ -122,4 +122,15 @@ Stock footage: Pexels (free license)
 - 동영상 언어: 영어 · 카테고리: 인물/블로그 · 아동용 아님 · 유료 프로모션 아니요 · **변경·합성 콘텐츠(AI) 아니요(OFF)**
 - 공개: 공개 · 영어 자막 `out/ep038/ep038.en.srt` 직접 업로드(타이밍 포함) · 번역 8개 언어(vi·id·es·pt·ar·fil·hi·ja, ja는 제목·설명만) · 자막 7개 언어 추가 게시(vi·id·es·pt·ar·fil·hi)
 - 고정 댓글: `Mild or spicy? A or B 👇`
-- 증빙: `ep038/screenshots/`에 `frame_sheet_ep038.jpg`, `yt_studio_ep038.png`, `yt_public_ep038.png`, `yt_langs_ep038.png`
+- 증빙: `ep038/screenshots/`에 `frame_sheet_ep038.jpg`, `yt_studio_ep038.png`, `yt_public_ep038.png`, `yt_langs_ep038.png` (+ `yt_adv_ep038.png`, `yt_published_dialog_ep038.png`)
+
+## 발행 결과 (완료 — 2026-12-29 22:35 KST 기준)
+- **공개 게시**: 2026-12-29 **22:19:20 KST** 게시 클릭 → "게시된 동영상" 대화상자 확인(게시 날짜 2026. 12. 29.). URL **https://youtube.com/shorts/uELjtRsS8RE** (동영상 ID `uELjtRsS8RE`, 채널 Chopstick Club @ChopstickClub `UClPLE4OH7jfD0E5aoG6NEzg` — 계정 전환에서 활성 채널을 Chopstick Club으로 전환 후 업로드). Studio 콘텐츠 목록 공개 상태 "공개"·게시일 2026. 12. 29.·알림 "—"(제한 없음) 확인.
+- **설정**: 공개 / 아동용 아님 / 유료 프로모션 아니요 / AI 사용하지 않음(OFF) / 동영상 언어 영어 / 카테고리 인물/블로그.
+- **영어 자막**: `ep038.en.srt` 원본 그대로 파일 업로드("타이밍 포함") 성공 → 6 cue 확인 → "영어 자막이 게시되었습니다." (파싱 오류 없음)
+- **제목·설명 번역 8개 언어 게시**: vi·id·es·pt·ar·fil·hi·ja (위 원문 그대로, 일본어는 제목·설명만) — 번역 표 "번역 8개"·제목 및 설명 "게시됨" 확인
+- **자막 7개 언어 게시**: vi·id·es·pt·ar·fil·hi 각 1개 (`.srt` 파일 업로드·타이밍 포함, 6 cue 확인 후 게시, "1개 게시됨") / 일본어 자막 없음("–")
+- **첫 고정 댓글**: `Mild or spicy? A or B 👇` — 2026-12-29 22:34 KST경 게시 직후 고정 → "@ChopstickClub님이 고정함" 확인, 댓글 1개, 링크·해시태그 없음
+- **증빙 스크린샷** (`work/chopstick-shorts/ep038/screenshots/`): `frame_sheet_ep038.jpg`, `yt_studio_ep038.png`, `yt_public_ep038.png`, `yt_langs_ep038.png`, `yt_adv_ep038.png`, `yt_published_dialog_ep038.png`
+- **조회수 스냅샷 (2026-12-29 22:33 KST, Studio 콘텐츠 목록)**: ep038 **3** (공개·게시 12-29·댓글 0) · ep037 **1,112** (12-28) · ep036 **1,204** (12-27) · ep035 **1,204** (12-25) · ep034 **1,228** (12-24) · ep033 **1,212** (12-23) · ep032 **1,241** (12-22) · ep031 **142** (12-21) · ep030 **237** (12-20) · ep029 **980** (12-19) · ep028 **207** (12-18) · ep027 **1,241** (12-17) · ep026 **9** (12-16) · ep025 **1,216** (12-15)
+- **경위**: 2026-12-29 22:17 KST 착수 → YouTube Studio 계정 전환에서 Chopstick Club 선택 → 업로드·설정(22:18 고급 설정: 아동용 아님/유료 프로모션 아니요/AI 사용하지 않음) → 22:19:20 공개 → 영어 자막(22:21) → 번역 8개 언어·자막 7개 언어(22:22~22:33) → 22:34 고정 댓글 → 증빙 캡처(22:35)
