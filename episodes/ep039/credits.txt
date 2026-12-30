@@ -1,0 +1,67 @@
+ep039 — 김치 (Kimchi, Korean fermented napa cabbage) (한국 음식 편, 2026-12-30)
+수집·빌드: 2026-12-30 (Asia/Seoul) · 무료 실사 스톡만 사용 (AI 이미지 0장, Google Flow 미사용)
+대본: 피클 (C형 훅 = 호기심 질문형, 12-09 대표 결정 상시 승인) → 빌드·검수·공개 업로드
+
+## 메뉴 선정 — 브리프 1순위 **김치(Kimchi)** 채택 (김치찌개 ep026·김치볶음밥 ep030과 겹치지 않게 생김치·발효·양념·김치 냉장고 문화 중심)
+- **김치(Kimchi) 확정**: 무료 실사에서 실제 김치(통배추 김치)임을 프레임으로 눈으로 확인한 3편을 확보.
+  - **Pixabay `224220` — santorihan, 'Chopping Korean kimchi video'** (3840×2160 · 16:9 · 30fps · 11.83초 · 2024-08-01 게시 · 26,586,846 bytes): 도마 위에 빨간 양념이 밴 **통배추 김치 한 포기**가 놓여 있고, 흰 장갑 낀 손이 잡고 식칼로 썰어 점점 잘게 썬 김치 더미가 쌓인다. 원본 페이지 https://pixabay.com/videos/kimchi-napa-cabbage-korean-cuisine-224220/ · 받은 파일 https://cdn.pixabay.com/video/2024/08/01/224220_large.mp4
+    - 프레임 확인(0.5초 간격 24프레임): 0.0~1.2초 통배추 김치 한 포기(장갑·칼 없음) / 1.2~2.4초 장갑 낀 손이 김치를 잡음 / 2.4~5.5초 식칼로 김치를 썰기 시작 / 5.5~7.5초 팔·장갑이 화면을 크게 가림 / 7.5~11.83초 썬 김치 더미를 식칼로 계속 썸. 사람 얼굴 0 · 워터마크 0 · 상호·글자 0.
+  - **Pexels `11588425` — Dyon Siregar, 'A Person Stirring Kimchi in a Cooking Pot'** (1080×1920 · 9:16 세로 · 24fps · 9.83초 · 2022-03-24 게시 · 7,209,325 bytes): 검은 가마솥에 빨간 김치가 가득하고 흰 장갑 낀 손이 나무 주걱으로 섞는다. 솥 뒤로 둥근 찜통(대나무·금속)이 쌓여 있고 스토브 위. 원본 페이지 https://www.pexels.com/video/a-person-stirring-kimchi-in-a-cooking-pot-11588425/ · 받은 파일 https://www.pexels.com/download/video/11588425/
+    - 프레임 확인: 김치를 주걱으로 젓는 동작이 9.8초 내내 이어짐. 사람 얼굴 0 · 상호·글자·워터마크 0.
+  - **Pexels `35196990` — 바람개비, 'Vibrant Korean Hansik Meal Spread'** (1080×1920 · 9:16 세로 · 30fps · 13.93초 · 2025-12-14 게시 · 19,875,108 bytes): 흰 식탁 위에 놋그릇·사기 접시 30여 개에 담긴 한식 반찬 상(전·나물·장조림·볶음·찜·국 냄비·밥그릇·숟가락). 원본 페이지 https://www.pexels.com/video/vibrant-korean-hansik-meal-spread-35196990/ · 받은 파일 https://www.pexels.com/download/video/35196990/
+    - 프레임 확인: 사람 얼굴 0 · 상호·가격표·글자 0 · 워터마크 0. 고정 탑뷰(손 들고 찍은 미세한 흔들림만).
+- 검토 후 쓰지 않음(다운로드해 프레임 확인): Pexels `4768006`(leegusan 293, Korean Foods on the Table — 앞쪽 검은 접시에 김치가 선명하지만 뒤쪽 참이슬·처음처럼 소주병 라벨과 병 라벨 여성 사진이 크게 들어와 제외) · Pexels `11588425` 외 Pexels `6645754`·`6645681`·`6645687`·`6645814`·`5108543`·`11723868`·`32259620`(양배추 썰기·서양식)·`15262344`(노점 판매자 얼굴)·`6939332`(김치 아님) · Pexels `30729530`·`35510473`(김치찌개 — ep026과 중복) · Pexels `6007892`·`1111421`(삼겹살+김치 구이 — ep025 삼겹살과 중복) · Pexels `34930003`(김치제육 — 기존 제외) · Pixabay `269483`(비 오는 배추밭)·`24473`·`142758`(김치찌개) · Pexels `31801688`(브리프 지정 금지, 미사용) · 이전 편 사용 클립(재사용 안 함).
+
+## 구성 (실측 21.73초)
+0.000~2.300   훅      카드 `Why do Koreans eat this at every meal?` / 음성 같은 문장   vid1 0.0~ (통배추 김치 한 포기 → 장갑 손 → 식칼)
+2.300~6.446   1장면   카드 `김치 / kimchi / Kimchi is napa cabbage, salted and rubbed with red chili.`
+                      음성 (영) 같은 문장 + (한) `김치`                                 vid0 0.0~ (썬 김치·식칼 클로즈업)
+6.446~10.546  2장면   카드 `양념 / yangnyeom / The red paste mixes chili, garlic, ginger, and fish sauce.`
+                      음성 (영) 같은 문장 + (한) `양념`                                vid2 0.0~ (가마솥에 빨간 김치를 주걱으로 섞기)
+10.546~15.567 3장면   카드 `발효 / balhyo / Then it ferments for weeks, turning sour, fizzy, and rich in probiotics.`
+                      음성 (영) 같은 문장 + (한) `발효`                                vid3 0.0~ (1.2배 줌: 가마솥 속 빨간 김치 질감)
+15.567~19.612 4장면   카드 `냉장고 / naengjanggo / Some Korean homes even keep a second fridge just for kimchi.`
+                      음성 (영) 같은 문장 + (한) `냉장고`                              vid4 0.0~ (한식 반찬 상 30여 접시)
+19.612~21.762 엔딩   카드 `In Korea — kimchi.` / `Fresh or fermented? A or B 👇`
+                      음성 `So: fresh, or fermented?`                                  vid1 0.0~ (훅과 같은 클립 → 루프)
+
+## vid0 — 썬 김치·식칼 클로즈업 (Pixabay 224220 7.6~11.83초 · 9:16 크롭 x=1300 → 1080×1920 30fps)
+  출처: Pixabay / santorihan (ID 224220) — 'Chopping Korean kimchi video'
+  변환: crop=1215:2160:1300:0 → scale 1080:1920(lanczos), fps 30 (crf 19), 4.23초
+  사용: 2.300~6.446(1장면 김치). 프레임 확인: 식칼이 잘게 썬 빨간 김치 더미를 지나가고, 장갑 낀 손이 김치를 눌러 잡는다. 글자·얼굴 0.
+  라이선스: Pixabay Content License — 상업적 사용·편집 무료, 출처 표기 의무 없음
+
+## vid1 — 통배추 김치 → 장갑 손 → 식칼 (Pixabay 224220 0.0~5.0초 · 9:16 크롭 x=1000 → 1080×1920 30fps)
+  출처: Pixabay / santorihan (ID 224220)
+  변환: crop=1215:2160:1000:0 → scale 1080:1920(lanczos), fps 30 (crf 19), 5.00초
+  사용: 0.000~2.300(훅), 19.612~21.762(엔딩=루프). 프레임 확인: 0.0~1.2초 도마 위 통배추 김치 한 포기(빨간 양념이 잎 사이에 밴 모습),
+    1.2~2.3초 흰 장갑 낀 손이 김치를 잡고 식칼이 내려오기 시작, 2.3~5.0초(1장면과 다른 크롭에서) 썰기.
+
+## vid2 — 가마솥에 빨간 김치를 주걱으로 섞기 (Pexels 11588425 0.0~5.0초 · 1080×1920 원본 → fps 30)
+  출처: Pexels / Dyon Siregar (ID 11588425) — 'A Person Stirring Kimchi in a Cooking Pot'
+  변환: scale 1080:1920(lanczos), fps 30 (crf 19), 5.00초
+  사용: 6.446~10.546(2장면 양념). 프레임 확인: 검은 가마솥에 빨간 양념에 버무려진 김치가 가득, 흰 장갑 낀 손이 나무 주걱으로 섞는다. 글자·얼굴 0.
+
+## vid3 — 가마솥 속 빨간 김치 1.2배 줌 (Pexels 11588425 4.6~9.8초 · crop=900:1600:90:200 → 1080×1920 30fps)
+  출처: Pexels / Dyon Siregar (ID 11588425)
+  변환: crop=900:1600:90:200 → scale 1080:1920(lanczos), fps 30 (crf 19), 5.20초
+  사용: 10.546~15.567(3장면 발효). 프레임 확인: 가마솥 속 빨간 김치 조각·주걱이 화면을 가득 채운 질감 클로즈업.
+
+## vid4 — 한식 반찬 상 (Pexels 35196990 1.0~5.8초 · 1080×1920 원본 → fps 30)
+  출처: Pexels / 바람개비 (ID 35196990) — 'Vibrant Korean Hansik Meal Spread'
+  변환: scale 1080:1920(lanczos), fps 30 (crf 19), 4.80초
+  사용: 15.567~19.612(4장면 냉장고). 프레임 확인: 흰 식탁 위 놋그릇·접시 30여 개의 한식 반찬 상 탑뷰. 글자·얼굴 0.
+
+## 음성
+- Google AI Studio `gemini-3.8-flash-tts` `Charon` — **1회 호출로 6줄 일괄 생성**(25.12초 WAV) → `silencedetect`(-35dB, d=0.2)로 무음 구간을 찾아 v0~v5로 분할
+  - 1차 호출(훅 "…every single meal?", 26.39초)은 훅이 3.1초로 길어 21~22초 규격을 넘겨 폐기 → 훅을 "Why do Koreans eat this at every meal?"로 줄여 2차 호출분(25.12초) 사용
+- 사전 생성본 `episodes/ep039/voice/v0~v5.wav` (2026-12-30 22:17 KST) · `voice_tempo` 1.12 (atempo)
+- 분할 구간(일괄 WAV 초): v0 0.000~2.627(훅) · v1 2.627~7.508(김치) · v2 7.508~12.242(양념) · v3 12.242~18.255(발효) · v4 18.255~23.204(냉장고) · v5 23.204~25.120(엔딩)
+- faster-whisper(small.en) 전사로 6줄 확인: "Why do Koreans eat this at every meal?" / "Kimchi is napa cabbage, salted and rubbed with red chili. Kimchi." / "The red paste mixes chili, garlic, ginger, and fish sauce. Yangnyeom." / "Then it ferments for weeks, turning sour, fizzy, and rich in probiotics. Balhyo." / "Some Korean homes even keep a second fridge just for kimchi. Naengjanggo." / "So: fresh, or fermented?" (한국어 단어는 영어 음차 표기로 인식됨)
+- 최종 믹스: 2패스 `loudnorm(I=-14, TP=-2.5, LRA=7)` + alimiter(-2.5 dBFS) + aresample 44100 · AAC 192k(nominal 177.5k)
+
+## 최종 영상 (2026-12-30 22:21 KST 빌드)
+- 21.73초 · 1080×1920 30fps · 16.9MB(16,938,938 bytes) · H.264 High 6.05Mbps · AAC 177.5k
+- loudnorm input_i **-14.34 LUFS** · input_tp **-2.44 dBFS** · volumedetect max_volume **-2.5 dB** · 0 dB 샘플 0
+- `IN KOREA` 태극 금색 배지 y=330 전 구간 고정 · 루프형 엔딩 `In Korea — kimchi.` / `Fresh or fermented? A or B 👇`
+- QA: `qa/frame_sheet.jpg`(0.5초부터 1초 간격 21프레임) + `full_0.5/3.0/8.0/13.0/18.0/21.0.jpg` 육안 검수 — 배지·카드 정상, 잘림·겹침 없음, 얼굴 0, 화면 워터마크·상호 0

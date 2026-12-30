@@ -1,0 +1,168 @@
+{
+  "id": "ep039",
+  "status": "BUILD 2026-12-30 — 김치 (Kimchi, Korean fermented napa cabbage) / 대본·스톡·빌드 = 피클 (C형 훅, 12-09 대표 결정 상시 승인)",
+  "title_en": "Why do Koreans eat this at every meal? 🥬 #shorts",
+  "description_en": "In Korea, kimchi is napa cabbage salted and rubbed with a red paste of chili, garlic, ginger, and fish sauce. Left to ferment for weeks, it turns sour, fizzy, and rich in probiotics. It's served with almost every meal — and some Korean homes even keep a second fridge just for kimchi. Fresh or fermented? A or B 👇\n\nStock footage: Pexels & Pixabay (free license)\n\n#koreanfood #kimchi #banchan #korea #shorts",
+  "hashtags": [
+    "#koreanfood",
+    "#kimchi",
+    "#banchan",
+    "#korea",
+    "#shorts"
+  ],
+  "hook_en": "Why do Koreans eat this at every meal?",
+  "hook_sub_en": "Why do Koreans eat this at every meal?",
+  "badge": "IN KOREA",
+  "hook_vi": "Vì sao người Hàn Quốc ăn món này trong mỗi bữa ăn?",
+  "hook_id": "Kenapa orang Korea makan ini di setiap kali makan?",
+  "hook_es": "¿Por qué los coreanos comen esto en cada comida?",
+  "hook_pt": "Por que os coreanos comem isso em todas as refeições?",
+  "hook_ar": "لماذا يأكل الكوريون هذا في كل وجبة؟",
+  "hook_fil": "Bakit ito kinakain ng mga Koreano sa bawat kain?",
+  "hook_hi": "कोरियाई लोग हर भोजन में इसे क्यों खाते हैं?",
+  "hook_ja": "韓国人はなぜ毎食これを食べるの？",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "Why do Koreans eat this at every meal?"
+    }
+  ],
+  "hook_bg": "bapsang",
+  "hook_video": "vid1.mp4",
+  "hook_video_ss": 0.0,
+  "hook_dur": 2.3,
+  "particles": "none",
+  "voice_tempo": 1.12,
+  "scenes": [
+    {
+      "ko": "김치",
+      "roman": "kimchi",
+      "en": "Kimchi is napa cabbage, salted and rubbed with red chili.",
+      "sub_en": "Kimchi is napa cabbage, salted and rubbed with red chili.",
+      "sub_vi": "Kimchi là cải thảo được muối và xoa với ớt đỏ.",
+      "sub_id": "Kimchi adalah sawi putih yang diasinkan dan dilumuri cabai merah.",
+      "sub_es": "El kimchi es repollo chino salado y frotado con chile rojo.",
+      "sub_pt": "Kimchi é repolho chinês salgado e esfregado com pimenta vermelha.",
+      "sub_ar": "الكيمتشي هو ملفوف صيني مملح ومفرك بالفلفل الأحمر.",
+      "sub_fil": "Ang kimchi ay repolyo na inaasin at pinapahiran ng pulang sili.",
+      "sub_hi": "किमची नापा गोभी है, जिसे नमक लगाकर लाल मिर्च से रगड़ा जाता है।",
+      "sub_ja": "キムチは白菜を塩漬けにして唐辛子で和えたもの。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Kimchi is napa cabbage, salted and rubbed with red chili."
+        },
+        {
+          "lang": "ko",
+          "text": "김치"
+        }
+      ],
+      "video": "vid0.mp4",
+      "video_ss": 0.0,
+      "dur": 3.9
+    },
+    {
+      "ko": "양념",
+      "roman": "yangnyeom",
+      "en": "The red paste mixes chili, garlic, ginger, and fish sauce.",
+      "sub_en": "The red paste mixes chili, garlic, ginger, and fish sauce.",
+      "sub_vi": "Hỗn hợp đỏ gồm ớt, tỏi, gừng và nước mắm.",
+      "sub_id": "Pasta merahnya campuran cabai, bawang putih, jahe, dan kecap ikan.",
+      "sub_es": "La pasta roja mezcla chile, ajo, jengibre y salsa de pescado.",
+      "sub_pt": "A pasta vermelha mistura pimenta, alho, gengibre e molho de peixe.",
+      "sub_ar": "المعجون الأحمر يمزج الفلفل والثوم والزنجبيل وصلصة السمك.",
+      "sub_fil": "Ang pulang pasta ay pinaghalong sili, bawang, luya, at patis.",
+      "sub_hi": "लाल मसाले में मिर्च, लहसुन, अदरक और मछली की चटनी मिलती है।",
+      "sub_ja": "赤いヤンニョムは唐辛子、にんにく、生姜、魚醤を混ぜたもの。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "The red paste mixes chili, garlic, ginger, and fish sauce."
+        },
+        {
+          "lang": "ko",
+          "text": "양념"
+        }
+      ],
+      "video": "vid2.mp4",
+      "video_ss": 0.0,
+      "dur": 4.1
+    },
+    {
+      "ko": "발효",
+      "roman": "balhyo",
+      "en": "Then it ferments for weeks, turning sour, fizzy, and rich in probiotics.",
+      "sub_en": "Then it ferments for weeks, turning sour, fizzy, and rich in probiotics.",
+      "sub_vi": "Sau đó lên men trong nhiều tuần, trở nên chua, sủi bọt và giàu lợi khuẩn.",
+      "sub_id": "Lalu difermentasi berminggu-minggu, jadi asam, berbusa, dan kaya probiotik.",
+      "sub_es": "Luego fermenta durante semanas y se vuelve ácido, burbujeante y rico en probióticos.",
+      "sub_pt": "Depois fermenta por semanas, ficando azedo, borbulhante e rico em probióticos.",
+      "sub_ar": "ثم يتخمر لأسابيع، فيصبح حامضًا وفوارًا وغنيًا بالبروبيوتيك.",
+      "sub_fil": "Pagkatapos ay nagbuburo ito ng ilang linggo, nagiging maasim, mabula, at mayaman sa probiotics.",
+      "sub_hi": "फिर यह हफ्तों तक किण्वित होता है और खट्टा, झागदार व प्रोबायोटिक से भरपूर हो जाता है।",
+      "sub_ja": "数週間発酵させると、酸っぱくてしゅわしゅわ、乳酸菌たっぷりに。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Then it ferments for weeks, turning sour, fizzy, and rich in probiotics."
+        },
+        {
+          "lang": "ko",
+          "text": "발효"
+        }
+      ],
+      "video": "vid3.mp4",
+      "video_ss": 0.0,
+      "dur": 5.0
+    },
+    {
+      "ko": "냉장고",
+      "roman": "naengjanggo",
+      "en": "Some Korean homes even keep a second fridge just for kimchi.",
+      "sub_en": "Some Korean homes even keep a second fridge just for kimchi.",
+      "sub_vi": "Một số nhà ở Hàn Quốc còn có tủ lạnh thứ hai chỉ để đựng kimchi.",
+      "sub_id": "Sebagian rumah di Korea bahkan punya kulkas kedua khusus untuk kimchi.",
+      "sub_es": "Algunas casas coreanas tienen incluso un segundo refrigerador solo para el kimchi.",
+      "sub_pt": "Algumas casas coreanas têm até um segundo refrigerador só para o kimchi.",
+      "sub_ar": "بعض البيوت الكورية تحتفظ بثلاجة ثانية مخصصة للكيمتشي فقط.",
+      "sub_fil": "May mga tahanan sa Korea na may pangalawang refrigerator para lang sa kimchi.",
+      "sub_hi": "कुछ कोरियाई घरों में सिर्फ़ किमची के लिए दूसरा अलग फ्रिज भी होता है।",
+      "sub_ja": "キムチ専用の冷蔵庫をもう一台置く韓国の家庭もある。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Some Korean homes even keep a second fridge just for kimchi."
+        },
+        {
+          "lang": "ko",
+          "text": "냉장고"
+        }
+      ],
+      "video": "vid4.mp4",
+      "video_ss": 0.0,
+      "dur": 4.0
+    }
+  ],
+  "cta": {
+    "en": "In Korea — kimchi.",
+    "like": "Fresh or fermented? A or B 👇",
+    "sub_en": "So: fresh, or fermented?",
+    "sub_vi": "Vậy: tươi hay lên men?",
+    "sub_id": "Jadi: segar atau difermentasi?",
+    "sub_es": "Entonces: ¿fresco o fermentado?",
+    "sub_pt": "Então: fresco ou fermentado?",
+    "sub_ar": "إذن: طازج أم مخمر؟",
+    "sub_fil": "Kaya: sariwa o fermented?",
+    "sub_hi": "तो, ताज़ा या किण्वित?",
+    "sub_ja": "フレッシュ？発酵？",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "So: fresh, or fermented?"
+      }
+    ],
+    "video": "vid1.mp4",
+    "video_ss": 0.0,
+    "dur": 2.15
+  }
+}
