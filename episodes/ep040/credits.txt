@@ -1,0 +1,63 @@
+ep040 — 핫도그 / 코리안 콘도그 (Korean corn dog, sugar-dusted hot dog on a stick) (한국 음식 편, 2026-12-31)
+수집·빌드: 2026-12-31 (Asia/Seoul) · 무료 실사 스톡만 사용 (AI 이미지 0장, Google Flow 미사용)
+대본: 피클 (C형 훅 = 호기심 질문형, 12-09 대표 결정 상시 승인) → 빌드·검수·공개 업로드
+
+## 메뉴 선정 — 브리프 1순위 **한국식 핫도그 / 코리안 콘도그 (Korean corn dog)** 채택
+- 무료 실사 스톡(Pexels·Pixabay·Mixkit)에서 **한국식 핫도그(튀김옷 핫도그·모차렐라 치즈 풀)** 실사 클립 2편을 확보했다.
+  - **Pexels `39195448` — Hoàng Thanh Hòa, 'Food Vendor Preparing Delicious Corn Dogs'** (1080×1920 · 9:16 세로 · 30fps · 6.77초 · 2026-08-25 게시 · 7,415,051 bytes): 야시장 노점에서 노란 튀김옷을 입은 긴 핫도그 여러 개가 튀김망 위에 놓여 있고, 집게로 집어 올리는 장면. 원본 페이지 https://www.pexels.com/video/food-vendor-preparing-delicious-corn-dogs-39195448/ · 받은 파일 https://www.pexels.com/download/video/39195448/
+    - 프레임 확인: 0.0~4.7초 튀김망 위 핫도그(5개→2개)와 집게 — **화면에 상호·글자 0**(오른쪽 종이 상자 'KLD'·베트남어 문구는 5.0초부터 화면에 들어와 4.7초까지만 잘라 사용, 상자·글자 노출 0). 5.0초 이후의 상자·손·얼굴은 쓰지 않음. 사람 얼굴 0 · 워터마크 0.
+  - **Pexels `37714300` — Icha Ghozali, 'Close-Up of Melty Cheese Stretching'** (1080×1920 · 9:16 세로 · 60fps→30fps · 9.13초 · 2026-05-22 게시 · 6,034,604 bytes): 빵가루 튀김옷을 입은 치즈 스틱(핫도그)을 손으로 쪼개자 속 모차렐라가 길게 늘어나는 치즈 풀 클로즈업. 원본 페이지 https://www.pexels.com/video/close-up-of-melty-cheese-stretching-37714300/ · 받은 파일 https://www.pexels.com/download/video/37714300/
+    - 프레임 확인: 0.0~4.5초 바삭한 튀김옷을 쪼개는 손(손끝만, 얼굴 0) · 4.6~9.13초 하얀 모차렐라가 길게 늘어나는 치즈 풀. 글자·상호·워터마크 0.
+- 검토 후 쓰지 않음: Pexels `41859695`·`39778728`(남아시아 노점 회오리 감자 — 판매자 얼굴·현지 간판), `27937620`(야시장 불꽃), `40159459`(옥수수 튀김 — 핫도그 아님), `5020675`(양념 소시지 꼬치 — 튀김옷 아님), `40806775`·`40806776`(서울 포장마차 간판 — 음식 아님), `40352266`(시장 상인 얼굴), `40352939`(어묵 — ep021 중복), `35517101`(모차렐라 볼), Pixabay `hotdog`/`corndog`/`핫도그`(서양 핫도그·개·0건), Mixkit `hot dog`(서양 핫도그 2편)·`corn dog`(0건). Pexels `31801688`(브리프 지정 금지, 미사용). 이전 편 사용 클립(재사용 안 함).
+- **중복 확인**: `work/chopstick-shorts/episodes/` 전체(ep001~ep039)의 script.json·credits.txt·make_clips.sh·메타에서 `39195448`·`37714300` 검색 → **0건**(이전 편 재사용 0).
+
+## 구성 (실측 21.23초)
+0.000~2.300   훅      카드 `Why do Koreans put sugar on a corn dog?` / 음성 같은 문장   vid1 0.0~ (집게 든 손·튀김망 위 핫도그)
+2.300~6.800   1장면   카드 `핫도그 / hot dog / In Korea, a hot dog skips the bun and goes on a stick.`
+                      음성 (영) 같은 문장 + (한) `핫도그`                                vid0 0.15~ (집게로 핫도그 집기)
+6.800~10.800  2장면   카드 `반죽 / banjuk / It's dipped in batter and fried until golden.`
+                      음성 (영) 같은 문장 + (한) `반죽`                                   vid2 0.5~ (핫도그 튀김옷 클로즈업)
+10.800~14.700 3장면   카드 `설탕 / seoltang / While it's still hot, it's rolled in sugar.`
+                      음성 (영) 같은 문장 + (한) `설탕`                                   vid3 0.0~ (빵가루 튀김옷을 쪼개는 손)
+14.700~19.100 4장면   카드 `치즈 / chijeu / Some hide mozzarella inside for a long cheese pull.`
+                      음성 (영) 같은 문장 + (한) `치즈`                                   vid4 4.6~ (길게 늘어나는 치즈 풀 1.25배 줌)
+19.100~21.250 엔딩   카드 `In Korea — hot dog.` / `Sugar or ketchup? A or B 👇`
+                      음성 `So: sugar, or ketchup?`                                       vid1 0.0~ (훅과 같은 클립 → 루프)
+
+## vid0 — 집게로 핫도그 집기 (Pexels 39195448 0.0~4.7초 · 크롭 648:1152:0:648 → 1080×1920 30fps)
+  출처: Pexels / Hoàng Thanh Hòa (ID 39195448) — 'Food Vendor Preparing Delicious Corn Dogs'
+  변환: crop=648:1152:0:648 → scale 1080:1920(lanczos), fps 30 (crf 19), 4.70초 (5.0초부터 화면에 드는 'KLD' 상자·글자는 잘라냄)
+  사용: 2.300~6.800(1장면 핫도그). 프레임 확인: 노란 튀김옷 핫도그가 튀김망 위에 놓이고 집게로 집어 올린다. 글자·상호·얼굴 0.
+
+## vid1 — 집게 든 손·튀김망 위 핫도그 (Pexels 39195448 0.0~6.77초 · 크롭 810:1440:0:480 → 1080×1920 30fps)
+  출처: Pexels / Hoàng Thanh Hòa (ID 39195448)
+  변환: crop=810:1440:0:480 → scale 1080:1920(lanczos), fps 30 (crf 19), 6.77초
+  사용: 0.000~2.300(훅), 19.100~21.250(엔딩=루프). 프레임 확인(0.0~2.3초): 왼쪽 위 집게 든 손·카운터 위 휴대폰·줄무늬 상의(얼굴 0)·튀김망 위 핫도그 5개. 상자·글자 0(2.3초 전까지 상자는 화면 밖).
+
+## vid2 — 핫도그 튀김옷 1.5배 줌 (Pexels 39195448 0.5~5.5초 · 크롭 540:960:0:940 → 1080×1920 30fps)
+  출처: Pexels / Hoàng Thanh Hòa (ID 39195448)
+  변환: crop=540:960:0:940 → scale 1080:1920(lanczos), fps 30 (crf 19), 5.00초
+  사용: 6.800~10.800(2장면 반죽). 프레임 확인: 황금빛 튀김옷 핫도그와 집게가 화면을 채운다. 글자·얼굴 0.
+
+## vid3 — 빵가루 튀김옷을 쪼개는 손 (Pexels 37714300 0.0~9.13초 · 1080×1920 원본 → fps 30)
+  출처: Pexels / Icha Ghozali (ID 37714300) — 'Close-Up of Melty Cheese Stretching'
+  변환: scale 1080:1920(lanczos), fps 30 (crf 19), 9.13초
+  사용: 10.800~14.700(3장면 설탕). 프레임 확인: 빵가루 튀김옷 표면과 속 하얀 치즈가 보이는 클로즈업. 손끝만 나오고 얼굴 0, 글자·상호 0.
+
+## vid4 — 길게 늘어나는 치즈 풀 1.25배 줌 (Pexels 37714300 4.6~9.13초 · 크롭 864:1536:108:192 → 1080×1920 30fps)
+  출처: Pexels / Icha Ghozali (ID 37714300)
+  변환: crop=864:1536:108:192 → scale 1080:1920(lanczos), fps 30 (crf 19), 4.53초
+  사용: 14.700~19.100(4장면 치즈). 프레임 확인: 모차렐라가 길게 늘어나는 치즈 풀 클로즈업. 글자·얼굴 0.
+
+## 음성
+- Google AI Studio `gemini-3.8-flash-tts` `Charon` — **1회 호출로 6줄 일괄 생성**(20.23초 WAV) → `silencedetect`(-35dB, d=0.2)로 무음 구간을 찾아 v0~v5로 분할
+- 사전 생성본 `episodes/ep040/voice/v0~v5.wav` (2026-12-31 22:13 KST) · `voice_tempo` 1.12 (atempo)
+- 분할 구간(일괄 WAV 초): v0 0.000~2.190(훅) · v1 2.190~6.700(핫도그) · v2 6.700~10.280(반죽) · v3 10.280~13.660(설탕) · v4 13.660~17.970(치즈) · v5 17.970~20.230(엔딩)
+- faster-whisper(small.en) 전사로 6줄 확인: "Why do Koreans put sugar on a corn dog?" / "In Korea, a hot dog skips the bun and goes on a stick. (핫도그)" / "It's dipped in batter and fried until golden. (반죽)" / "While it's still hot, it's rolled in sugar. (설탕)" / "Some hide mozzarella inside for a long cheese pull. (치즈)" / "So: sugar, or ketchup?" (한국어 단어는 영어 음차 표기로 인식됨)
+- 최종 믹스: 2패스 `loudnorm(I=-14, TP=-2.5, LRA=7)` + alimiter(-2.5 dBFS) + aresample 44100 · AAC 192k(nominal 147.6k)
+
+## 최종 영상 (2026-12-31 22:15 KST 빌드)
+- 21.23초 · 1080×1920 30fps · 18.9MB(18,923,088 bytes) · H.264 High 7.03Mbps · AAC 147.6k
+- loudnorm input_i **-14.37 LUFS** · input_tp **-2.29 dBFS** · volumedetect max_volume **-2.3 dB** · 0 dB 샘플 0
+- `IN KOREA` 태극 금색 배지 y=330 전 구간 고정 · 루프형 엔딩 `In Korea — hot dog.` / `Sugar or ketchup? A or B 👇`
+- QA: `qa/frame_sheet.jpg`(0.5초부터 1초 간격 21프레임) + `full_0.5/3.0/5.0/8.0/13.0/18.0/21.0.jpg` 육안 검수 — 배지·카드 정상, 잘림·겹침 없음, 얼굴 0, 화면 워터마크·상호·글자 0

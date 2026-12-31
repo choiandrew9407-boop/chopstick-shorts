@@ -1,0 +1,168 @@
+{
+  "id": "ep040",
+  "status": "BUILD 2026-12-31 — 핫도그 / 코리안 콘도그 (Korean corn dog, sugar-dusted hot dog on a stick) / 대본·스톡·빌드 = 피클 (C형 훅, 12-09 대표 결정 상시 승인)",
+  "title_en": "Why do Koreans put sugar on a corn dog? 🌭 #shorts",
+  "description_en": "In Korea, a hot dog skips the bun and goes on a stick. The sausage is dipped in batter and fried until golden, then rolled in sugar while it's still hot. Some sticks hide mozzarella inside for a long cheese pull. Sugar or ketchup? A or B 👇\n\nStock footage: Pexels (free license)\n\n#koreanfood #corndog #hotdog #korea #shorts",
+  "hashtags": [
+    "#koreanfood",
+    "#corndog",
+    "#hotdog",
+    "#korea",
+    "#shorts"
+  ],
+  "hook_en": "Why do Koreans put sugar on a corn dog?",
+  "hook_sub_en": "Why do Koreans put sugar on a corn dog?",
+  "badge": "IN KOREA",
+  "hook_vi": "Vì sao người Hàn Quốc rắc đường lên bánh hot dog?",
+  "hook_id": "Kenapa orang Korea memberi gula pada corn dog?",
+  "hook_es": "¿Por qué los coreanos le ponen azúcar al corn dog?",
+  "hook_pt": "Por que os coreanos colocam açúcar no corn dog?",
+  "hook_ar": "لماذا يضع الكوريون السكر على الكورن دوغ؟",
+  "hook_fil": "Bakit nilalagyan ng mga Koreano ng asukal ang corn dog?",
+  "hook_hi": "कोरियाई लोग कॉर्न डॉग पर चीनी क्यों लगाते हैं?",
+  "hook_ja": "韓国人はなぜコーンドッグに砂糖をかけるの？",
+  "hook_voice_parts": [
+    {
+      "lang": "en",
+      "text": "Why do Koreans put sugar on a corn dog?"
+    }
+  ],
+  "hook_bg": "bapsang",
+  "hook_video": "vid1.mp4",
+  "hook_video_ss": 0.0,
+  "hook_dur": 2.3,
+  "particles": "none",
+  "voice_tempo": 1.12,
+  "scenes": [
+    {
+      "ko": "핫도그",
+      "roman": "hot dog",
+      "en": "In Korea, a hot dog skips the bun and goes on a stick.",
+      "sub_en": "In Korea, a hot dog skips the bun and goes on a stick.",
+      "sub_vi": "Ở Hàn Quốc, bánh hot dog không kẹp bánh mì mà xiên que.",
+      "sub_id": "Di Korea, hot dog tidak pakai roti, tapi ditusuk.",
+      "sub_es": "En Corea, el hot dog va en un palito, sin pan.",
+      "sub_pt": "Na Coreia, o hot dog vai no palito, sem pão.",
+      "sub_ar": "في كوريا، الهوت دوغ على عود بلا خبز.",
+      "sub_fil": "Sa Korea, ang hot dog ay nasa stick, walang tinapay.",
+      "sub_hi": "कोरिया में हॉट डॉग बन के बिना डंडी पर होता है।",
+      "sub_ja": "韓国ではホットドッグはパンに挟まず串に刺す。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "In Korea, a hot dog skips the bun and goes on a stick."
+        },
+        {
+          "lang": "ko",
+          "text": "핫도그"
+        }
+      ],
+      "video": "vid0.mp4",
+      "video_ss": 0.15,
+      "dur": 4.5
+    },
+    {
+      "ko": "반죽",
+      "roman": "banjuk",
+      "en": "It's dipped in batter and fried until golden.",
+      "sub_en": "It's dipped in batter and fried until golden.",
+      "sub_vi": "Nhúng vào bột rồi chiên tới khi vàng giòn.",
+      "sub_id": "Sosisnya dicelup adonan dan digoreng hingga keemasan.",
+      "sub_es": "Se reboza y se fríe hasta que queda dorada.",
+      "sub_pt": "É mergulhado em massa e frito até ficar dourado.",
+      "sub_ar": "يُغمس في العجين ويُقلى حتى يصبح ذهبيًا.",
+      "sub_fil": "Isinasawsaw sa batter at piniprito hanggang golden.",
+      "sub_hi": "इसे बैटर में डुबोकर सुनहरा होने तक तला जाता है।",
+      "sub_ja": "衣をつけて黄金色に揚げる。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "It's dipped in batter and fried until golden."
+        },
+        {
+          "lang": "ko",
+          "text": "반죽"
+        }
+      ],
+      "video": "vid2.mp4",
+      "video_ss": 0.5,
+      "dur": 4.0
+    },
+    {
+      "ko": "설탕",
+      "roman": "seoltang",
+      "en": "While it's still hot, it's rolled in sugar.",
+      "sub_en": "While it's still hot, it's rolled in sugar.",
+      "sub_vi": "Khi còn nóng, người ta lăn qua đường.",
+      "sub_id": "Saat masih panas, digulung dalam gula.",
+      "sub_es": "Mientras aún está caliente, se pasa por azúcar.",
+      "sub_pt": "Enquanto ainda está quente, passa por açúcar.",
+      "sub_ar": "وهي ساخنة، تُلف بالسكر.",
+      "sub_fil": "Habang mainit pa, binabalot ito sa asukal.",
+      "sub_hi": "गरम रहते ही इसे चीनी में लुढ़काया जाता है।",
+      "sub_ja": "熱いうちに砂糖をまぶす。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "While it's still hot, it's rolled in sugar."
+        },
+        {
+          "lang": "ko",
+          "text": "설탕"
+        }
+      ],
+      "video": "vid3.mp4",
+      "video_ss": 0.0,
+      "dur": 3.9
+    },
+    {
+      "ko": "치즈",
+      "roman": "chijeu",
+      "en": "Some hide mozzarella inside for a long cheese pull.",
+      "sub_en": "Some hide mozzarella inside for a long cheese pull.",
+      "sub_vi": "Một số xiên giấu phô mai mozzarella để kéo sợi dài.",
+      "sub_id": "Sebagian menyembunyikan mozzarella agar kejunya melar panjang.",
+      "sub_es": "Algunos esconden mozzarella para un hilo de queso largo.",
+      "sub_pt": "Alguns escondem mussarela para um queijo esticado bem longo.",
+      "sub_ar": "بعضها يخبئ الموزاريلا لتمتد الجبنة طويلًا.",
+      "sub_fil": "May mga may mozzarella sa loob para sa mahabang cheese pull.",
+      "sub_hi": "कुछ में मोत्ज़रेला छिपा होता है जिससे चीज़ लंबी खिंचती है।",
+      "sub_ja": "中にモッツァレラを忍ばせて、長く伸びるチーズを楽しむ。",
+      "voice_parts": [
+        {
+          "lang": "en",
+          "text": "Some hide mozzarella inside for a long cheese pull."
+        },
+        {
+          "lang": "ko",
+          "text": "치즈"
+        }
+      ],
+      "video": "vid4.mp4",
+      "video_ss": 0.0,
+      "dur": 4.4
+    }
+  ],
+  "cta": {
+    "en": "In Korea — hot dog.",
+    "like": "Sugar or ketchup? A or B 👇",
+    "sub_en": "So: sugar, or ketchup?",
+    "sub_vi": "Vậy: đường hay tương cà?",
+    "sub_id": "Jadi: gula atau saus tomat?",
+    "sub_es": "Entonces: ¿azúcar o kétchup?",
+    "sub_pt": "Então: açúcar ou ketchup?",
+    "sub_ar": "إذن: سكر أم كاتشب؟",
+    "sub_fil": "Kaya: asukal o ketsap?",
+    "sub_hi": "तो, चीनी या केचप?",
+    "sub_ja": "砂糖？ケチャップ？",
+    "voice_parts": [
+      {
+        "lang": "en",
+        "text": "So: sugar, or ketchup?"
+      }
+    ],
+    "video": "vid1.mp4",
+    "video_ss": 0.0,
+    "dur": 2.15
+  }
+}
