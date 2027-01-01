@@ -1,0 +1,68 @@
+ep041 — 삼겹살·한국 BBQ 가위 (Korean BBQ scissors, gawi) (한국 음식 편, 2027-01-01)
+수집·빌드: 2027-01-01 (Asia/Seoul) · 무료 실사 스톡만 사용 (AI 이미지 0장, Google Flow 미사용)
+대본: 피클 (C형 훅 = 호기심 질문형, 12-09 대표 결정 상시 승인) → 빌드·검수·공개 업로드
+
+## 메뉴 선정 — 브리프 후보 1~4순위 실사 스톡 0건 → **한국 BBQ 가위 (삼겹살을 가위로 자르는 문화)** 로 변경
+- 브리프 후보 검증 (Pexels·Pixabay·Mixkit 검색, 2027-01-01):
+  - **1순위 떡국(Tteokguk)**: Pexels `tteokguk`·`떡국`·`rice cake soup`·`tteok`·`korean rice cake` 검색 → 떡국 실사 0건(관련 결과는 전부 다른 국·만두·오뎅 등이며 기존 편 사용 클립이거나 무관). Pixabay `tteokguk` 1건(`390122`, Suraajm20)은 페이지에 **AI generated** 표기 → AI 이미지 금지 규칙으로 제외. Mixkit `tteokguk` 0건. → 제외.
+  - **2순위 짜장면(Jajangmyeon)**: Pexels `jajangmyeon`·`jjajang`·`black bean noodles` 검색 → 짜장면 실사 0건(일반 국수·라멘·파스타만). Pixabay `jajangmyeon`·`jjajang` 0건. Mixkit 0건. → 제외.
+  - **3순위 냉면(Naengmyeon)**: Pexels `naengmyeon` 검색 → 냉면 실사 0건(라멘·오뎅·만두·국수만). → 제외.
+  - **4순위 잡채(Japchae)**: Pexels `japchae` 검색 → 잡채가 아니라 **야키소바**(Polina Tankilevitch `4518733`·`4518734`, 일본 소바)로 확인 → 제외.
+- **대체 확정 — 한국 BBQ 가위(가위로 고기 자르기)**: 무료 실사에서 **한국 BBQ 그릴에서 가위로 삼겹살을 자르는 장면**을 프레임으로 눈으로 확인한 새 클립 2편을 확보(둘 다 ep001~ep040 전수 grep 0건).
+  - **Pexels `4629216` — Sapol Churanon, 'A Person Grilling Samgyeopsal'** (다운로드본 3840×2160 · 16:9 · 23.976fps · 9.05초 · 2020-06-12 게시 · 24,171,049 bytes): 숯불 그릴 위 삼겹살 긴 줄기·김치, 오른쪽 위에서 **가위(은색 식가위)로 고기를 자르는** 클로즈업. 원본 페이지 https://www.pexels.com/video/a-person-grilling-samgyeopsal-4629216/ · 받은 파일 https://www.pexels.com/download/video/4629216/
+    - 프레임 확인(1초 간격 9프레임 + 0.3/1.5/2.5/3.5/5.0/6.5/7.5초): 0.0~7.5초 내내 그릴 위 삼겹살·김치와 가위 날이 함께 보임. 글자·상호·얼굴·워터마크 0.
+  - **Pexels `37295812` — Andrew Dy, 'Korean BBQ Grilling with Friends Indoors'** (1920×1080 · 16:9 · 30fps · 33.37초 · 2026-04-27 게시 · 23,751,660 bytes): 식당 테이블 숯불 그릴·주변 반찬 그릇들, 손이 집게와 가위로 고기를 굽고 자르는 장면. 원본 페이지 https://www.pexels.com/video/korean-bbq-grilling-with-friends-indoors-37295812/ · 받은 파일 https://www.pexels.com/download/video/37295812/
+    - 프레임 확인(1.5초 간격 22프레임): 7·13~17·20~23초 구간에서 가위/집게로 고기를 자르는 손, 0~6초는 그릴 위 고기와 반찬 그릇. 얼굴 0 · 화면 글자·상호·워터마크 0(가운데 크롭에 간판·메뉴판 없음).
+- 검토 후 쓰지 않음: Pexels `39286800`(Sherine, 'Grill Master Slicing Korean BBQ on Flat Grill' — 작업복 앞면에 '하남돼지집' 상호가 크게 보여 제외) · Pexels `34930003`(김치제육 — ep033·ep035에서 이미 제외) · 이전 편 사용 클립(재사용 안 함). Pexels `31801688`(브리프 지정 금지, 미사용).
+- **중복 확인**: `work/chopstick-shorts/episodes/` 전체(ep001~ep040)의 script.json·credits.txt·make_clips.sh·메타에서 `4629216`·`37295812` 검색 → **0건**(이전 편 재사용 0).
+
+## 구성 (실측 21.57초)
+0.000~2.400   훅      카드 `Why do Koreans cut their meat with scissors?` / 음성 같은 문장   vid0 0.0~ (가위로 삼겹살 자르는 클로즈업)
+2.400~6.400   1장면   카드 `가위 / gawi / At a Korean BBQ table, someone always has scissors in hand.`
+                      음성 (영) 같은 문장 + (한) `가위`                                 vid1 2.0~ (식당 테이블 숯불 그릴·집게/가위 든 손)
+6.400~11.100  2장면   카드 `삼겹살 / samgyeopsal / Pork belly comes in long strips, so it's snipped into bite-size pieces.`
+                      음성 (영) 같은 문장 + (한) `삼겹살`                                vid2 0.0~ (삼겹살 긴 줄기·가위 클로즈업)
+11.100~15.000 3장면   카드 `한입 / hanip / Scissors cut hot meat cleanly, with no knife and no cutting board.`
+                      음성 (영) 같은 문장 + (한) `한입`                                  vid3 0.0~ (1.4배 줌: 가위로 고기 자르는 손)
+15.000~19.850 4장면   카드 `김치 / kimchi / In Korea, the same kitchen scissors also snip kimchi, noodles, and green onions.`
+                      음성 (영) 같은 문장 + (한) `김치`                                  vid4 0.0~ (김치·삼겹살 크롭)
+19.850~21.550 엔딩   카드 `In Korea — scissors.` / `Scissors or knife? A or B 👇`
+                      음성 `So: scissors, or knife?`                                     vid0 0.0~ (훅과 같은 클립 → 루프)
+
+## vid0 — 가위로 삼겹살 자르는 클로즈업 (Pexels 4629216 0.0~6.0초 · 크롭 1215:2160:1900:0 → 1080×1920 30fps)
+  출처: Pexels / Sapol Churanon (ID 4629216) — 'A Person Grilling Samgyeopsal'
+  변환: crop=1215:2160:1900:0 → scale 1080:1920(lanczos), fps 30 (crf 19), 6.00초
+  사용: 0.000~2.400(훅), 19.850~21.550(엔딩=루프), 2장면. 프레임 확인: 오른쪽 크롭에 은색 가위 날·삼겹살 긴 줄기·김치가 함께 든다. 글자·상호·얼굴 0.
+
+## vid1 — 식당 테이블 숯불 그릴 (Pexels 37295812 4.0~16.0초 · 크롭 608:1080:656:0 → 1080×1920 30fps)
+  출처: Pexels / Andrew Dy (ID 37295812) — 'Korean BBQ Grilling with Friends Indoors'
+  변환: crop=608:1080:656:0 → scale 1080:1920(lanczos), fps 30 (crf 19), 12.00초
+  사용: 1장면(2.400~6.400, video_ss 2.0 = 원본 6.0초부터). 프레임 확인: 그릴 위 고기·주변 반찬 그릇·집게와 가위 든 손이 위쪽에 보인다. 글자·상호·얼굴 0.
+
+## vid2 — 삼겹살 긴 줄기 클로즈업 (Pexels 4629216 0.0~5.5초 · 크롭 1215:2160:1150:0 → 1080×1920 30fps)
+  출처: Pexels / Sapol Churanon (ID 4629216)
+  변환: crop=1215:2160:1150:0 → scale 1080:1920(lanczos), fps 30 (crf 19), 5.50초
+  사용: 2장면(6.400~11.100). 프레임 확인: 가운데 크롭에 삼겹살 긴 줄기와 가위 날이 들어온다. 글자·얼굴 0.
+
+## vid3 — 가위로 고기 자르는 손 1.4배 줌 (Pexels 37295812 14.0~21.0초 · 크롭 432:768:760:260 → 1080×1920 30fps)
+  출처: Pexels / Andrew Dy (ID 37295812)
+  변환: crop=432:768:760:260 → scale 1080:1920(lanczos), fps 30 (crf 19), 7.00초
+  사용: 3장면(11.100~15.000). 프레임 확인: 16.5~18초 구간 가위로 고기를 자르는 손이 화면에 크게 든다. 글자·얼굴 0.
+
+## vid4 — 김치·삼겹살 크롭 (Pexels 4629216 0.0~5.5초 · 크롭 1215:2160:400:0 → 1080×1920 30fps)
+  출처: Pexels / Sapol Churanon (ID 4629216)
+  변환: crop=1215:2160:400:0 → scale 1080:1920(lanczos), fps 30 (crf 19), 5.50초
+  사용: 4장면(15.000~19.850). 프레임 확인: 왼쪽 크롭에 김치(주황)·삼겹살·가위 날 끝이 든다. 글자·얼굴 0.
+
+## 음성
+- Google AI Studio `gemini-3.8-flash-tts` `Charon` — **1회 호출로 6줄 일괄 생성**(23.97초 WAV) → `silencedetect`(-35dB, d=0.2)로 무음 구간을 찾아 v0~v5로 분할
+- 사전 생성본 `episodes/ep041/voice/v0~v5.wav` (2027-01-01 22:22 KST) · `voice_tempo` 1.12 (atempo)
+- 분할 구간(일괄 WAV 초): v0 0.000~2.510(훅) · v1 2.510~6.900(가위) · v2 6.900~12.180(삼겹살) · v3 12.180~16.550(한입) · v4 16.550~22.050(김치) · v5 22.050~23.970(엔딩)
+- faster-whisper(small.en) 전사로 6줄 확인: "Why do Koreans cut their meat with scissors?" / "At a Korean barbecue table, someone always has scissors in hand. (가위)" / "Pork belly comes in long strips, so it's snipped into bite-sized pieces. (삼겹살)" / "Scissors cut hot meat cleanly with no knife and no cutting board. (한입)" / "In Korea, the same kitchen scissors also snip kimchi, noodles, and green onions. (김치)" / "So, scissors or knife?" (한국어 단어는 영어 음차 표기로 인식됨)
+- 최종 믹스: 2패스 `loudnorm(I=-14, TP=-2.5, LRA=7)` + alimiter(-2.5 dBFS) + aresample 44100 · AAC 192k(nominal 180.5k)
+
+## 최종 영상 (2027-01-01 22:30 KST 빌드)
+- 21.57초 · 1080×1920 30fps · 19.9MB(19,908,863 bytes) · H.264 7.20Mbps · AAC 180.5k
+- loudnorm input_i **-14.69 LUFS** · input_tp **-2.30 dBFS** · volumedetect max_volume **-2.3 dB** · 0 dB 샘플 0
+- `IN KOREA` 태극 금색 배지 y=330 전 구간 고정 · 루프형 엔딩 `In Korea — scissors.` / `Scissors or knife? A or B 👇`
+- QA: `qa/frame_sheet.jpg`(0.5초부터 1초 간격 21프레임) + `full_0.5/3.0/8.0/12.5/16.5/20.5.jpg` 육안 검수 — 배지·카드 정상, 잘림·겹침 없음, 얼굴 0, 화면 워터마크·상호·글자 0

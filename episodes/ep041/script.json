@@ -1,0 +1,168 @@
+{
+ "id": "ep041",
+ "status": "BUILD 2027-01-01 — 삼겹살·한국 BBQ 가위 (Korean BBQ scissors, gawi) / 대본·스톡·빌드 = 피클 (C형 훅, 12-09 대표 결정 상시 승인)",
+ "title_en": "Why do Koreans cut their meat with scissors? ✂️ #shorts",
+ "description_en": "At a Korean BBQ table, the grill sits in the middle and the meat is cooked right in front of you. Pork belly comes in long strips, so someone snips it into bite-size pieces with scissors. The same kitchen scissors also snip kimchi, noodles, and green onions. Scissors or knife? A or B 👇\n\nStock footage: Pexels (free license)\n\n#koreanfood #koreanbbq #samgyeopsal #korea #shorts",
+ "hashtags": [
+  "#koreanfood",
+  "#koreanbbq",
+  "#samgyeopsal",
+  "#korea",
+  "#shorts"
+ ],
+ "hook_en": "Why do Koreans cut their meat with scissors?",
+ "hook_sub_en": "Why do Koreans cut their meat with scissors?",
+ "badge": "IN KOREA",
+ "hook_vi": "Vì sao người Hàn Quốc cắt thịt bằng kéo?",
+ "hook_id": "Kenapa orang Korea memotong daging dengan gunting?",
+ "hook_es": "¿Por qué los coreanos cortan la carne con tijeras?",
+ "hook_pt": "Por que os coreanos cortam a carne com tesoura?",
+ "hook_ar": "لماذا يقطع الكوريون اللحم بالمقص؟",
+ "hook_fil": "Bakit ginugunting ng mga Koreano ang karne?",
+ "hook_hi": "कोरियाई लोग मांस को कैंची से क्यों काटते हैं?",
+ "hook_ja": "韓国人はなぜ肉をハサミで切るの？",
+ "hook_voice_parts": [
+  {
+   "lang": "en",
+   "text": "Why do Koreans cut their meat with scissors?"
+  }
+ ],
+ "hook_bg": "bapsang",
+ "hook_video": "vid0.mp4",
+ "hook_video_ss": 0.0,
+ "hook_dur": 2.4,
+ "particles": "none",
+ "voice_tempo": 1.12,
+ "scenes": [
+  {
+   "ko": "가위",
+   "roman": "gawi",
+   "en": "At a Korean BBQ table, someone always has scissors in hand.",
+   "sub_en": "At a Korean BBQ table, someone always has scissors in hand.",
+   "sub_vi": "Trên bàn thịt nướng Hàn Quốc, luôn có người cầm kéo trên tay.",
+   "sub_id": "Di meja BBQ Korea, selalu ada yang memegang gunting.",
+   "sub_es": "En una mesa de BBQ coreano, alguien siempre tiene tijeras en mano.",
+   "sub_pt": "Numa mesa de churrasco coreano, alguém sempre está com a tesoura na mão.",
+   "sub_ar": "على طاولة الشواء الكورية، يوجد دائمًا من يمسك المقص.",
+   "sub_fil": "Sa mesa ng Korean BBQ, laging may hawak na gunting ang isang tao.",
+   "sub_hi": "कोरियाई बीबीक्यू मेज़ पर कोई न कोई हमेशा कैंची थामे रहता है।",
+   "sub_ja": "韓国の焼肉の席では、誰かがいつもハサミを手にしている。",
+   "voice_parts": [
+    {
+     "lang": "en",
+     "text": "At a Korean BBQ table, someone always has scissors in hand."
+    },
+    {
+     "lang": "ko",
+     "text": "가위"
+    }
+   ],
+   "video": "vid1.mp4",
+   "video_ss": 2.0,
+   "dur": 4.0
+  },
+  {
+   "ko": "삼겹살",
+   "roman": "samgyeopsal",
+   "en": "Pork belly comes in long strips, so it's snipped into bite-size pieces.",
+   "sub_en": "Pork belly comes in long strips, so it's snipped into bite-size pieces.",
+   "sub_vi": "Ba chỉ heo để nguyên dải dài, nên được cắt thành từng miếng vừa ăn.",
+   "sub_id": "Samgyeopsal datang dalam potongan panjang, lalu digunting jadi suapan kecil.",
+   "sub_es": "La panceta llega en tiras largas, así que se corta en trozos de un bocado.",
+   "sub_pt": "A barriga de porco vem em tiras longas, então é cortada em pedaços de uma garfada.",
+   "sub_ar": "يأتي لحم بطن الخنزير شرائح طويلة، فيُقطّع بالمقص إلى لقيمات.",
+   "sub_fil": "Mahaba ang hiwa ng pork belly, kaya ginugunting ito sa maliit na piraso.",
+   "sub_hi": "पोर्क बेली लंबी पट्टियों में आती है, इसलिए उसे कैंची से छोटे टुकड़ों में काटा जाता है।",
+   "sub_ja": "サムギョプサルは長いままなので、ハサミで一口大に切る。",
+   "voice_parts": [
+    {
+     "lang": "en",
+     "text": "Pork belly comes in long strips, so it's snipped into bite-size pieces."
+    },
+    {
+     "lang": "ko",
+     "text": "삼겹살"
+    }
+   ],
+   "video": "vid2.mp4",
+   "video_ss": 0.0,
+   "dur": 4.7
+  },
+  {
+   "ko": "한입",
+   "roman": "hanip",
+   "en": "Scissors cut hot meat cleanly, with no knife and no cutting board.",
+   "sub_en": "Scissors cut hot meat cleanly, with no knife and no cutting board.",
+   "sub_vi": "Kéo cắt thịt nóng gọn gàng, không cần dao hay thớt.",
+   "sub_id": "Gunting memotong daging panas dengan rapi, tanpa pisau dan talenan.",
+   "sub_es": "Las tijeras cortan la carne caliente limpiamente, sin cuchillo ni tabla.",
+   "sub_pt": "A tesoura corta a carne quente direitinho, sem faca e sem tábua.",
+   "sub_ar": "المقص يقطع اللحم الساخن بنظافة، دون سكين أو لوح تقطيع.",
+   "sub_fil": "Malinis na ginugunting ang mainit na karne, walang kutsilyo o sangkalan.",
+   "sub_hi": "कैंची गरम मांस को साफ़ काटती है, न चाकू और न काटने का बोर्ड।",
+   "sub_ja": "ハサミなら熱い肉も包丁もまな板もなしで切り分けられる。",
+   "voice_parts": [
+    {
+     "lang": "en",
+     "text": "Scissors cut hot meat cleanly, with no knife and no cutting board."
+    },
+    {
+     "lang": "ko",
+     "text": "한입"
+    }
+   ],
+   "video": "vid3.mp4",
+   "video_ss": 0.0,
+   "dur": 3.9
+  },
+  {
+   "ko": "김치",
+   "roman": "kimchi",
+   "en": "In Korea, the same kitchen scissors also snip kimchi, noodles, and green onions.",
+   "sub_en": "In Korea, the same kitchen scissors also snip kimchi, noodles, and green onions.",
+   "sub_vi": "Ở Hàn Quốc, cùng chiếc kéo đó còn cắt kimchi, mì và hành lá.",
+   "sub_id": "Di Korea, gunting dapur yang sama juga memotong kimchi, mi, dan daun bawang.",
+   "sub_es": "En Corea, las mismas tijeras de cocina también cortan kimchi, fideos y cebolleta.",
+   "sub_pt": "Na Coreia, a mesma tesoura de cozinha também corta kimchi, macarrão e cebolinha.",
+   "sub_ar": "في كوريا، المقص نفسه يُستخدم أيضًا لتقطيع الكيمتشي والنودلز والبصل الأخضر.",
+   "sub_fil": "Sa Korea, ang parehong gunting ay ginugunting din ang kimchi, noodles, at green onions.",
+   "sub_hi": "कोरिया में यही कैंची किमची, नूडल्स और हरी प्याज़ भी काटती है।",
+   "sub_ja": "韓国では同じキッチンバサミでキムチや麺、ネギも切る。",
+   "voice_parts": [
+    {
+     "lang": "en",
+     "text": "In Korea, the same kitchen scissors also snip kimchi, noodles, and green onions."
+    },
+    {
+     "lang": "ko",
+     "text": "김치"
+    }
+   ],
+   "video": "vid4.mp4",
+   "video_ss": 0.0,
+   "dur": 4.85
+  }
+ ],
+ "cta": {
+  "en": "In Korea — scissors.",
+  "like": "Scissors or knife? A or B 👇",
+  "sub_en": "So: scissors, or knife?",
+  "sub_vi": "Vậy: kéo hay dao?",
+  "sub_id": "Jadi: gunting atau pisau?",
+  "sub_es": "Entonces: ¿tijeras o cuchillo?",
+  "sub_pt": "Então: tesoura ou faca?",
+  "sub_ar": "إذن: مقص أم سكين؟",
+  "sub_fil": "Kaya: gunting o kutsilyo?",
+  "sub_hi": "तो, कैंची या चाकू?",
+  "sub_ja": "ハサミ？包丁？",
+  "voice_parts": [
+   {
+    "lang": "en",
+    "text": "So: scissors, or knife?"
+   }
+  ],
+  "video": "vid0.mp4",
+  "video_ss": 0.0,
+  "dur": 1.7
+ }
+}

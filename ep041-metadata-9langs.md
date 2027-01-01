@@ -1,0 +1,101 @@
+# ep041 — 삼겹살·한국 BBQ 가위 (Korean BBQ scissors) · 9개 언어 메타 · 2027-01-01
+
+- 대본/빌드/검수: 피클 (C형 훅 = 호기심 질문형, 12-09 대표 결정 상시 승인) · 2027-01-01 22:30 KST 빌드 → YouTube 공개 업로드 (아래 '발행' 참고)
+- 영상: **21.57초** · 1080x1920 30fps · 19.9MB · **-14.69 LUFS** · 피크 -2.30 dBFS(volumedetect -2.3 dB, 0 dB 샘플 0) — 2027-01-01 22:30 KST 빌드
+- 음성: Google AI Studio `gemini-3.8-flash-tts` `Charon` (1회 호출로 6줄 일괄 생성 후 무음 구간 분할) · `voice_tempo` 1.12 · 원본 WAV `episodes/ep041/voice/v0~v5.wav`
+- 실사: Pexels `4629216`(Sapol Churanon, 숯불 그릴 위 삼겹살·김치를 가위로 자르는 클로즈업, 3840×2160 9.05초)·Pexels `37295812`(Andrew Dy, 식당 테이블 숯불 그릴·집게와 가위 든 손, 1920×1080 33.37초) 2편에서 크롭·줌 5컷(vid0~vid4) 구성 · AI 이미지 0장 · Google Flow 미사용 · Pexels `31801688` 미사용 · ep001~ep040와 중복 0
+- 자막: en(기본·직접 업로드) + vi·id·es·pt(브라질)·ar·fil(tl)·hi = 8개 / ja는 제목·설명만
+- 배지: `IN KOREA` 상단 y=330 고정(첫 프레임~마지막 프레임)
+- 훅(C형): `Why do Koreans cut their meat with scissors?`
+- 메뉴 선정: 브리프 후보 1~4순위(떡국·짜장면·냉면·잡채) 모두 무료 실사 스톡 0건(떡국은 Pixabay 1건이 AI generated) → **한국 BBQ 가위(삼겹살을 가위로 자르는 문화)** 로 변경, 실제 가위로 삼겹살을 자르는 실사 2편 확보(상세는 `episodes/ep041/credits.txt`)
+
+## 영어 (기본)
+TITLE: Why do Koreans cut their meat with scissors? ✂️ #shorts
+DESCRIPTION:
+At a Korean BBQ table, the grill sits in the middle and the meat is cooked right in front of you. Pork belly comes in long strips, so someone snips it into bite-size pieces with scissors. The same kitchen scissors also snip kimchi, noodles, and green onions. Scissors or knife? A or B 👇
+
+Stock footage: Pexels (free license)
+
+#koreanfood #koreanbbq #samgyeopsal #korea #shorts
+
+## 베트남어 (vi)
+TITLE: Vì sao người Hàn Quốc cắt thịt bằng kéo? ✂️ #shorts
+DESCRIPTION:
+Trên bàn thịt nướng Hàn Quốc, bếp than đặt ở giữa và thịt được nướng ngay trước mặt bạn. Ba chỉ heo thường để nguyên dải dài, nên có người dùng kéo cắt thành miếng vừa ăn. Cùng chiếc kéo nhà bếp đó còn cắt kimchi, mì và hành lá. Kéo hay dao? A hoặc B 👇
+
+Stock footage: Pexels (free license)
+
+#koreanfood #koreanbbq #samgyeopsal #korea #shorts
+
+## 인도네시아어 (id)
+TITLE: Kenapa orang Korea memotong daging dengan gunting? ✂️ #shorts
+DESCRIPTION:
+Di meja BBQ Korea, panggangan ada di tengah dan daging dimasak tepat di depan Anda. Samgyeopsal datang dalam potongan panjang, jadi seseorang mengguntingnya menjadi suapan kecil. Gunting dapur yang sama juga memotong kimchi, mi, dan daun bawang. Gunting atau pisau? A atau B 👇
+
+Stock footage: Pexels (free license)
+
+#koreanfood #koreanbbq #samgyeopsal #korea #shorts
+
+## 스페인어 (es)
+TITLE: ¿Por qué los coreanos cortan la carne con tijeras? ✂️ #shorts
+DESCRIPTION:
+En una mesa de BBQ coreano, la parrilla está en el centro y la carne se cocina delante de ti. La panceta llega en tiras largas, así que alguien la corta en trozos de un bocado con tijeras. Las mismas tijeras de cocina también cortan kimchi, fideos y cebolleta. ¿Tijeras o cuchillo? A o B 👇
+
+Stock footage: Pexels (free license)
+
+#koreanfood #koreanbbq #samgyeopsal #korea #shorts
+
+## 포르투갈어(브라질) (pt)
+TITLE: Por que os coreanos cortam a carne com tesoura? ✂️ #shorts
+DESCRIPTION:
+Numa mesa de churrasco coreano, a grelha fica no centro e a carne é assada na sua frente. A barriga de porco vem em tiras longas, então alguém corta em pedaços de uma garfada com tesoura. A mesma tesoura de cozinha também corta kimchi, macarrão e cebolinha. Tesoura ou faca? A ou B 👇
+
+Stock footage: Pexels (free license)
+
+#koreanfood #koreanbbq #samgyeopsal #korea #shorts
+
+## 아랍어 (ar)
+TITLE: لماذا يقطع الكوريون اللحم بالمقص؟ ✂️ #shorts
+DESCRIPTION:
+على طاولة الشواء الكورية، المشواة في الوسط واللحم يُشوى أمامك مباشرة. يأتي لحم بطن الخنزير شرائح طويلة، فيقوم أحدهم بتقطيعها بالمقص إلى لقيمات. المقص نفسه يُستخدم أيضًا لتقطيع الكيمتشي والنودلز والبصل الأخضر. مقص أم سكين؟ A أو B 👇
+
+Stock footage: Pexels (free license)
+
+#koreanfood #koreanbbq #samgyeopsal #korea #shorts
+
+## 필리핀어 (fil)
+TITLE: Bakit ginugunting ng mga Koreano ang karne? ✂️ #shorts
+DESCRIPTION:
+Sa mesa ng Korean BBQ, nasa gitna ang ihawan at inihuhurno ang karne sa harap mo. Mahaba ang hiwa ng pork belly, kaya ginugunting ito sa maliliit na piraso. Ang parehong gunting sa kusina ay ginugunting din ang kimchi, noodles, at green onions. Gunting o kutsilyo? A o B 👇
+
+Stock footage: Pexels (free license)
+
+#koreanfood #koreanbbq #samgyeopsal #korea #shorts
+
+## 힌디어 (hi)
+TITLE: कोरियाई लोग मांस को कैंची से क्यों काटते हैं? ✂️ #shorts
+DESCRIPTION:
+कोरियाई बीबीक्यू मेज़ पर ग्रिल बीच में होता है और मांस आपके सामने पकता है। पोर्क बेली लंबी पट्टियों में आती है, इसलिए कोई उसे कैंची से छोटे टुकड़ों में काटता है। वही रसोई की कैंची किमची, नूडल्स और हरी प्याज़ भी काटती है। कैंची या चाकू? A या B 👇
+
+Stock footage: Pexels (free license)
+
+#koreanfood #koreanbbq #samgyeopsal #korea #shorts
+
+## 일본어 (ja) — 제목·설명만 (자막 없음)
+TITLE: 韓国人はなぜ肉をハサミで切るの？ ✂️ #shorts
+DESCRIPTION:
+韓国の焼肉のテーブルでは、網が真ん中にあって肉が目の前で焼かれます。サムギョプサルは長いまま出てくるので、誰かがハサミで一口大に切ります。その同じキッチンバサミでキムチや麺、ネギも切ります。ハサミ？それとも包丁？AかBをコメントで👇
+
+Stock footage: Pexels (free license)
+
+#koreanfood #koreanbbq #samgyeopsal #korea #shorts
+
+## 구성 (실측 21.57초)
+| 구간 | 카드 | 음성 |
+|---|---|---|
+| 0.000~2.400 훅 | `Why do Koreans cut their meat with scissors?` | 같은 문장 (영) |
+| 2.400~6.400 1장면 | `가위 / gawi / At a Korean BBQ table, someone always has scissors in hand.` | (영) 같은 문장 + (한) `가위` |
+| 6.400~11.100 2장면 | `삼겹살 / samgyeopsal / Pork belly comes in long strips, so it's snipped into bite-size pieces.` | (영) 같은 문장 + (한) `삼겹살` |
+| 11.100~15.000 3장면 | `한입 / hanip / Scissors cut hot meat cleanly, with no knife and no cutting board.` | (영) 같은 문장 + (한) `한입` |
+| 15.000~19.850 4장면 | `김치 / kimchi / In Korea, the same kitchen scissors also snip kimchi, noodles, and green onions.` | (영) 같은 문장 + (한) `김치` |
+| 19.850~21.550 엔딩 | `In Korea — scissors.` / `Scissors or knife? A or B 👇` | So: scissors, or knife? |
