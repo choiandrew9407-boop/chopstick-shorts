@@ -1,0 +1,69 @@
+ep042 — 만두 (Korean dumplings, mandu) (한국 음식 편, 2027-01-02)
+수집·빌드: 2027-01-02 (Asia/Seoul) · 무료 실사 스톡만 사용 (AI 이미지 0장, Google Flow 미사용)
+대본: 피클 (C형 훅 = 호기심 질문형, 12-09 대표 결정 상시 승인) → 빌드·검수·공개 업로드
+
+## 메뉴 선정 — 브리프 1순위 **만두(Mandu / Korean dumplings)** 확정
+- 브리프 후보 순서대로 확인, **1순위 만두**에서 무료 실사 영상 4편 확보 → 2순위 이하(쌈·제육볶음·삼계탕·계란말이·닭꼬치·김치전·된장찌개)는 확인하지 않고 확정.
+- 검색: Pexels `mandu`(1·2페이지)·`korean dumplings`·`dumplings`·`fried dumplings` — Pixabay `mandu`(표시 결과는 `mandi`뿐, 만두 0건) — Mixkit `dumplings`(일반 딤섬/교자 5건뿐, 한국 만두 표기 0건). **AI generated 표기 영상 0건** → 전부 실사.
+- **한국 만두와 시각적으로 일치**하는 실사 4편 선택 (프레임 직접 확인):
+  - **Pexels `39028998` — Max Griss, 'Cooking Delicious Pan-Fried Dumplings'** (다운로드본 3840×2160 · 16:9 · 25fps · 10.16초 · 19,676,317 bytes): 검은 프라이팬에 **만두 10개를 꽃잎처럼 둥글게 배열**하고, 4~9초에 **손이 하나를 들어 노릇하게 구워진 밑면을 보여줬다가 도로 놓는** 클로즈업. 원본 페이지 https://www.pexels.com/video/cooking-delicious-pan-fried-dumplings-39028998/ · 받은 파일 https://www.pexels.com/download/video/39028998/
+    - 프레임 확인(0.5초 간격 20프레임 + 0.25초 간격 6~10초): 0~2.5초 만두 둥근 배열, 3~3.5초 손 진입, 4~7.5초 노릇한 밑면을 든 클로즈업, 8~9초 도로 놓기, 9~10초 손 나감. 글자·상호·얼굴·워터마크 0(손만 나옴).
+  - **Pexels `7424473` — Gustavo Fring, 'Couple Preparing Dumplings'** (3840×2160 · 16:9 · 29.97fps · 21.65초 · 38,474,269 bytes): 손으로 만두피에 고기소를 넣고 **비벼 빚는** 장면(얇은 만두피·소가 보임). 원본 페이지 https://www.pexels.com/video/couple-preparing-dumplings-7424473/ · 받은 파일 https://www.pexels.com/download/video/7424473/
+    - 프레임 확인(1초 간격 22프레임): 1~22초 내내 손이 만두를 빚는 동작, 5·8·9.5초 구간에서 소를 채운 만두피가 보임. 크롭 안에 얼굴 0 · 글자·상호·워터마크 0.
+  - **Pexels `7299350` — Anna Tarazevich, 'Pouring Sauce On Top Of Dumplings'** (1920×1080 · 16:9 · 25fps · 8.16초 · 5,315,197 bytes): 하얀 접시에 **노릇하게 군 만두(꽃 모양 배열)** 위에 쪽파·깨, 5~6.5초에 소스를 붓는 장면. 원본 페이지 https://www.pexels.com/video/pouring-sauce-on-top-of-dumplings-7299350/ · 받은 파일 https://www.pexels.com/download/video/7299350/
+    - 프레임 확인(0.5초 간격 16프레임): 0~4.5초 완성된 접시, 5~6.5초 소스 붓기, 6.5~8초 접시. 글자·상호·얼굴·워터마크 0.
+  - **Pexels `7361646` — Angela Roma, 'A Person Making Dumplings'** (2160×3840 · 9:16 세로 · 25fps · 8.4초 · 23,236,430 bytes): 빨간 옷 입은 사람이 젓가락으로 **고기소를 만두피에 올리는** 장면, 대나무 찜기와 소 그릇. 원본 페이지 https://www.pexels.com/video/a-person-making-dumplings-7361646/ · 받은 파일 https://www.pexels.com/download/video/7361646/
+    - 프레임 확인(0.5초 간격 17프레임): 0~3초 소 그릇에서 고기소 집기, 3.5~6초 만두피 위에 소 올리기, 6.5~8초 반복. 크롭 안에 얼굴 0(상반신 옷·손만) · 글자·상호·워터마크 0.
+- 검토 후 쓰지 않음(후보): Pexels `7299351`(같은 작가, 젓가락으로 만두 집기 — 다운로드본 1280×720로 해상도가 낮아 제외) · `7299341`·`7299349`·`5397945`(1280×720) · `4533636`(접시 가득 생만두, 세로 크롭 시 접시가 잘려 제외) · `41311658`(중국 노점 접시+볶음밥, 중국 딤섬 태그라 제외) · `7261516`(손 접시에 만두 정리, 밋밋해 제외) · `7361600`·`39137534`·`37678996`(ep027에서 중국·네팔 딤섬/모모로 확인돼 제외) · `6149374`(ep028·ep036·ep038에서 제외된 수제비 국). Pexels `31801688`(브리프 지정 금지, 미사용).
+- **중복 확인**: `work/chopstick-shorts/episodes/` 전체(ep001~ep041)의 script.json·credits.txt·make_clips.sh·메타에서 `39028998`·`7424473`·`7299350`·`7361646` 검색 → **0건**(이전 편 재사용 0).
+
+## 구성 (실측 21.30초)
+0.000~2.550   훅      카드 `Why do Koreans pan-fry dumplings in a circle?` / 음성 같은 문장   vid0 0.0~ (프라이팬에 둥글게 배열된 만두)
+2.550~7.400   1장면   카드 `만두 / mandu / In Korea, dumplings are called mandu, steamed, boiled, or pan-fried.`
+                      음성 (영) 같은 문장 + (한) `만두`                                   vid1 5.0~ (손으로 만두 빚기 — 1.43배 줌)
+7.400~10.950  2장면   카드 `군만두 / gun-mandu / The pan-fried ones have their own name: gun-mandu.`
+                      음성 (영) 같은 문장 + (한) `군만두`                                  vid2 2.5~ (노릇하게 군 만두 접시·소스 붓기)
+10.950~15.200 3장면   카드 `속 / sok / Inside, they're packed with pork, vegetables, or spicy kimchi.`
+                      음성 (영) 같은 문장 + (한) `속`                                      vid3 0.3~ (젓가락으로 고기소를 만두피에 올리기)
+15.200~19.250 4장면   카드 `바삭 / basak / In a circle, every dumpling gets a golden, crispy bottom.`
+                      음성 (영) 같은 문장 + (한) `바삭`                                    vid4 4.4~ (노릇한 만두 밑면 클로즈업)
+19.250~21.300 엔딩   카드 `In Korea — mandu.` / `Crispy or steamed? A or B 👇`
+                      음성 `So: crispy, or steamed?`                                    vid0 0.0~ (훅과 같은 클립 → 루프)
+
+## vid0 — 프라이팬에 둥글게 배열된 만두 (Pexels 39028998 0~10.0초 · 크롭 1215:2160:1312:0 → 1080×1920 30fps)
+  출처: Pexels / Max Griss (ID 39028998) — 'Cooking Delicious Pan-Fried Dumplings'
+  변환: crop=1215:2160:1312:0 → scale 1080:1920(lanczos), fps 30 (crf 19), 10.00초
+  사용: 0.000~2.550(훅), 19.250~21.300(엔딩=루프). 프레임 확인: 팬 가운데 크롭에 만두가 꽃잎처럼 둥글게 둘러앉은 모습이 크게 든다. 글자·상호·얼굴 0.
+
+## vid1 — 손으로 만두 빚기 (Pexels 7424473 0~12.0초 · 크롭 850:1511:1555:649 → 1080×1920 30fps)
+  출처: Pexels / Gustavo Fring (ID 7424473) — 'Couple Preparing Dumplings'
+  변환: crop=850:1511:1555:649 (1.43배 줌·위로 시프트) → scale 1080:1920(lanczos), fps 30 (crf 19), 12.00초
+  사용: 1장면(2.550~7.400, video_ss 5.0 = 원본 5.0초부터). 프레임 확인: 3.5~6.5초 구간 손바닥 위 만두피를 접어 빚는 손과 고기소가 화면 위쪽에 든다. 얼굴·글자·상호 0.
+
+## vid2 — 노릇하게 군 만두 접시 (Pexels 7299350 0~8.16초 · 크롭 608:1080:546:0 → 1080×1920 30fps)
+  출처: Pexels / Anna Tarazevich (ID 7299350) — 'Pouring Sauce On Top Of Dumplings'
+  변환: crop=608:1080:546:0 → scale 1080:1920(lanczos), fps 30 (crf 19), 8.00초
+  사용: 2장면(7.400~10.950, video_ss 2.5 = 원본 2.5초부터 → 소스 붓기 5~6.5초 포함). 프레임 확인: 노릇한 만두(꽃 모양)에 쪽파·깨, 소스가 부어진다. 글자·상호·얼굴 0.
+
+## vid3 — 고기소를 만두피에 올리기 (Pexels 7361646 0~8.4초 · 크롭 1215:2160:400:1000 → 1080×1920 30fps)
+  출처: Pexels / Angela Roma (ID 7361646) — 'A Person Making Dumplings'
+  변환: crop=1215:2160:400:1000 (세로 원본을 아래로 시프트) → scale 1080:1920(lanczos), fps 30 (crf 19), 8.00초
+  사용: 3장면(10.950~15.200, video_ss 0.3 = 원본 0.3초부터). 프레임 확인: 빨간 옷 소매 아래 손이 만두피를 들고, 젓가락이 고기소를 올린다. 아래 소 그릇이 보임. 얼굴·글자·상호 0.
+
+## vid4 — 노릇한 만두 밑면 클로즈업 (Pexels 39028998 0~10.0초 · 크롭 900:1600:1600:500 → 1080×1920 30fps)
+  출처: Pexels / Max Griss (ID 39028998)
+  변환: crop=900:1600:1600:500 (1.35배 줌) → scale 1080:1920(lanczos), fps 30 (crf 19), 10.00초
+  사용: 4장면(15.200~19.250, video_ss 4.4 = 원본 4.4초부터). 프레임 확인: 손에 든 만두의 바삭한 노릇한 밑면이 화면 위쪽에 크게 든다. 글자·얼굴 0.
+
+## 음성
+- Google AI Studio `gemini-3.8-flash-tts` `Charon` — **1회 호출로 6줄 일괄 생성**(24.15초 WAV, 2027-01-02 22:16 KST) → `silencedetect`(-35dB, d=0.2) + faster-whisper 단어 타임스탬프로 줄 경계 찾아 v0~v5로 분할
+- 사전 생성본 `episodes/ep042/voice/v0~v5.wav` · `voice_tempo` 1.12 (atempo)
+- 분할 구간(일괄 WAV 초): v0 0.000~2.531(훅) · v1 3.415~8.396(만두) · v2 9.021~12.325(군만두) · v3 12.968~17.249(속) · v4 17.995~21.796(바삭) · v5 22.300~24.150(엔딩)
+- 속도 적용 후 길이(1.12배): v0 2.310 · v1 4.520 · v2 3.005 · v3 3.881 · v4 3.464 · v5 1.647초
+- faster-whisper 전사 확인: 6줄 문장 일치(훅/만두/군만두/속/바삭/엔딩)
+
+## 빌드 결과
+- `out/ep042/ep042.mp4` — 21.30초 · 11,727,735 bytes(11.7MB) · 1080×1920 30fps · H.264 4.4Mbps · AAC 44.1kHz 스테레오 174kbps
+- loudnorm 측정 input_i **-14.82 LUFS** · input_tp **-2.38 dBFS** · input_lra 4.80 · volumedetect max **-2.4 dB** · **0 dB 샘플 0**(최대 진폭 24,796/32,767)
+- `out/ep042/` 에 `ep042.en/vi/id/es/pt/ar/fil/hi.srt` 8개 자막 + `ep042.upload.txt` (ja는 메타데이터만)
+- 로컬 빌드: `python3 tools/build.py episodes/ep042` (2027-01-02 22:2x KST) → 커밋·푸시로 GitHub Actions `Build shorts` 트리거

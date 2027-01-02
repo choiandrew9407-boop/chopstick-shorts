@@ -1,0 +1,168 @@
+{
+ "id": "ep042",
+ "status": "BUILD 2027-01-02 — 만두 (Korean dumplings, mandu) / 대본·스톡·빌드 = 피클 (C형 훅, 12-09 대표 결정 상시 승인)",
+ "title_en": "Why do Koreans pan-fry dumplings in a circle? 🥟 #shorts",
+ "description_en": "In Korea, dumplings are called mandu, and they come steamed, boiled, or pan-fried. The pan-fried ones have their own name: gun-mandu. Inside, they are packed with pork, vegetables, or spicy kimchi. Lined up in a circle in a hot pan, every dumpling touches the pan and turns golden and crispy. Crispy or steamed? A or B 👇\n\nStock footage: Pexels (free license)\n\n#koreanfood #mandu #dumplings #korea #shorts",
+ "hashtags": [
+  "#koreanfood",
+  "#mandu",
+  "#dumplings",
+  "#korea",
+  "#shorts"
+ ],
+ "hook_en": "Why do Koreans pan-fry dumplings in a circle?",
+ "hook_sub_en": "Why do Koreans pan-fry dumplings in a circle?",
+ "badge": "IN KOREA",
+ "hook_vi": "Vì sao người Hàn Quốc chiên bánh xếp thành vòng tròn?",
+ "hook_id": "Kenapa orang Korea menggoreng dumpling dalam lingkaran?",
+ "hook_es": "¿Por qué los coreanos fríen las empanadillas en círculo?",
+ "hook_pt": "Por que os coreanos fritam os pastéis em círculo?",
+ "hook_ar": "لماذا يقلي الكوريون فطائر الماندو في شكل دائرة؟",
+ "hook_fil": "Bakit piniprito ng mga Koreano ang dumplings sa bilog?",
+ "hook_hi": "कोरियाई लोग डंपलिंग को गोल घेरे में क्यों फ्राई करते हैं?",
+ "hook_ja": "韓国人はなぜ餃子を輪っかに並べて焼くの？",
+ "hook_voice_parts": [
+  {
+   "lang": "en",
+   "text": "Why do Koreans pan-fry dumplings in a circle?"
+  }
+ ],
+ "hook_bg": "bapsang",
+ "hook_video": "vid0.mp4",
+ "hook_video_ss": 0.0,
+ "hook_dur": 2.55,
+ "particles": "none",
+ "voice_tempo": 1.12,
+ "scenes": [
+  {
+   "ko": "만두",
+   "roman": "mandu",
+   "en": "In Korea, dumplings are called mandu, steamed, boiled, or pan-fried.",
+   "sub_en": "In Korea, dumplings are called mandu, steamed, boiled, or pan-fried.",
+   "sub_vi": "Ở Hàn Quốc, bánh xếp được gọi là mandu, và có loại hấp, luộc hoặc chiên.",
+   "sub_id": "Di Korea, dumpling disebut mandu, dan disajikan dikukus, direbus, atau digoreng.",
+   "sub_es": "En Corea, las empanadillas se llaman mandu, y se comen al vapor, hervidas o fritas.",
+   "sub_pt": "Na Coreia, os pastéis são chamados de mandu, e podem ser no vapor, cozidos ou fritos.",
+   "sub_ar": "في كوريا، تُسمى الفطائر المحشوة «ماندو»، وتُقدَّم على البخار أو مسلوقة أو مقلية.",
+   "sub_fil": "Sa Korea, ang dumplings ay tinatawag na mandu, at maaaring steamed, nilaga, o prito.",
+   "sub_hi": "कोरिया में डंपलिंग को मंडू कहते हैं, और ये स्टीम, उबले या फ्राई किए तीनों तरह से खाए जाते हैं।",
+   "sub_ja": "韓国では餃子を「マンドゥ」と言い、蒸し・茹で・焼きで食べる。",
+   "voice_parts": [
+    {
+     "lang": "en",
+     "text": "In Korea, dumplings are called mandu, steamed, boiled, or pan-fried."
+    },
+    {
+     "lang": "ko",
+     "text": "만두"
+    }
+   ],
+   "video": "vid1.mp4",
+   "video_ss": 5.0,
+   "dur": 4.85
+  },
+  {
+   "ko": "군만두",
+   "roman": "gun-mandu",
+   "en": "The pan-fried ones have their own name: gun-mandu.",
+   "sub_en": "The pan-fried ones have their own name: gun-mandu.",
+   "sub_vi": "Loại chiên áp chảo có tên riêng: gun-mandu.",
+   "sub_id": "Yang digoreng punya nama sendiri: gun-mandu.",
+   "sub_es": "Las fritas tienen su propio nombre: gun-mandu.",
+   "sub_pt": "Os fritos têm nome próprio: gun-mandu.",
+   "sub_ar": "والمقلية منها لها اسم خاص: غون-ماندو.",
+   "sub_fil": "Ang pritong bersyon ay may sariling pangalan: gun-mandu.",
+   "sub_hi": "फ्राई किए वाले डंपलिंग का अपना नाम है: गुन-मंडू।",
+   "sub_ja": "焼いたものは「クンマンドゥ」と呼ばれる。",
+   "voice_parts": [
+    {
+     "lang": "en",
+     "text": "The pan-fried ones have their own name: gun-mandu."
+    },
+    {
+     "lang": "ko",
+     "text": "군만두"
+    }
+   ],
+   "video": "vid2.mp4",
+   "video_ss": 2.5,
+   "dur": 3.55
+  },
+  {
+   "ko": "속",
+   "roman": "sok",
+   "en": "Inside, they're packed with pork, vegetables, or spicy kimchi.",
+   "sub_en": "Inside, they're packed with pork, vegetables, or spicy kimchi.",
+   "sub_vi": "Bên trong, chúng được nhồi thịt heo, rau củ hoặc kimchi cay.",
+   "sub_id": "Di dalamnya berisi daging babi, sayuran, atau kimchi pedas.",
+   "sub_es": "Por dentro van rellenas de cerdo, verduras o kimchi picante.",
+   "sub_pt": "Por dentro, são recheados com porco, legumes ou kimchi apimentado.",
+   "sub_ar": "داخلها محشو بلحم الخنزير أو الخضار أو الكيمتشي الحار.",
+   "sub_fil": "Sa loob, puno ito ng baboy, gulay, o maanghang na kimchi.",
+   "sub_hi": "इनके अंदर सूअर का मांस, सब्ज़ियाँ या तीखी किमची भरी होती है।",
+   "sub_ja": "中には豚肉や野菜、辛いキムチが詰まっている。",
+   "voice_parts": [
+    {
+     "lang": "en",
+     "text": "Inside, they're packed with pork, vegetables, or spicy kimchi."
+    },
+    {
+     "lang": "ko",
+     "text": "속"
+    }
+   ],
+   "video": "vid3.mp4",
+   "video_ss": 0.3,
+   "dur": 4.25
+  },
+  {
+   "ko": "바삭",
+   "roman": "basak",
+   "en": "In a circle, every dumpling gets a golden, crispy bottom.",
+   "sub_en": "In a circle, every dumpling gets a golden, crispy bottom.",
+   "sub_vi": "Xếp thành vòng tròn, mỗi chiếc bánh đều có đáy vàng giòn.",
+   "sub_id": "Ditata melingkar, setiap dumpling punya bagian bawah keemasan dan renyah.",
+   "sub_es": "Colocadas en círculo, cada una tiene la base dorada y crujiente.",
+   "sub_pt": "Dispostos em círculo, cada pastel fica com a base dourada e crocante.",
+   "sub_ar": "مرتبة في دائرة، تحصل كل قطعة على قاع ذهبي ومقرمش.",
+   "sub_fil": "Nakaayos sa bilog, bawat dumpling ay may golden at crispy na ilalim.",
+   "sub_hi": "गोल घेरे में हर डंपलिंग का निचला हिस्सा सुनहरा और कुरकुरा बन जाता है।",
+   "sub_ja": "輪っかに並べると、どの餃子も底がこんがり黄金色に焼き上がる。",
+   "voice_parts": [
+    {
+     "lang": "en",
+     "text": "In a circle, every dumpling gets a golden, crispy bottom."
+    },
+    {
+     "lang": "ko",
+     "text": "바삭"
+    }
+   ],
+   "video": "vid4.mp4",
+   "video_ss": 4.4,
+   "dur": 4.05
+  }
+ ],
+ "cta": {
+  "en": "In Korea — mandu.",
+  "like": "Crispy or steamed? A or B 👇",
+  "sub_en": "So: crispy, or steamed?",
+  "sub_vi": "Vậy: giòn hay hấp?",
+  "sub_id": "Jadi: renyah atau dikukus?",
+  "sub_es": "Entonces: ¿crujiente o al vapor?",
+  "sub_pt": "Então: crocante ou no vapor?",
+  "sub_ar": "إذن: مقرمشة أم على البخار؟",
+  "sub_fil": "Kaya: crispy o steamed?",
+  "sub_hi": "तो, कुरकुरा या स्टीम?",
+  "sub_ja": "カリッと？それとも蒸し？",
+  "voice_parts": [
+   {
+    "lang": "en",
+    "text": "So: crispy, or steamed?"
+   }
+  ],
+  "video": "vid0.mp4",
+  "video_ss": 0.0,
+  "dur": 2.05
+ }
+}
